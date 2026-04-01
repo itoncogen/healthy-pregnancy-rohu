@@ -1,0 +1,5738 @@
+# Translation of Plugins - All in One SEO – Powerful SEO Plugin to Boost SEO Rankings &amp; Increase Traffic - Development (trunk) in Romanian
+# This file is distributed under the same license as the Plugins - All in One SEO – Powerful SEO Plugin to Boost SEO Rankings &amp; Increase Traffic - Development (trunk) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-09-09 18:46:20+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n == 0 || n % 100 >= 2 && n % 100 <= 19) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: ro\n"
+"Project-Id-Version: Plugins - All in One SEO – Powerful SEO Plugin to Boost SEO Rankings &amp; Increase Traffic - Development (trunk)\n"
+
+#: app/Common/Tools/SystemStatus.php:253
+msgid "Database Version"
+msgstr "Versiune bază de date"
+
+#: app/Common/Tools/SystemStatus.php:150
+msgid "Database Size"
+msgstr "Dimensiune bază de date"
+
+#: app/Common/Tools/SystemStatus.php:147
+msgid "Database"
+msgstr "Bază de date"
+
+#: languages/aioseo-lite.php:7769
+msgid "Update Page"
+msgstr "Actualizează pagina"
+
+#: languages/aioseo-lite.php:8567
+msgid "You have 1 more notification"
+msgstr "Ai încă o notificare"
+
+#: languages/aioseo-lite.php:3479
+msgid "https://any-domain.com/robots.txt"
+msgstr "https://any-domain.com/robots.txt"
+
+#: languages/aioseo-lite.php:3147
+msgid "Go to editor"
+msgstr "Mergi la editor"
+
+#: languages/aioseo-lite.php:3793
+msgid "Install WPCode"
+msgstr "Instalează WPCode"
+
+#: languages/aioseo-lite.php:1856
+msgid "Country code"
+msgstr "Cod de țară"
+
+#: languages/aioseo-lite.php:1524
+msgid "Choose country"
+msgstr "Alege țara"
+
+#: app/Common/SearchStatistics/SearchStatistics.php:529
+#: app/Common/SearchStatistics/SearchStatistics.php:1149
+msgid "All Content Types"
+msgstr "Toate tipurile de conținut"
+
+#: languages/aioseo-lite.php:2940
+msgid "Free Plugins"
+msgstr "Module gratuite"
+
+#: languages/aioseo-lite.php:7350
+msgid "title"
+msgstr "titlu"
+
+#: languages/aioseo-lite.php:6750
+msgid "The API key you have entered is invalid. Please check your API key and try again."
+msgstr "Cheia API pe care ai introdus-o nu este validă. Verifică cheia API și încearcă din nou."
+
+#: languages/aioseo-lite.php:7391
+msgid "Titles"
+msgstr "Titluri"
+
+#: languages/aioseo-lite.php:7855
+msgid "Use AI Generator"
+msgstr "Folosește generatorul AI"
+
+#: languages/aioseo-lite.php:4981
+msgid "OpenAI API Key"
+msgstr "Cheie API OpenAI"
+
+#: languages/aioseo-lite.php:4380
+msgid "meta descriptions"
+msgstr "descrieri meta"
+
+#: languages/aioseo-lite.php:4095
+msgid "Learn more about all the features"
+msgstr "Află mai multe despre toate funcționalitățile"
+
+#: languages/aioseo-lite.php:2178
+msgid "Descriptions"
+msgstr "Descrieri"
+
+#: languages/aioseo-lite.php:8472
+msgid "Yes, I want to disconnect"
+msgstr "Da, vreau să deconectez"
+
+#: languages/aioseo-lite.php:5614
+msgid "Reconnect"
+msgstr "Reconectează"
+
+#: app/Common/EmailReports/Summary/Content.php:620
+#: languages/aioseo-lite.php:5328
+msgid "Position"
+msgstr "Poziție"
+
+#: languages/aioseo-lite.php:2238
+msgid "Disconnect"
+msgstr "Deconectează"
+
+#: app/Common/Views/report/summary.php:156
+#: app/Common/Views/report/summary.php:253
+#: app/Common/Views/report/summary.php:356
+#: app/Common/Views/report/summary.php:433 languages/aioseo-lite.php:1633
+msgid "Clicks"
+msgstr "Clicuri"
+
+#: languages/aioseo-lite.php:8856
+msgid "Your URL is invalid."
+msgstr "URL-ul nu este valid."
+
+#: languages/aioseo-lite.php:8833
+msgid "Your target URL is not valid."
+msgstr "URL-ul pentru destinație nu este valid."
+
+#: languages/aioseo-lite.php:7529
+msgid "Total Keywords"
+msgstr "Total fraze cheie"
+
+#: languages/aioseo-lite.php:7523
+msgid "Total Clicks"
+msgstr "Total clicuri"
+
+#: languages/aioseo-lite.php:7505
+msgid "Top Pages"
+msgstr "Cele mai bune pagini"
+
+#: app/Common/Admin/Admin.php:685 languages/aioseo-lite.php:6187
+msgid "SEO Statistics"
+msgstr "Statistici SEO"
+
+#: languages/aioseo-lite.php:4043
+msgid "Last 7 Days"
+msgstr "Ultimele 7 zile"
+
+#: languages/aioseo-lite.php:4039
+msgid "Last 6 Months"
+msgstr "Ultimele 6 luni"
+
+#: languages/aioseo-lite.php:4036
+msgid "Last 3 Months"
+msgstr "Ultimele 3 luni"
+
+#: languages/aioseo-lite.php:4032
+msgid "Last 28 Days"
+msgstr "Ultimele 28 de zile"
+
+#: languages/aioseo-lite.php:3674
+msgid "in search results"
+msgstr "în rezultatele de căutare"
+
+#: languages/aioseo-lite.php:3232
+msgid "Google Search Console Integration"
+msgstr "Integrare cu Google Search Console"
+
+#: languages/aioseo-lite.php:1180
+msgid "Avg. Position"
+msgstr "Poziție medie"
+
+#. Translators: 1 - The number of points.
+#: languages/aioseo-lite.php:328
+msgid "%s point"
+msgid_plural "%s points"
+msgstr[0] "%s punct"
+msgstr[1] "%s puncte"
+msgstr[2] "%s de puncte"
+
+#. Translators: 1 - The number of clicks.
+#: languages/aioseo-lite.php:316
+msgid "%s click"
+msgid_plural "%s clicks"
+msgstr[0] "%s clic"
+msgstr[1] "%s clicuri"
+msgstr[2] "%s de clicuri"
+
+#: app/Common/Admin/Admin.php:232 app/Common/Admin/Admin.php:233
+#: languages/aioseo-lite.php:5951
+msgid "Search Statistics"
+msgstr "Statistici de căutare"
+
+#. Translators: 1 - The direction (up or down), 2 - The difference, 3 - "in
+#. search results", 4 - The first date, 5 - The second date.
+#: languages/aioseo-lite.php:42
+msgid "%1$s %2$s %3$s compared to the previous period (%4$s - %5$s)"
+msgstr "%1$s %2$s %3$s în comparație cu perioada anterioară (%4$s - %5$s)"
+
+#: languages/aioseo-lite.php:6137
+msgid "SEO Inspector"
+msgstr "Inspector SEO"
+
+#: languages/aioseo-lite.php:5397
+msgid "Post Types:"
+msgstr "Tipuri de articol:"
+
+#: languages/aioseo-lite.php:4701
+msgid "No keyphrase found"
+msgstr "Nu am găsit nicio frază cheie"
+
+#: languages/aioseo-lite.php:4386
+msgid "Meta Tags"
+msgstr "Taguri meta"
+
+#: languages/aioseo-lite.php:2396
+msgid "Edit Facebook Meta Data"
+msgstr "Editează metadatele Facebook"
+
+#: app/Common/Standalone/SeoPreview.php:268 languages/aioseo-lite.php:6152
+msgid "SEO Preview"
+msgstr "Previzualizare SEO"
+
+#: app/Common/Standalone/SeoPreview.php:167
+msgid "Edit User"
+msgstr "Editează utilizatorul"
+
+#: languages/aioseo-lite.php:6149
+msgid "SEO Overview"
+msgstr "Prezentare generală SEO"
+
+#: languages/aioseo-lite.php:1001
+msgid "Are you sure you want to delete this link?"
+msgstr "Sigur vrei să ștergi această legătură?"
+
+#: languages/aioseo-lite.php:989
+msgid "Are you sure you want to delete these links?"
+msgstr "Sigur vrei să ștergi aceste legături?"
+
+#: languages/aioseo-lite.php:8388
+msgid "Write an answer..."
+msgstr "Scrie un răspuns..."
+
+#: languages/aioseo-lite.php:8385
+msgid "Write a question..."
+msgstr "Scrie o întrebare..."
+
+#: languages/aioseo-lite.php:7999
+msgid "VAT ID:"
+msgstr "ID TVA:"
+
+#: languages/aioseo-lite.php:7462
+msgid "Too Many Words"
+msgstr "Prea multe cuvinte"
+
+#: languages/aioseo-lite.php:7412
+msgid "To let search engines know which profiles are associated with this site, enter them below:"
+msgstr "Pentru a arăta motoarelor de căutare care sunt profilurile asociate cu acest site, introdu-le mai jos:"
+
+#: languages/aioseo-lite.php:6631
+msgid "Table of Contents Settings"
+msgstr "Setări cuprins"
+
+#: languages/aioseo-lite.php:5716
+msgid "Reorder"
+msgstr "Reordonează"
+
+#: languages/aioseo-lite.php:5660
+msgid "Reduce Word Count"
+msgstr "Redu numărul de cuvinte"
+
+#: languages/aioseo-lite.php:4975
+msgid "Open Your RSS Feed"
+msgstr "Deschide fluxul RSS"
+
+#: languages/aioseo-lite.php:4523
+msgid "Needs improvement"
+msgstr "Necesită îmbunătățire"
+
+#: languages/aioseo-lite.php:4809
+msgid "Not Enough Words"
+msgstr "Numărul de cuvinte este insuficient"
+
+#: languages/aioseo-lite.php:4371
+msgid "Meta Description"
+msgstr "Descriere meta"
+
+#: languages/aioseo-lite.php:4181
+msgid "List Style"
+msgstr "Stil listă"
+
+#. Translators: 1 - Opening bold HTML tag, 2 - Closing bold HTML tag, 3 -
+#. Initial score range, 4 - Final score range.
+#: languages/aioseo-lite.php:434
+msgid "A very good score is between %1$s%3$d and %4$d%2$s."
+msgstr "Un punctaj foarte bun este între %1$s%3$d și %4$d%2$s."
+
+#: app/Common/Utils/Tags.php:573
+msgid "Parent Term"
+msgstr "Termen părinte"
+
+#: app/Common/Utils/Tags.php:1017
+msgid "Sample Parent Term Name"
+msgstr "Exemplu de nume pentru termenul părinte"
+
+#: app/Common/Utils/Tags.php:574
+msgid "The name of the parent term of the current term."
+msgstr "Numele termenului părinte pentru termenul curent."
+
+#. Translators: 1 - The singular label for the current post type.
+#: languages/aioseo-lite.php:8037
+msgid "View %1$s"
+msgstr "Vezi %1$s"
+
+#: languages/aioseo-lite.php:7838
+msgid "URL already exists."
+msgstr "URL-ul deja există."
+
+#. Translators: 1 - The post type plural name.
+#: languages/aioseo-lite.php:7520
+msgid "Total %1$s"
+msgstr "Total %1$s"
+
+#: languages/aioseo-lite.php:6174
+msgid "SEO Setup"
+msgstr "Inițializare SEO"
+
+#: languages/aioseo-lite.php:6078
+msgid "Select which Taxonomies should include an RSS feed."
+msgstr "Selectează care taxonomii trebuie să includă un flux RSS."
+
+#: languages/aioseo-lite.php:5744
+msgid "REST API support"
+msgstr "Suport pentru REST API"
+
+#: languages/aioseo-lite.php:5741
+msgid "REST API"
+msgstr "REST API"
+
+#: languages/aioseo-lite.php:5462
+msgid "Previous Scores"
+msgstr "Punctaje anterioare"
+
+#: languages/aioseo-lite.php:5350
+msgid "Post Comment Feeds"
+msgstr "Fluxuri pentru comentarii la articole"
+
+#: languages/aioseo-lite.php:5215
+msgid "Personal Options"
+msgstr "Opțiuni personale"
+
+#: languages/aioseo-lite.php:5378
+msgid "Post Type Archive Feeds"
+msgstr "Fluxuri pentru arhivă tipuri de articol"
+
+#: languages/aioseo-lite.php:4580
+msgid "New Score"
+msgstr "Punctaj nou"
+
+#: languages/aioseo-lite.php:3594
+msgid "Import Additional Pages"
+msgstr "Importă pagini suplimentare"
+
+#: languages/aioseo-lite.php:3129
+msgid "Global RSS Feed"
+msgstr "Flux RSS global"
+
+#: languages/aioseo-lite.php:3123
+msgid "Global Comments RSS Feed"
+msgstr "Flux RSS global pentru comentarii"
+
+#. Translators: 1 - A noun for something that's being edited ("Post", "Page",
+#. "Article", "Product", etc.).
+#: app/Common/Standalone/SeoPreview.php:152 languages/aioseo-lite.php:2393
+msgid "Edit %1$s"
+msgstr "Editează %1$s"
+
+#: languages/aioseo-lite.php:2144
+msgid "Delete Selected Pages"
+msgstr "Șterge paginile selectate"
+
+#: languages/aioseo-lite.php:2132
+msgid "Delete Page"
+msgstr "Șterge pagina"
+
+#: languages/aioseo-lite.php:1961
+msgid "Customer Data"
+msgstr "Date client"
+
+#: languages/aioseo-lite.php:1911
+msgid "Current Score"
+msgstr "Punctaj actual"
+
+#: languages/aioseo-lite.php:1521
+msgid "Choose a Post Type"
+msgstr "Alege un tip de articol"
+
+#: languages/aioseo-lite.php:1106
+msgid "Author Feeds"
+msgstr "Fluxuri pentru autori"
+
+#: languages/aioseo-lite.php:1092
+msgid "Attachments Feed"
+msgstr "Fluxuri pentru atașamente"
+
+#. Translators: 1 - "Clarity".
+#: languages/aioseo-lite.php:255
+msgid "%1$s Project ID"
+msgstr "ID proiect %1$s"
+
+#. Translators: 1 - The plugin shortname ("AIOSEO").
+#: languages/aioseo-lite.php:243
+msgid "%1$s Overview"
+msgstr "Prezentare generală %1$s"
+
+#: app/Common/Utils/Tags.php:329
+msgid "Description for the current media file."
+msgstr "Descriere pentru fișierul media curent."
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: app/Common/Admin/Dashboard.php:64
+msgid "%s Overview"
+msgstr "Prezentare generală %s"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: app/Common/Admin/Dashboard.php:42
+msgid "%s Setup"
+msgstr "Inițializare %s"
+
+#: app/Common/Views/admin/settings-page.php:180
+msgid "View supported browsers"
+msgstr "Vezi navigatoarele acceptate"
+
+#: app/Common/Views/admin/settings-page.php:162
+msgid "Resolve This Issue"
+msgstr "Rezolvă această problemă"
+
+#: languages/aioseo-lite.php:2314
+msgid "Don't update the modified date"
+msgstr "Nu actualiza data modificării"
+
+#: languages/aioseo-lite.php:4943
+msgid "Open Redirects"
+msgstr "Deschide redirecționările"
+
+#: languages/aioseo-lite.php:3151
+msgid "Go to Social Networks"
+msgstr "Mergi la rețelele sociale"
+
+#: languages/aioseo-lite.php:4927
+msgid "Open Graph"
+msgstr "Open Graph"
+
+#. Translators: Minimum input length in characters to start searching posts in
+#. the "Insert/edit link" modal.
+#: app/Common/Admin/Admin.php:361
+msgctxt "minimum input length for searching post links"
+msgid "3"
+msgstr "3"
+
+#: app/Common/Admin/Admin.php:346
+msgid "Insert/edit link"
+msgstr "Inserează/editează legătura"
+
+#: languages/aioseo-lite.php:3256
+msgid "Got It!"
+msgstr "Am înțeles!"
+
+#: languages/aioseo-lite.php:5679
+msgid "Regenerate API Key"
+msgstr "Regenerează cheia API"
+
+#: languages/aioseo-lite.php:3762
+msgid "IndexNow API Key"
+msgstr "Cheie API IndexNow"
+
+#: languages/aioseo-lite.php:7763
+msgid "Update IndexNow"
+msgstr "Actualizează IndexNow"
+
+#: languages/aioseo-lite.php:6883
+msgid "The IndexNow addon is required to use this feature."
+msgstr "Ca să folosești această funcționalitate, ai nevoie de suplimentul IndexNow."
+
+#: languages/aioseo-lite.php:497
+msgid "Activate IndexNow"
+msgstr "Activează IndexNow"
+
+#. Translators: 1 - The post title.
+#: languages/aioseo-lite.php:4168
+msgid "Links & Suggestions for \"%1$s\""
+msgstr "Legături și sugestii pentru „%1$s”"
+
+#: languages/aioseo-lite.php:986
+msgid "Are you sure you want to delete all links?"
+msgstr "Sigur vrei să ștergi toate legăturile?"
+
+#: languages/aioseo-lite.php:2129
+msgid "Delete Link"
+msgstr "Șterge legătura"
+
+#: languages/aioseo-lite.php:7526
+msgid "Total External Links"
+msgstr "Total legături externe"
+
+#: languages/aioseo-lite.php:18
+msgid "# of Links"
+msgstr "nr. de legături"
+
+#: languages/aioseo-lite.php:7532
+msgid "Total Links"
+msgstr "Total legături"
+
+#: languages/aioseo-lite.php:2705
+msgid "External Links"
+msgstr "Legături externe"
+
+#: languages/aioseo-lite.php:992
+msgid "Are you sure you want to delete these pages?"
+msgstr "Sigur vrei să ștergi aceste pagini?"
+
+#: languages/aioseo-lite.php:1004
+msgid "Are you sure you want to delete this page?"
+msgstr "Sigur vrei să ștergi această pagină?"
+
+#: languages/aioseo-lite.php:5048
+msgid "other domains"
+msgstr "alte domenii"
+
+#: languages/aioseo-lite.php:5975
+msgid "See a Full Links Report"
+msgstr "Vezi un raport complet pentru legături"
+
+#: languages/aioseo-lite.php:5410
+msgid "Posts Crawled"
+msgstr "Articole accesate cu crawlere"
+
+#: languages/aioseo-lite.php:5042
+msgid "Orphaned posts are posts that have no inbound internal links yet and may be more difficult to find by search engines."
+msgstr "Articolele orfane sunt articole care nu au încă legături interne de intrare și pot fi găsite mai greu de motoarele de căutare."
+
+#: languages/aioseo-lite.php:5995
+msgid "See All Linking Opportunities"
+msgstr "Vezi toate oportunitățile pentru legături"
+
+#: languages/aioseo-lite.php:5039
+msgid "Orphaned Posts"
+msgstr "Articole orfane"
+
+#: languages/aioseo-lite.php:693
+msgid "Affiliate Links"
+msgstr "Legături afiliate"
+
+#: languages/aioseo-lite.php:4164
+msgid "Linking Opportunities"
+msgstr "Oportunități pentru legături"
+
+#: languages/aioseo-lite.php:4158
+msgid "Link Suggestions"
+msgstr "Sugestii de legături"
+
+#: languages/aioseo-lite.php:2697
+msgid "External"
+msgstr "Externe"
+
+#: languages/aioseo-lite.php:2297
+msgid "Domain"
+msgstr "Domeniu"
+
+#: languages/aioseo-lite.php:8460
+msgid "Yes, I want to delete all links"
+msgstr "Da, vreau să șterg toate legăturile"
+
+#: languages/aioseo-lite.php:8463
+msgid "Yes, I want to delete these links"
+msgstr "Da, vreau să șterg aceste legături"
+
+#: languages/aioseo-lite.php:8469
+msgid "Yes, I want to delete this link"
+msgstr "Da, vreau să șterg această legătură"
+
+#: languages/aioseo-lite.php:4698
+msgid "No items found."
+msgstr "Nu am găsit niciun element."
+
+#: languages/aioseo-lite.php:7757
+msgid "Update Addon"
+msgstr "Actualizează suplimentul"
+
+#. Translators: 1 - The type of link.
+#: languages/aioseo-lite.php:2126
+msgid "Delete All %1$s Links"
+msgstr "Șterge toate legăturile %1$s"
+
+#: languages/aioseo-lite.php:5107
+msgid "Overall Score"
+msgstr "Punctaj general"
+
+#: languages/aioseo-lite.php:8358
+msgid "Word Count"
+msgstr "Număr de cuvinte"
+
+#: languages/aioseo-lite.php:1476
+msgid "Character Count"
+msgstr "Număr de caractere"
+
+#: languages/aioseo-lite.php:6002
+msgid "See Orphaned Posts"
+msgstr "Vezi articolele orfane"
+
+#: languages/aioseo-lite.php:7456
+msgid "Too Long"
+msgstr "Prea lung"
+
+#: languages/aioseo-lite.php:7468
+msgid "Too Short"
+msgstr "Prea scurt"
+
+#: languages/aioseo-lite.php:4526
+msgid "Needs Improvement"
+msgstr "Necesită îmbunătățire"
+
+#: languages/aioseo-lite.php:1067
+msgid "At least one"
+msgstr "Cel puțin unul"
+
+#: languages/aioseo-lite.php:345
+msgid "10-15%"
+msgstr "10 - 15%"
+
+#: languages/aioseo-lite.php:349
+msgid "10-20%"
+msgstr "10 - 20%"
+
+#: languages/aioseo-lite.php:359
+msgid "20-30%"
+msgstr "20 - 30%"
+
+#: languages/aioseo-lite.php:1659
+msgid "Common Words"
+msgstr "Cuvinte uzuale"
+
+#: languages/aioseo-lite.php:4536
+msgid "Negative"
+msgstr "Negativ"
+
+#: languages/aioseo-lite.php:5336
+msgid "Positive"
+msgstr "Pozitiv"
+
+#: languages/aioseo-lite.php:4562
+msgid "Neutral"
+msgstr "Neutru"
+
+#: languages/aioseo-lite.php:7465
+msgid "Too Many Words 😑"
+msgstr "Prea multe cuvinte 😑"
+
+#: languages/aioseo-lite.php:5663
+msgid "Reduce Word Count 🙂"
+msgstr "Redu numărul de cuvinte 😑"
+
+#: languages/aioseo-lite.php:3637
+msgid "Important Issues"
+msgstr "Probleme importante"
+
+#: app/Common/Api/Plugins.php:77
+msgid "Plugin update failed. Please check permissions and try again."
+msgstr "Actualizarea modulului a eșuat. Te rog verifică permisiunile și încearcă din nou."
+
+#: languages/aioseo-lite.php:4812
+msgid "Not Enough Words 🙃"
+msgstr "Numărul de cuvinte este insuficient 🙃"
+
+#. Translators: 1 - The amount of errors.
+#: languages/aioseo-lite.php:106
+msgid "%1$s Error"
+msgid_plural "%1$s Errors"
+msgstr[0] "o eroare"
+msgstr[1] "%1$s erori"
+msgstr[2] "%1$s de erori"
+
+#: languages/aioseo-lite.php:5549
+msgid "Quick Links"
+msgstr "Legături rapide"
+
+#: languages/aioseo-lite.php:2440
+msgid "Email"
+msgstr "Email"
+
+#: languages/aioseo-lite.php:2755
+msgid "Fax"
+msgstr "Fax"
+
+#: languages/aioseo-lite.php:5218
+msgid "Phone"
+msgstr "Telefon"
+
+#: languages/aioseo-lite.php:6638
+msgid "Tax ID"
+msgstr "ID impozit"
+
+#: languages/aioseo-lite.php:7995
+msgid "Vat ID"
+msgstr "ID TVA"
+
+#. Translators: 1 - The plugin short name ("AIOSEO"), 2 - "Pro" string.
+#: languages/aioseo-lite.php:7794
+msgid "Upgrade to %1$s %2$s"
+msgstr "Actualizează la %1$s %2$s"
+
+#: languages/aioseo-lite.php:3944
+msgid "Join Our Community"
+msgstr "Alătură-te comunității noastre"
+
+#: languages/aioseo-lite.php:8553
+msgid "You currently don't have permission to activate this addon. Please ask a site administrator to activate first."
+msgstr "Nu ai permisiunea să activezi acest supliment. Te rog cere-i unui administrator de site să-l activeze."
+
+#: languages/aioseo-lite.php:5074
+msgid "Our Opening Hours:"
+msgstr "Programul nostru de lucru:"
+
+#: languages/aioseo-lite.php:2455
+msgid "Email:"
+msgstr "Email:"
+
+#: languages/aioseo-lite.php:2762
+msgid "Fax:"
+msgstr "Fax:"
+
+#: languages/aioseo-lite.php:5230
+msgid "Phone:"
+msgstr "Telefon:"
+
+#: languages/aioseo-lite.php:642
+msgid "Address:"
+msgstr "Adresă:"
+
+#: app/Common/Views/sitemap/xsl/templates/empty-sitemap.php:37
+msgid "Back to Homepage"
+msgstr "Înapoi la prima pagină"
+
+#: app/Common/Views/sitemap/xsl/templates/empty-sitemap.php:32
+msgid "Whoops!"
+msgstr "Hopa!"
+
+#: app/Common/Views/sitemap/xsl/styles.php:103
+msgid "Back"
+msgstr "Înapoi"
+
+#. Translators: 1 - The "start-end" pagination results, 2 - Total items.
+#: app/Common/Views/sitemap/xsl/partials/pagination.php:42
+msgid "Showing %1$s of %2$s"
+msgstr "Arăt %1$s din %2$s"
+
+#: app/Common/Views/sitemap/xsl/default.php:282
+msgid "Images"
+msgstr "Imagini"
+
+#: app/Common/Views/sitemap/xsl/templates/empty-sitemap.php:39
+msgid "Configure Sitemap"
+msgstr "Configurează hărțile site"
+
+#: app/Common/Views/sitemap/xsl/templates/empty-sitemap.php:34
+msgid "There are no posts here"
+msgstr "Nu există articole aici"
+
+#: app/Common/Sitemap/Xsl.php:42
+msgid "Post Archive"
+msgstr "Arhivă articole"
+
+#: app/Common/Options/Options.php:574
+msgid "404 - Page Not Found"
+msgstr "Eroare 404 - pagină negăsită"
+
+#: app/Common/Options/Options.php:573
+msgid "Search Results for"
+msgstr "Rezultate de căutare pentru"
+
+#: languages/aioseo-lite.php:3221
+msgid "Google Reviews"
+msgstr "Recenzii Google"
+
+#: languages/aioseo-lite.php:851
+msgid "An error occurred while fetching keyphrases. Please try again later."
+msgstr "A apărut o eroare în timpul aducerii frazelor cheie. Te rog reîncearcă mai târziu."
+
+#: languages/aioseo-lite.php:8570
+msgid "You have exceeded the limit for requests. Please try again later."
+msgstr "Ai depășit numărul maxim de cereri. Te rog reîncearcă mai târziu."
+
+#: languages/aioseo-lite.php:4336
+msgid "Map Display"
+msgstr "Afișare hartă"
+
+#: languages/aioseo-lite.php:6299
+msgid "Show icon"
+msgstr "Arată iconul"
+
+#: languages/aioseo-lite.php:6311
+msgid "Show label"
+msgstr "Arată eticheta"
+
+#: languages/aioseo-lite.php:4339
+msgid "Map Preview"
+msgstr "Previzualizare hartă"
+
+#: languages/aioseo-lite.php:8752
+msgid "Your post needs improvement!"
+msgstr "Articolul necesită îmbunătățiri!"
+
+#. Translators: 1 - How many errors were found.
+#: languages/aioseo-lite.php:110
+msgid "%1$s error found!"
+msgid_plural "%1$s errors found!"
+msgstr[0] "Am găsit o eroare!"
+msgstr[1] "Am găsit %1$s erori!"
+msgstr[2] "Am găsit %1$s de erori!"
+
+#: app/Common/Api/Tools.php:238
+msgid ".htaccess file is empty."
+msgstr "Fișierul .htaccess este gol."
+
+#: languages/aioseo-lite.php:8065
+msgid "Visibility"
+msgstr "Vizibilitate"
+
+#: languages/aioseo-lite.php:4657
+msgid "No focus keyphrase!"
+msgstr "Nu ai o frază cheie!"
+
+#: languages/aioseo-lite.php:1797
+msgid "Contributor"
+msgstr "Contributor"
+
+#. Translators: 1 - A URL.
+#: languages/aioseo-lite.php:2360
+msgid "e.g. %1$s"
+msgstr "de exemplu, %1$s"
+
+#: languages/aioseo-lite.php:2038
+msgid "Dedicated Page"
+msgstr "Pagină dedicată"
+
+#: app/Common/Views/sitemap/xsl/default.php:200 languages/aioseo-lite.php:5517
+msgid "Publication Date"
+msgstr "Data publicării"
+
+#. Translators: 1 - The name of the WP role, 2 - Opening bold tag, 3 - Closing
+#. bold tag, 4 - Plugin Name ("All in One SEO").
+#: languages/aioseo-lite.php:1427
+msgid "By default the %1$s role %2$shas no access%3$s to %4$s settings."
+msgstr "Implicit, rolul de %1$s %2$snu are access%3$s la setările %4$s."
+
+#: languages/aioseo-lite.php:1589
+msgid "Click here to learn more"
+msgstr "Dă clic aici pentru a afla mai multe"
+
+#: languages/aioseo-lite.php:1019
+msgid "Are you sure you want to restore this backup?"
+msgstr "Sigur vrei să restaurezi această copie de siguranță?"
+
+#: languages/aioseo-lite.php:998
+msgid "Are you sure you want to delete this backup?"
+msgstr "Sigur vrei să ștergi această copie de siguranță?"
+
+#: app/Common/Views/sitemap/html/widget-options.php:172
+msgid "Enter a comma-separated list of term IDs."
+msgstr "Introdu o listă cu ID-uri termeni, separate cu virgulă."
+
+#: app/Common/Views/sitemap/html/widget-options.php:158
+msgid "Enter a comma-separated list of post IDs."
+msgstr "Introdu o listă cu ID-uri articole, separate cu virgulă."
+
+#: app/Common/Views/sitemap/html/widget-options.php:68
+#: languages/aioseo-lite.php:6334
+msgid "Show Publication Date"
+msgstr "Arată data publicării"
+
+#: app/Common/Views/sitemap/html/widget-options.php:52
+#: languages/aioseo-lite.php:6317
+msgid "Show Labels"
+msgstr "Arată etichetele"
+
+#: app/Common/Views/sitemap/html/widget-options.php:36
+#: languages/aioseo-lite.php:1663
+msgid "Compact Archives"
+msgstr "Arhive compacte"
+
+#: app/Common/Views/sitemap/html/compact-archive.php:12
+msgid "No date archives could be found."
+msgstr "Nu am găsit nicio arhivă de date."
+
+#: languages/aioseo-lite.php:5401
+msgid "Post/Term ID"
+msgstr "ID articol/termen"
+
+#: languages/aioseo-lite.php:4059
+msgid "Last Updated Date"
+msgstr "Data ultimei actualizări"
+
+#: languages/aioseo-lite.php:8475
+msgid "Yes, I want to restore this backup"
+msgstr "Da, vreau să șterg această copie de siguranță"
+
+#: languages/aioseo-lite.php:8466
+msgid "Yes, I want to delete this backup"
+msgstr "Da, vreau să șterg această copie de siguranță"
+
+#: languages/aioseo-lite.php:8577
+msgid "You have new notifications!"
+msgstr "Ai notificări noi!"
+
+#: app/Common/Views/sitemap/html/widget-options.php:139
+#: languages/aioseo-lite.php:6472
+msgid "Sort Direction"
+msgstr "Direcție de sortare"
+
+#: app/Common/Views/sitemap/html/widget-options.php:127
+#: app/Common/Views/sitemap/xsl/default.php:112
+#: app/Common/Views/sitemap/xsl/default.php:322 languages/aioseo-lite.php:4056
+msgid "Last Updated"
+msgstr "Ultima actualizare"
+
+#: app/Common/Sitemap/Html/Sitemap.php:129 languages/aioseo-lite.php:6367
+msgid "Sitemap"
+msgstr "Hartă site"
+
+#: app/Common/Sitemap/Html/Frontend.php:174
+msgid "No posts/terms could be found."
+msgstr "Nu am găsit niciun articol/termen."
+
+#: app/Common/Views/sitemap/html/widget-options.php:130
+#: languages/aioseo-lite.php:798
+msgid "Alphabetical"
+msgstr "În ordine alfabetică"
+
+#: languages/aioseo-lite.php:6032
+msgid "Select Rule"
+msgstr "Selectează regula"
+
+#: languages/aioseo-lite.php:2555
+msgid "Enter a Locale Code, e.g.: en_GB, es_ES"
+msgstr "Introdu un cod de locală, de exemplu ro_RO, es_ES, en_GB"
+
+#: languages/aioseo-lite.php:2578
+msgid "Enter an IP Address"
+msgstr "Introdu o adresă IP"
+
+#: languages/aioseo-lite.php:6029
+msgid "Select Roles"
+msgstr "Selectează rolurile"
+
+#: languages/aioseo-lite.php:6050
+msgid "Select Status"
+msgstr "Selectează starea"
+
+#: languages/aioseo-lite.php:3956
+msgid "Key"
+msgstr "Cheie"
+
+#: languages/aioseo-lite.php:548
+msgid "Add Custom Rule"
+msgstr "Adaugă o regulă personalizată"
+
+#: languages/aioseo-lite.php:7992
+msgid "Value"
+msgstr "Valoare"
+
+#: languages/aioseo-lite.php:1947
+msgid "Custom Rules"
+msgstr "Reguli personalizate"
+
+#: languages/aioseo-lite.php:2598
+msgid "Enter the Server Name"
+msgstr "Introdu numele serverului"
+
+#: languages/aioseo-lite.php:6026
+msgid "Select a Value or Add a New One"
+msgstr "Selectează o valoare sau adaugă una nouă"
+
+#: languages/aioseo-lite.php:3364
+msgid "Help us improve"
+msgstr "Ajută-ne să îmbunătățim"
+
+#: languages/aioseo-lite.php:3473
+msgid "HTTP Header"
+msgstr "Antet HTTP"
+
+#: languages/aioseo-lite.php:1815
+msgid "Cookie"
+msgstr "Cookie"
+
+#: languages/aioseo-lite.php:4254
+msgid "Login Status"
+msgstr "Stare autentificare"
+
+#: languages/aioseo-lite.php:4117
+msgid "Libraries"
+msgstr "Biblioteci"
+
+#: languages/aioseo-lite.php:2775
+msgid "Feeds"
+msgstr "Fluxuri"
+
+#: languages/aioseo-lite.php:8364
+msgid "WordPress Filter"
+msgstr "Filtru WordPress"
+
+#: languages/aioseo-lite.php:8370
+msgid "WordPress User Roles"
+msgstr "Roluri de utilizator WordPress"
+
+#: languages/aioseo-lite.php:5669
+msgid "Referrer"
+msgstr "Referent"
+
+#. Translators: 1 - The name of a post type.
+#: app/Common/Breadcrumbs/Tags.php:233
+msgid "%1$s SKU"
+msgstr "SKU %1$s"
+
+#. Translators: 1 - The name of a post type.
+#: app/Common/Breadcrumbs/Tags.php:226
+msgid "%1$s Price"
+msgstr "Preț %1$s"
+
+#: app/Common/Breadcrumbs/Tags.php:215
+msgid "Post Type Name"
+msgstr "Nume tip de articol"
+
+#: app/Common/Breadcrumbs/Tags.php:210
+msgid "Archive format"
+msgstr "Format arhivă"
+
+#: languages/aioseo-lite.php:6290
+msgid "Show current item"
+msgstr "Arată elementul curent"
+
+#: languages/aioseo-lite.php:4155
+msgid "Link current item"
+msgstr "Leagă elementul curent"
+
+#: languages/aioseo-lite.php:1932
+msgid "Custom HTML templates"
+msgstr "Șabloane HTML personalizate"
+
+#: languages/aioseo-lite.php:2093
+msgid "Default template for all pages."
+msgstr "Șablon implicit pentru toate paginile."
+
+#: app/Common/Breadcrumbs/Tags.php:195 languages/aioseo-lite.php:2007
+msgid "Day"
+msgstr "Zi"
+
+#: app/Common/Breadcrumbs/Tags.php:185
+msgid "Year"
+msgstr "An"
+
+#: languages/aioseo-lite.php:7852
+msgid "Use a default template"
+msgstr "Folosește un șablon implicit"
+
+#: languages/aioseo-lite.php:6305
+msgid "Show Icons"
+msgstr "Arată iconuri"
+
+#: languages/aioseo-lite.php:6343
+msgid "Show Title"
+msgstr "Arată titlul"
+
+#: app/Common/Admin/Admin.php:677 languages/aioseo-lite.php:5644
+msgid "Redirection Manager"
+msgstr "Manager de redirecționări"
+
+#: languages/aioseo-lite.php:5686
+msgid "Regex"
+msgstr "Regex"
+
+#: languages/aioseo-lite.php:587
+msgid "Add Redirects"
+msgstr "Adaugă redirecționări"
+
+#: languages/aioseo-lite.php:5542
+msgid "Query Parameters:"
+msgstr "Parametri de interogare:"
+
+#: languages/aioseo-lite.php:584
+msgid "Add Redirect"
+msgstr "Adaugă redirecționare"
+
+#: languages/aioseo-lite.php:842
+msgid "An error occurred while adding your redirects. Please try again later."
+msgstr "A apărut o eroare în timpul adăugării redirecționărilor. Te rog reîncearcă mai târziu."
+
+#: languages/aioseo-lite.php:5636
+msgid "Redirect Type:"
+msgstr "Tip de redirecționare:"
+
+#: languages/aioseo-lite.php:8309
+msgid "Widget"
+msgstr "Piesă"
+
+#: languages/aioseo-lite.php:2263
+msgid "Display Info"
+msgstr "Afișează informații"
+
+#: languages/aioseo-lite.php:4436
+msgid "Modified Posts"
+msgstr "Articole modificate"
+
+#: languages/aioseo-lite.php:4323
+msgid "Manual Redirects"
+msgstr "Redirecționări manuale"
+
+#: languages/aioseo-lite.php:3525
+msgid "Ignore all parameters"
+msgstr "Ignoră toți parametrii"
+
+#: languages/aioseo-lite.php:341
+msgid "1 week"
+msgstr "O săptămână"
+
+#: languages/aioseo-lite.php:335
+msgid "1 day"
+msgstr "O zi"
+
+#: languages/aioseo-lite.php:338
+msgid "1 hour"
+msgstr "O oră"
+
+#: languages/aioseo-lite.php:4767
+msgid "No, I changed my mind"
+msgstr "Nu, m-am răzgândit"
+
+#: languages/aioseo-lite.php:7173
+msgid "This action cannot be undone."
+msgstr "Această acțiune nu poate fi anulată."
+
+#: languages/aioseo-lite.php:3495
+msgid "IDs"
+msgstr "ID-uri"
+
+#: languages/aioseo-lite.php:1754
+msgid "Contact Info"
+msgstr "Informații de contact"
+
+#: languages/aioseo-lite.php:1761
+msgid "Contact Page URL"
+msgstr "URL pagină Contact"
+
+#: languages/aioseo-lite.php:447
+msgid "About Page URL"
+msgstr "URL pagină Despre"
+
+#: languages/aioseo-lite.php:8206
+msgid "Website URL"
+msgstr "URL site web"
+
+#: languages/aioseo-lite.php:6302
+msgid "Show icons"
+msgstr "Arată iconuri"
+
+#: languages/aioseo-lite.php:6314
+msgid "Show labels"
+msgstr "Arată etichetele"
+
+#: languages/aioseo-lite.php:6480
+msgid "Source URL"
+msgstr "URL sursă"
+
+#: languages/aioseo-lite.php:5176
+msgid "Payment Methods Accepted"
+msgstr "Metode de plată acceptate"
+
+#: languages/aioseo-lite.php:1904
+msgid "Currencies Accepted"
+msgstr "Monede acceptate"
+
+#: languages/aioseo-lite.php:6486
+msgid "Source URLs"
+msgstr "URL-uri sursă"
+
+#: languages/aioseo-lite.php:7881
+msgid "Use Defaults"
+msgstr "Folosește valorile implicite"
+
+#: languages/aioseo-lite.php:2446
+msgid "Email Address"
+msgstr "Adresă email"
+
+#: languages/aioseo-lite.php:995
+msgid "Are you sure you want to delete these query args?"
+msgstr "Sigur vrei să ștergi aceste argumente de interogare?"
+
+#: languages/aioseo-lite.php:578
+msgid "Add New Redirection"
+msgstr "Adaugă redirecționare nouă"
+
+#: languages/aioseo-lite.php:5965
+msgid "Search URLs"
+msgstr "Caută URL-uri"
+
+#: languages/aioseo-lite.php:747
+msgid "All Groups"
+msgstr "Toate grupurile"
+
+#: languages/aioseo-lite.php:2791
+msgid "Filter by Group"
+msgstr "Filtrează după grup"
+
+#: languages/aioseo-lite.php:4200
+msgid "Loading..."
+msgstr "Încarc..."
+
+#: languages/aioseo-lite.php:6241
+msgid "Settings"
+msgstr "Setări"
+
+#: languages/aioseo-lite.php:3587
+msgid "Import / Export"
+msgstr "Import/export"
+
+#. Translators: 1 - A plugin name (e.g. "MonsterInsights", "Broken Link
+#. Checker", etc.).
+#: languages/aioseo-lite.php:6246
+msgid "Setup %1$s"
+msgstr "Inițializează %1$s"
+
+#. Translators: 1 - A plugin name (e.g. "MonsterInsights", "Broken Link
+#. Checker", etc.).
+#: languages/aioseo-lite.php:488
+msgid "Activate %1$s"
+msgstr "Activează %1$s"
+
+#. Translators: 1 - A plugin name (e.g. "MonsterInsights", "Broken Link
+#. Checker", etc.).
+#: languages/aioseo-lite.php:174
+msgid "%1$s is Installed & Active"
+msgstr "%1$s este instalat și activ"
+
+#. Translators: 1 - A plugin name (e.g. "MonsterInsights", "Broken Link
+#. Checker", etc.).
+#: app/Common/Api/Wizard.php:450 app/Common/Api/Wizard.php:463
+#: languages/aioseo-lite.php:3786
+msgid "Install %1$s"
+msgstr "Instalează %1$s"
+
+#: languages/aioseo-lite.php:5707
+msgid "Remove Keyphrase"
+msgstr "Înlătură fraza cheie"
+
+#: languages/aioseo-lite.php:566
+msgid "Add Keyphrase"
+msgstr "Adaugă o frază cheie"
+
+#: languages/aioseo-lite.php:7564
+msgid "Trend"
+msgstr "Tendință"
+
+#: languages/aioseo-lite.php:8077
+msgid "Volume"
+msgstr "Volum"
+
+#: languages/aioseo-lite.php:6337
+msgid "Show Results For:"
+msgstr "Arată rezultatele pentru:"
+
+#: languages/aioseo-lite.php:1376
+msgid "Bulk Actions"
+msgstr "Acțiuni în masă"
+
+#. Translators: 1 - The name of one of our partner plugins.
+#: languages/aioseo-lite.php:3202
+msgid "Google Analytics is now handled by %1$s."
+msgstr "Google Analytics este gestionat acum de %1$s."
+
+#: languages/aioseo-lite.php:4726
+msgid "No results"
+msgstr "Niciun rezultat"
+
+#: languages/aioseo-lite.php:5568
+msgid "Rating"
+msgstr "Evaluare"
+
+#: languages/aioseo-lite.php:2743
+msgid "FAQ"
+msgstr "Întrebări frecvente"
+
+#: app/Common/Utils/Tags.php:359
+msgid "The first name of the post author."
+msgstr "Prenumele autorului articolului."
+
+#: app/Common/Utils/Tags.php:354
+msgid "The display name of the post author."
+msgstr "Numele de afișat pentru autorul articolului."
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: languages/aioseo-lite.php:101
+msgid "%1$s Documentation"
+msgstr "Documentație %1$s "
+
+#: languages/aioseo-lite.php:945
+msgid "archive"
+msgstr "arhivă"
+
+#: languages/aioseo-lite.php:5811
+msgid "Sample short description for your product."
+msgstr "Exemplu descriere scurtă a produsului dumneavoastră."
+
+#: languages/aioseo-lite.php:2772
+msgid "Features:"
+msgstr "Funcționalități:"
+
+#: languages/aioseo-lite.php:1220
+msgid "Basic Guide to Google Search Console"
+msgstr "Ghid de bază pentru Google Search Console"
+
+#: languages/aioseo-lite.php:1217
+msgid "Basic Guide to Google Analytics"
+msgstr "Ghid de bază pentru Google Analytics"
+
+#: languages/aioseo-lite.php:8030
+msgid "Video Tutorials"
+msgstr "Tutoriale video"
+
+#. Translators: 1 - The abbreviated plugin name ("AIOSEO").
+#: languages/aioseo-lite.php:199
+msgid "%1$s Lite vs. Pro"
+msgstr "%1$s Lite versus Pro"
+
+#. Translators: 1 - The plugin short name ("AIOSEO Pro"), 2 - "Pro" string.
+#: languages/aioseo-lite.php:3797
+msgid "Installing %1$s %2$s"
+msgstr "Instalez %1$s %2$s"
+
+#: languages/aioseo-lite.php:3451
+msgid "How to Control Search Results"
+msgstr "Cum să controlezi rezultatele de căutare"
+
+#: languages/aioseo-lite.php:1252
+msgid "Best Practices for Domains and URLs"
+msgstr "Cele mai bune practici pentru domenii și URL-uri"
+
+#: languages/aioseo-lite.php:6008
+msgid "See our full documentation"
+msgstr "Consultă documentația noastră completă"
+
+#: languages/aioseo-lite.php:8049
+msgid "View all video tutorials"
+msgstr "Vezi toate tutorialele video"
+
+#: languages/aioseo-lite.php:415
+msgid "A short description for your product."
+msgstr "O descriere scurtă a produsului."
+
+#: languages/aioseo-lite.php:5492
+msgid "Product Short Description"
+msgstr "Descriere scurtă produs"
+
+#: languages/aioseo-lite.php:5923
+msgid "Search for an item..."
+msgstr "Caută un element..."
+
+#. Translators: 1 - An example URL (e.g. https://aioseo.com/example).
+#: languages/aioseo-lite.php:2559
+msgid "Enter a page URL, e.g. %1$s"
+msgstr "Introdu URL-ul unei pagini, de exemplu %1$s"
+
+#: languages/aioseo-lite.php:2416
+msgid "Edit Your Meta Description"
+msgstr "Editează descrierea meta"
+
+#. Translators: 1 - The length of the meta description as a number.
+#: languages/aioseo-lite.php:8712
+msgid "Your meta description is %1$d characters long, which is too long."
+msgstr "Descrierea ta meta are %1$d de caractere, este prea lungă."
+
+#: languages/aioseo-lite.php:4710
+msgid "No meta description was found for your page."
+msgstr "Nu am găsită nicio descriere meta pentru pagina ta."
+
+#: languages/aioseo-lite.php:2431
+msgid "Edit Your Page Title"
+msgstr "Editează titlul paginii"
+
+#. Translators: 1 - The length of the meta description as a number.
+#: languages/aioseo-lite.php:8716
+msgid "Your meta description is only %1$d characters long, which is too short."
+msgstr "Descrierea ta meta are numai %1$d caractere, este prea scurtă."
+
+#. Translators: 1 - The length of the meta description as a number.
+#: languages/aioseo-lite.php:6908
+msgid "The meta description is only %1$d characters long, which is too short."
+msgstr "Descrierea meta are numai %1$d caractere, este prea scurtă."
+
+#: languages/aioseo-lite.php:4707
+msgid "No meta description was found for the page."
+msgstr "Nu am găsită nicio descriere meta pentru pagină."
+
+#. Translators: 1 - The length of the meta description as a number.
+#: languages/aioseo-lite.php:8720
+msgid "Your meta description is set and is %1$d characters long."
+msgstr "Ai stabilit descrierea meta și are %1$d de caractere."
+
+#. Translators: 1 - The length of the meta description as a number.
+#: languages/aioseo-lite.php:6915
+msgid "The meta description is set and is %1$d characters long."
+msgstr "Ai stabilit descrierea meta și are %1$d de caractere."
+
+#. Translators: 1 - The length of the meta description as a number.
+#: languages/aioseo-lite.php:6904
+msgid "The meta description is %1$d characters long, which is too long."
+msgstr "Descrierea meta are %1$d de caractere, este prea lungă."
+
+#: languages/aioseo-lite.php:8843
+msgid "Your theme is not visible!"
+msgstr "Tema ta nu este vizibilă!"
+
+#. Translators: 1 - The name of the theme.
+#: languages/aioseo-lite.php:930
+msgid "Anyone can see that you are using the %1$s theme."
+msgstr "Oricine poate vedea că folosești tema %1$s."
+
+#: languages/aioseo-lite.php:7129
+msgid "There are no visible plugins."
+msgstr "Nu există module vizibile."
+
+#: languages/aioseo-lite.php:8586
+msgid "You have no visible plugins!"
+msgstr "Nu ai niciun modul vizibil."
+
+#: languages/aioseo-lite.php:7085
+msgid "The theme is not visible."
+msgstr "Tema nu este vizibilă."
+
+#: languages/aioseo-lite.php:5308
+msgid "Plugins from your website are publicly visible."
+msgstr "Modulele de pe site-ul tău web sunt vizibile public."
+
+#: languages/aioseo-lite.php:5305
+msgid "Plugins from the website are publicly visible."
+msgstr "Modulele de pe site-ul web sunt vizibile public."
+
+#: languages/aioseo-lite.php:8755
+msgid "Your response time is under 0.2 seconds."
+msgstr "Timpul de răspuns este sub 0,2 secunde."
+
+#. Translators: 1 - The length of the SEO title as a number.
+#: languages/aioseo-lite.php:7034
+msgid "The SEO title is set and is %1$d characters long."
+msgstr "Ai stabilit titlul SEO și are %1$d caractere."
+
+#: languages/aioseo-lite.php:6998
+msgid "The response time is under 0.2 seconds."
+msgstr "Timpul de răspuns este sub 0,2 secunde."
+
+#: languages/aioseo-lite.php:1895
+msgid "CSS:"
+msgstr "CSS:"
+
+#: languages/aioseo-lite.php:3932
+msgid "JavaScript:"
+msgstr "JavaScript:"
+
+#: languages/aioseo-lite.php:3571
+msgid "Images:"
+msgstr "Imagini:"
+
+#: languages/aioseo-lite.php:734
+msgid "All CSS files appear to be minified."
+msgstr "Toate fișierele CSS par să fie minificate."
+
+#: languages/aioseo-lite.php:6447
+msgid "Some CSS files don't seem to be minified."
+msgstr "Unele fișiere CSS nu par a fi minificate."
+
+#. Translators: 1 - The length of the SEO title as a number.
+#: languages/aioseo-lite.php:8774
+msgid "Your SEO title is set and is %1$d characters long."
+msgstr "Ai stabilit titlul SEO și are %1$d caractere."
+
+#. Translators: 1 - The total number of page requests.
+#: languages/aioseo-lite.php:6961
+msgid "The page makes %1$d requests."
+msgstr "Pagina face %1$d de cereri."
+
+#. Translators: 1 - The total number of page requests.
+#: languages/aioseo-lite.php:8746
+msgid "Your page makes %1$d requests."
+msgstr "Pagina face %1$d de cereri."
+
+#. Translators: 1 - The length of the SEO title as a number.
+#: languages/aioseo-lite.php:7026
+msgid "The SEO title is %1$d characters long, which is too long."
+msgstr "Titlul SEO are %1$d caractere, este prea lung."
+
+#. Translators: 1 - The total number of page requests.
+#: languages/aioseo-lite.php:7056
+msgid "The size of the HTML document is %1$d KB."
+msgstr "Dimensiunea documentului HTML este de %1$d Ko."
+
+#: languages/aioseo-lite.php:7270
+msgid "This is under the average of 33 KB."
+msgstr "Este sub media de 33 Ko."
+
+#: languages/aioseo-lite.php:7264
+msgid "This is over our recommendation of 50 KB."
+msgstr "Este peste recomandările noastre de 50 Ko."
+
+#. Translators: 1 - The length of the SEO title as a number.
+#: languages/aioseo-lite.php:8766
+msgid "Your SEO title is %1$d characters long, which is too long."
+msgstr "Titlul SEO are %1$d caractere, este prea lung."
+
+#. Translators: 1 - The length of the SEO title as a number.
+#: languages/aioseo-lite.php:8770
+msgid "Your SEO title is only %1$d characters long, which is too short."
+msgstr "Titlul SEO are numai %1$d caractere, este prea scurt."
+
+#: languages/aioseo-lite.php:7013
+msgid "The robots.txt file is missing or unavailable."
+msgstr "Fișierul robots.txt lipsește sau este indisponibil."
+
+#: languages/aioseo-lite.php:8133
+msgid "We found Schema.org data on the page."
+msgstr "Am găsit datele Schema.org în pagină."
+
+#: languages/aioseo-lite.php:8136
+msgid "We found Schema.org data on your page."
+msgstr "Am găsit datele Schema.org în pagina ta."
+
+#: languages/aioseo-lite.php:4733
+msgid "No Schema.org data was found on the page."
+msgstr "Nu am găsit datele Schema.org în pagină."
+
+#: languages/aioseo-lite.php:4736
+msgid "No Schema.org data was found on your page."
+msgstr "Nu am găsit datele Schema.org în pagina ta."
+
+#. Translators: 1 - The length of the SEO title as a number.
+#: languages/aioseo-lite.php:7030
+msgid "The SEO title is only %1$d characters long, which is too short."
+msgstr "Titlul SEO are numai %1$d caractere, este prea scurt."
+
+#: languages/aioseo-lite.php:2428
+msgid "Edit Your Page"
+msgstr "Editează-ți pagina"
+
+#: languages/aioseo-lite.php:8789
+msgid "Your site has a robots.txt file."
+msgstr "Site-ul tău are un fișier robots.txt."
+
+#: languages/aioseo-lite.php:7046
+msgid "The site has a robots.txt file."
+msgstr "Site-ul are un fișier robots.txt."
+
+#: languages/aioseo-lite.php:8114
+msgid "We couldn't find an SEO Title."
+msgstr "Nu am putut găsi un titlu SEO."
+
+#: languages/aioseo-lite.php:8758
+msgid "Your robots.txt file is missing or unavailable."
+msgstr "Fișierul robots.txt lipsește sau este indisponibil."
+
+#: languages/aioseo-lite.php:2708
+msgid "External:"
+msgstr "Extern:"
+
+#: languages/aioseo-lite.php:3865
+msgid "Internal:"
+msgstr "Intern:"
+
+#: languages/aioseo-lite.php:6453
+msgid "Some images on your page have no alt attribute."
+msgstr "Unele imagini din pagină nu au atributul alt."
+
+#: languages/aioseo-lite.php:6943
+msgid "The page has a correct number of internal and external links."
+msgstr "Pagina are un număr adecvat de legături interne și externe."
+
+#: languages/aioseo-lite.php:8739
+msgid "Your page has a correct number of internal and external links."
+msgstr "Pagina are un număr adecvat de legături interne și externe."
+
+#: languages/aioseo-lite.php:4690
+msgid "No internal links were found on the page."
+msgstr "Nu am găsit nicio legătură internă în pagină."
+
+#: languages/aioseo-lite.php:4693
+msgid "No internal links were found on your page."
+msgstr "Nu am găsit nicio legătură internă în pagina ta."
+
+#: languages/aioseo-lite.php:750
+msgid "All images on the page have alt attributes."
+msgstr "Toate imaginile din pagină au atribute alt."
+
+#: languages/aioseo-lite.php:753
+msgid "All images on your page have alt attributes."
+msgstr "Toate imaginile din pagina ta au atribute alt."
+
+#: languages/aioseo-lite.php:7450
+msgid "Too few internal links on the page."
+msgstr "Ai prea puține legături interne în pagină."
+
+#: languages/aioseo-lite.php:7453
+msgid "Too few internal links on your page."
+msgstr "Ai prea puține legături interne în pagina ta."
+
+#: languages/aioseo-lite.php:3300
+msgid "H2 tags were found on the page."
+msgstr "Am găsit taguri H2 în pagină."
+
+#: languages/aioseo-lite.php:3303
+msgid "H2 tags were found on your page."
+msgstr "Am găsit taguri H2 în pagina ta."
+
+#: languages/aioseo-lite.php:4670
+msgid "No H2 tags were found on the page."
+msgstr "Nu am găsit niciun tag H2 în pagină."
+
+#: languages/aioseo-lite.php:4673
+msgid "No H2 tags were found on your page."
+msgstr "Nu am găsit niciun tag H2 în pagina ta."
+
+#: languages/aioseo-lite.php:4889
+msgid "One H1 tag was found on the page."
+msgstr "Am găsit un tag H1 în pagină."
+
+#: languages/aioseo-lite.php:4892
+msgid "One H1 tag was found on your page."
+msgstr "Am găsit un tag H1 în pagina ta."
+
+#. Translators: 1 - The number of H1 tags found.
+#: languages/aioseo-lite.php:22
+msgid "%1$d H1 tags were found."
+msgstr "Am găsit %1$d taguri H1."
+
+#: languages/aioseo-lite.php:4667
+msgid "No H1 tag was found."
+msgstr "Nu am găsit niciun tag H1."
+
+#: languages/aioseo-lite.php:7821
+msgid "Upgrade Your Plan"
+msgstr "Actualizează-ți planul"
+
+#: languages/aioseo-lite.php:5584
+msgid "Read the Setup Guide"
+msgstr "Citește ghidul de inițializare"
+
+#: languages/aioseo-lite.php:4068
+msgid "Launch the Setup Wizard"
+msgstr "Rulează asistentul de inițializare"
+
+#: languages/aioseo-lite.php:4684
+msgid "No Index Paginated"
+msgstr "Fără index paginat"
+
+#: languages/aioseo-lite.php:5969
+msgid "Security"
+msgstr "Securitate"
+
+#: languages/aioseo-lite.php:6320
+msgid "Show Less"
+msgstr "Arată mai puțin"
+
+#: languages/aioseo-lite.php:6326
+msgid "Show More"
+msgstr "Arată mai mult"
+
+#: languages/aioseo-lite.php:1954
+msgid "Custom separator:"
+msgstr "Separator personalizat:"
+
+#: languages/aioseo-lite.php:7603
+msgid "Type"
+msgstr "Tip"
+
+#: languages/aioseo-lite.php:2250
+msgid "Dismissed Notifications"
+msgstr "Notificări respinse"
+
+#: languages/aioseo-lite.php:3454
+msgid "How to Get Started"
+msgstr "Cum să începi"
+
+#: app/Common/Views/sitemap/html/widget-options.php:133
+#: languages/aioseo-lite.php:3492
+msgid "ID"
+msgstr "ID"
+
+#: languages/aioseo-lite.php:1626
+msgid "Click to Copy"
+msgstr "Dă clic pentru a copia"
+
+#: languages/aioseo-lite.php:670
+msgid "Advanced SEO"
+msgstr "SEO avansat"
+
+#: languages/aioseo-lite.php:2293
+msgid "Docs"
+msgstr "Documente"
+
+#: languages/aioseo-lite.php:5894
+msgid "Search"
+msgstr "Căutare"
+
+#. Translators: 1 - Focus Keyphrase or Keyphrase.
+#: languages/aioseo-lite.php:191
+msgid "%1$s length"
+msgstr "Lungime %1$s"
+
+#. Translators: 1 - Focus Keyphrase or Keyphrase.
+#: languages/aioseo-lite.php:8631
+msgid "Your %1$s appears in the first paragraph. Well done!"
+msgstr "%1$s apare în primul paragraf. Foarte bine!"
+
+#. Translators: 1 - Focus Keyphrase or Keyphrase.
+#: languages/aioseo-lite.php:157
+msgid "%1$s in introduction"
+msgstr "%1$s în introducere"
+
+#: languages/aioseo-lite.php:8005
+msgid "very easy"
+msgstr "foarte ușor"
+
+#: languages/aioseo-lite.php:4427
+msgid "Mobile Snapshot"
+msgstr "Instantaneu pentru mobil"
+
+#: languages/aioseo-lite.php:8094
+msgid "Warnings"
+msgstr "Avertizări"
+
+#: languages/aioseo-lite.php:403
+msgid "a minute ago"
+msgstr "un minut în urmă"
+
+#: languages/aioseo-lite.php:394
+msgid "a few seconds ago"
+msgstr "acum câteva secunde"
+
+#. Translators: A number will be prepended to this string, e.g. "2 years ago".
+#: languages/aioseo-lite.php:8440
+msgid "years ago"
+msgstr "cu ani în urmă"
+
+#: languages/aioseo-lite.php:437
+msgid "a year ago"
+msgstr "acum un an"
+
+#. Translators: A number will be prepended to this string, e.g. "2 months ago".
+#: languages/aioseo-lite.php:4458
+msgid "months ago"
+msgstr "cu luni în urmă"
+
+#: languages/aioseo-lite.php:406
+msgid "a month ago"
+msgstr "acum o lună"
+
+#. Translators: A number will be prepended to this string, e.g. "2 days ago".
+#: languages/aioseo-lite.php:2014
+msgid "days ago"
+msgstr "acum câteva zile"
+
+#: languages/aioseo-lite.php:388
+msgid "a day ago"
+msgstr "acum o zi"
+
+#. Translators: A number will be prepended to this string, e.g. "2 minutes
+#. ago".
+#: languages/aioseo-lite.php:4415
+msgid "minutes ago"
+msgstr "acum câteva minute"
+
+#: languages/aioseo-lite.php:5836
+msgid "Save Changes"
+msgstr "Salvează modificările"
+
+#: languages/aioseo-lite.php:4358
+msgid "Max Video Preview"
+msgstr "Previzualizare video maximă"
+
+#: languages/aioseo-lite.php:4354
+msgid "Max Snippet"
+msgstr "Fragment maxim"
+
+#: languages/aioseo-lite.php:5766
+msgid "Robots meta:"
+msgstr "Robots meta:"
+
+#: languages/aioseo-lite.php:4714
+msgid "No ODP"
+msgstr "Fără ODP"
+
+#: languages/aioseo-lite.php:4740
+msgid "No Snippet"
+msgstr "Fără fragment"
+
+#: languages/aioseo-lite.php:4755
+msgid "No Translate"
+msgstr "Fără traducere"
+
+#: languages/aioseo-lite.php:4661
+msgid "No Follow"
+msgstr "Fără urmărire"
+
+#: languages/aioseo-lite.php:4681
+msgid "No Index"
+msgstr "Fără index"
+
+#: languages/aioseo-lite.php:4028
+msgid "Large"
+msgstr "Mare"
+
+#: languages/aioseo-lite.php:6508
+msgid "Standard"
+msgstr "Standard"
+
+#: languages/aioseo-lite.php:4350
+msgid "Max Image Preview"
+msgstr "Previzualizare imagine maximă"
+
+#: languages/aioseo-lite.php:4016
+msgid "Label:"
+msgstr "Etichetă:"
+
+#: languages/aioseo-lite.php:5998
+msgid "See Dismissed Notifications"
+msgstr "Vezi notificările respinse"
+
+#: languages/aioseo-lite.php:8580
+msgid "You have no new notifications."
+msgstr "Nu ai notificări noi."
+
+#: languages/aioseo-lite.php:6557
+msgid "Submit a Support Ticket"
+msgstr "Trimite un tichet pentru suport"
+
+#: languages/aioseo-lite.php:3068
+msgid "Get Support"
+msgstr "Ai acces la suport"
+
+#: languages/aioseo-lite.php:8043
+msgid "View All Documentation"
+msgstr "Vezi toată documentația"
+
+#: languages/aioseo-lite.php:8055
+msgid "View Documentation"
+msgstr "Vezi documentația"
+
+#: app/Common/Views/report/summary.php:133
+#: app/Common/Views/report/summary.php:230
+#: app/Common/Views/report/summary.php:341
+#: app/Common/Views/report/summary.php:418
+#: app/Common/Views/report/summary.php:601
+#: app/Common/Views/report/summary.php:742
+#: app/Common/Views/report/summary.php:867 languages/aioseo-lite.php:8040
+msgid "View All"
+msgstr "Vezi tot"
+
+#: languages/aioseo-lite.php:1636
+msgid "Close"
+msgstr "Închide"
+
+#: languages/aioseo-lite.php:4743
+msgid "No taxonomies available."
+msgstr "Nu sunt disponibile taxonomii."
+
+#: languages/aioseo-lite.php:4723
+msgid "No post types available."
+msgstr "Nu este disponibil niciun tip de articol."
+
+#: languages/aioseo-lite.php:6395
+msgid "Slug:"
+msgstr "Descriptor:"
+
+#: languages/aioseo-lite.php:903
+msgid "Analyzing..."
+msgstr "Analizez..."
+
+#: languages/aioseo-lite.php:4638
+msgid "No Archive"
+msgstr "Nicio arhivă"
+
+#: languages/aioseo-lite.php:8868
+msgid "Your Username:"
+msgstr "Numele tău de utilizator:"
+
+#: languages/aioseo-lite.php:7955
+msgid "Use the same username for multiple social networks"
+msgstr "Folosește același nume de utilizator pentru mai multe rețele sociale"
+
+#: languages/aioseo-lite.php:8883
+msgid "Your YouTube URL is invalid. Please check the format and try again."
+msgstr "URL-ul YouTube este invalid. Te rog verifică formatul și încearcă din nou."
+
+#: languages/aioseo-lite.php:3960
+msgid "Keyphrase"
+msgstr "Frază cheie"
+
+#. Translators: 1 - Focus Keyphrase or Keyphrase.
+#: languages/aioseo-lite.php:187
+msgid "%1$s is too long. Try to make it shorter."
+msgstr "%1$s este prea lungă. Încearcă să o scurtezi."
+
+#: languages/aioseo-lite.php:6779
+msgid "The content is below the minimum of words. Add more content."
+msgstr "Conținutul este sub numărul minim de cuvinte. Adaugă mai mult conținut."
+
+#: languages/aioseo-lite.php:1776
+msgid "Content length"
+msgstr "Lungime conținut"
+
+#: languages/aioseo-lite.php:7261
+msgid "This is far below the recommended minimum of words."
+msgstr "Este cu mult sub numărul minim de cuvinte recomandat."
+
+#: languages/aioseo-lite.php:6782
+msgid "The content length is ok. Good job!"
+msgstr "Lungimea conținutului este bună. Foarte bine!"
+
+#: languages/aioseo-lite.php:2829
+msgid "Focus keyphrase at the beginning of SEO Title"
+msgstr "Frază cheie la începutul titlului SEO"
+
+#: languages/aioseo-lite.php:2869
+msgid "Focus keyphrase used at the beginning of SEO title."
+msgstr "Fraza cheie este folosită la începutul titlului SEO."
+
+#: languages/aioseo-lite.php:3176
+msgid "Good job!"
+msgstr "Foarte bine!"
+
+#: languages/aioseo-lite.php:4647
+msgid "No content added yet."
+msgstr "Nu ai adăugat conținut până acum."
+
+#: languages/aioseo-lite.php:2866
+msgid "Focus keyphrase not found in the URL."
+msgstr "Fraza cheie nu este în URL."
+
+#: languages/aioseo-lite.php:2857
+msgid "Focus keyphrase in URL"
+msgstr "Frază cheie în URL"
+
+#: languages/aioseo-lite.php:2872
+msgid "Focus keyphrase used in the URL."
+msgstr "Fraza cheie este folosită în URL."
+
+#: languages/aioseo-lite.php:7558
+msgid "Transition words"
+msgstr "Cuvinte de tranziție"
+
+#: languages/aioseo-lite.php:3278
+msgid "Great! You are linking to external resources."
+msgstr "Foarte bine! Te-ai legat la resurse externe."
+
+#: languages/aioseo-lite.php:2835
+msgid "Focus keyphrase found in content."
+msgstr "Am găsit fraza cheie în conținut."
+
+#: languages/aioseo-lite.php:7088
+msgid "The title is over 60 characters."
+msgstr "Titlul are peste 60 de caractere."
+
+#: languages/aioseo-lite.php:7091
+msgid "The title is too short."
+msgstr "Titlul este prea scurt."
+
+#: languages/aioseo-lite.php:5266
+msgid "Please add a title first."
+msgstr "Te rog adaugă mai întâi un titlu."
+
+#: languages/aioseo-lite.php:3272
+msgid "Great job!"
+msgstr "Foarte bine!"
+
+#: languages/aioseo-lite.php:5270
+msgid "Please add some content first."
+msgstr "Te rog adaugă mai întâi un conținut."
+
+#: languages/aioseo-lite.php:2860
+msgid "Focus keyphrase not found in content."
+msgstr "Nu am găsit fraza cheie în conținut."
+
+#: languages/aioseo-lite.php:2842
+msgid "Focus keyphrase in content"
+msgstr "Frază cheie în conținut"
+
+#: languages/aioseo-lite.php:6108
+msgid "Sentences length"
+msgstr "Lungime propoziții"
+
+#: languages/aioseo-lite.php:6104
+msgid "Sentence length is looking great!"
+msgstr "Lungimea propozițiilor este foarte bună!"
+
+#: languages/aioseo-lite.php:6911
+msgid "The meta description is over 160 characters."
+msgstr "Descrierea meta are peste 160 de caractere."
+
+#: languages/aioseo-lite.php:4704
+msgid "No meta description has been specified. Search engines will display copy from the page instead. Make sure to write one!"
+msgstr "Nu ai specificat o descriere meta. Motoarele de căutare vor afișa o porțiune de text din pagină. Asigură-te că scrii una!"
+
+#: languages/aioseo-lite.php:8645
+msgid "Your content contains images and/or video(s)."
+msgstr "Conținutul tău are imagini și/sau videouri."
+
+#. Translators: 1 - Focus Keyphrase or Keyphrase.
+#: languages/aioseo-lite.php:122
+msgid "%1$s found in meta description."
+msgstr "Am găsit %1$s în descrierea meta."
+
+#. Translators: 1 - Focus Keyphrase or Keyphrase.
+#: languages/aioseo-lite.php:161
+msgid "%1$s in meta description"
+msgstr "%1$s în descrierea meta"
+
+#. Translators: 1 - Focus Keyphrase or Keyphrase.
+#: languages/aioseo-lite.php:227
+msgid "%1$s not found in meta description."
+msgstr "Nu am găsit %1$s în descrierea meta."
+
+#: languages/aioseo-lite.php:2863
+msgid "Focus keyphrase not found in SEO title."
+msgstr "Fraza cheie nu este în titlul SEO."
+
+#: languages/aioseo-lite.php:2846
+msgid "Focus keyphrase in SEO title"
+msgstr "Frază cheie în titlul SEO"
+
+#: languages/aioseo-lite.php:2838
+msgid "Focus keyphrase found in SEO title."
+msgstr "Fraza cheie este în titlul SEO."
+
+#. Translators: 1 - Focus Keyphrase or Keyphrase.
+#: languages/aioseo-lite.php:8635
+msgid "Your %1$s does not appear in the first paragraph. Make sure the topic is clear immediately."
+msgstr "%1$s nu apare în primul paragraf. Asigură-te că o pui acolo imediat."
+
+#: languages/aioseo-lite.php:2819
+msgid "Focus keyphrase"
+msgstr "Frază cheie"
+
+#. Translators: 1 - Focus Keyphrase or Keyphrase.
+#: languages/aioseo-lite.php:178
+msgid "%1$s is slightly long. Try to make it shorter."
+msgstr "%1$s este puțin cam lungă. Încearcă să o scurtezi."
+
+#. Translators: 1 - Focus Keyphrase or Keyphrase.
+#: languages/aioseo-lite.php:4634
+msgid "No %1$s was set. Set a %1$s in order to calculate your SEO score."
+msgstr "Nu ai stabilit o %1$s. Setează o %1$s pentru a calcula punctajul SEO."
+
+#: languages/aioseo-lite.php:2832
+msgid "Focus keyphrase doesn't appear at the beginning of SEO title."
+msgstr "Fraza cheie nu apare la începutul titlului SEO."
+
+#: languages/aioseo-lite.php:2853
+msgid "Focus keyphrase in Subheadings"
+msgstr "Frază cheie în subtitluri"
+
+#: languages/aioseo-lite.php:8723
+msgid "Your MySpace URL is invalid. Please check the format and try again."
+msgstr "URL-ul MySpace este invalid. Te rog verifică formatul și încearcă din nou."
+
+#: languages/aioseo-lite.php:8871
+msgid "Your Wikipedia URL is invalid. Please check the format and try again."
+msgstr "URL-ul Wikipedia este invalid. Te rog verifică formatul și încearcă din nou."
+
+#: languages/aioseo-lite.php:8817
+msgid "Your SoundCloud URL is invalid. Please check the format and try again."
+msgstr "URL-ul SoundCloud este invalid. Te rog verifică formatul și încearcă din nou."
+
+#: languages/aioseo-lite.php:8880
+msgid "Your Yelp URL is invalid. Please check the format and try again."
+msgstr "URL-ul Yelp este invalid. Te rog verifică formatul și încearcă din nou."
+
+#: languages/aioseo-lite.php:8849
+msgid "Your Tumblr URL is invalid. Please check the format and try again."
+msgstr "URL-ul Tumblr este invalid. Te rog verifică formatul și încearcă din nou."
+
+#: languages/aioseo-lite.php:8708
+msgid "Your LinkedIn URL is invalid. Please check the format and try again."
+msgstr "URL-ul LinkedIn este invalid. Te rog verifică formatul și încearcă din nou."
+
+#: languages/aioseo-lite.php:8749
+msgid "Your Pinterest URL is invalid. Please check the format and try again."
+msgstr "URL-ul Pinterest este invalid. Te rog verifică formatul și încearcă din nou."
+
+#: languages/aioseo-lite.php:8693
+msgid "Your Instagram URL is invalid. Please check the format and try again."
+msgstr "URL-ul Instagram este invalid. Te rog verifică formatul și încearcă din nou."
+
+#: languages/aioseo-lite.php:8654
+msgid "Your Facebook URL is invalid. Please check the format and try again."
+msgstr "URL-ul Facebook este invalid. Te rog verifică formatul și încearcă din nou."
+
+#: languages/aioseo-lite.php:845
+msgid "An error occurred while analyzing your site."
+msgstr "A apărut o eroare în timpul analizării site-ului tău."
+
+#: languages/aioseo-lite.php:8730
+msgid "Your Overall Site Score"
+msgstr "Punctaj general pentru site-ul tău"
+
+#: languages/aioseo-lite.php:8046
+msgid "View all tags"
+msgstr "Vezi toate tagurile"
+
+#: languages/aioseo-lite.php:1619
+msgid "Click on the tags below to insert variables into your template."
+msgstr "Dă clic pe tagurile de mai jos pentru a insera variabile în șablon."
+
+#: languages/aioseo-lite.php:5465
+msgid "Price Indicator"
+msgstr "Indicator de preț"
+
+#. Translators: 1 - Initial score range, 2 - Final score range.
+#: languages/aioseo-lite.php:429
+msgid "A very good score is between %1$d and %2$d."
+msgstr "Un punctaj foarte bun este între %1$d și %2$d."
+
+#: languages/aioseo-lite.php:5221
+msgid "Phone number"
+msgstr "Număr de telefon"
+
+#: languages/aioseo-lite.php:8877
+msgid "Your X (Twitter) URL is invalid. Please check the format and try again."
+msgstr "URL-ul X (Twitter) nu este valid. Te rog să verifici formatul și să încerci din nou."
+
+#: languages/aioseo-lite.php:6404
+msgid "Smart Redirects + 404 Detection"
+msgstr "Redirecționări inteligente și detectare eroare 404 "
+
+#: languages/aioseo-lite.php:3386
+msgid "Hide"
+msgstr "Ascunde"
+
+#: languages/aioseo-lite.php:6273
+msgid "Show"
+msgstr "Arată"
+
+#: languages/aioseo-lite.php:5495
+msgid "Products & Entertainment"
+msgstr "Produse și divertisment"
+
+#: languages/aioseo-lite.php:5260
+msgid "Places"
+msgstr "Locuri"
+
+#: languages/aioseo-lite.php:5185
+msgid "People"
+msgstr "Oameni"
+
+#: languages/aioseo-lite.php:5032
+msgid "Organizations"
+msgstr "Organizații"
+
+#: languages/aioseo-lite.php:3291
+msgid "Groups"
+msgstr "Grupuri"
+
+#: languages/aioseo-lite.php:1396
+msgid "Businesses"
+msgstr "Afaceri"
+
+#: languages/aioseo-lite.php:521
+msgid "Activities"
+msgstr "Activități"
+
+#: languages/aioseo-lite.php:6860
+msgid "The geographic area where a service or offered item is provided."
+msgstr "Zona geografică în care este furnizat un serviciu sau un produs."
+
+#: languages/aioseo-lite.php:5450
+msgid "Preview"
+msgstr "Previzualizează"
+
+#: languages/aioseo-lite.php:1639
+msgid "Close and Exit Wizard Without Saving"
+msgstr "Închide și ieși din asistentul de inițializare fără a salva"
+
+#: languages/aioseo-lite.php:1354
+msgid "Breadcrumbs"
+msgstr "Firimituri"
+
+#: languages/aioseo-lite.php:8212
+msgid "Websites"
+msgstr "Site-uri web"
+
+#: languages/aioseo-lite.php:6642
+msgid "Tax ID:"
+msgstr "ID impozit:"
+
+#: languages/aioseo-lite.php:1583
+msgid "Cleared"
+msgstr "Șters"
+
+#: languages/aioseo-lite.php:4263
+msgid "Logs"
+msgstr "Jurnale"
+
+#: languages/aioseo-lite.php:4770
+msgid "No, I need to make a backup"
+msgstr "Nu, trebuie să fac o copie de siguranță"
+
+#: languages/aioseo-lite.php:8453
+msgid "Yes, I have a backup and want to reset the settings"
+msgstr "Da, am o copie de siguranță și vreau să resetez setările"
+
+#: languages/aioseo-lite.php:1016
+msgid "Are you sure you want to reset the selected settings to default?"
+msgstr "Sigur vrei să resetezi setările selectate la valorile implicite?"
+
+#: languages/aioseo-lite.php:8783
+msgid "Your settings have been reset successfully!"
+msgstr "Setările tale au fost resetate cu succes!"
+
+#: languages/aioseo-lite.php:6038
+msgid "Select settings that you would like to reset:"
+msgstr "Selectează setările pe care vrei să le resetezi:"
+
+#: languages/aioseo-lite.php:6035
+msgid "Select Settings"
+msgstr "Selectează setările"
+
+#: languages/aioseo-lite.php:5733
+msgid "Reset / Restore Settings"
+msgstr "Resetează/restaurează setările"
+
+#: languages/aioseo-lite.php:2502
+msgid "Enable Schema Markup"
+msgstr "Activează Schema Markup"
+
+#: languages/aioseo-lite.php:5005
+msgid "Optimized Search Appearance"
+msgstr "Aspect în căutare optimizat"
+
+#. Translators: 1 - The current step count. 2 - The total step count.
+#: languages/aioseo-lite.php:6532
+msgid "Step %1$s of %2$s"
+msgstr "Pasul %1$s din %2$s"
+
+#: languages/aioseo-lite.php:5992
+msgid "See all features"
+msgstr "Vezi toate funcționalitățile"
+
+#: app/Lite/Views/taxonomy-upsell.php:866 languages/aioseo-lite.php:4092
+msgid "Learn more about all features"
+msgstr "Află mai multe despre toate funcționalitățile"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: languages/aioseo-lite.php:731
+msgid "All %1$s Settings"
+msgstr "Toate setările %1$s "
+
+#: languages/aioseo-lite.php:7382
+msgid "Title Separator"
+msgstr "Separator de titlu"
+
+#: languages/aioseo-lite.php:3412
+msgid "Home Page"
+msgstr "Prima pagină"
+
+#: languages/aioseo-lite.php:4003
+msgid "Knowledge Graph"
+msgstr "Knowledge Graph"
+
+#: languages/aioseo-lite.php:6206
+msgid "Separator Character"
+msgstr "Caracter pentru separator"
+
+#: languages/aioseo-lite.php:6308
+msgid "Show in Search Results"
+msgstr "Arată în rezultatele de căutare"
+
+#: languages/aioseo-lite.php:1623
+msgid "Click on the tags below to insert variables into your title."
+msgstr "Dă clic pe tagurile de mai jos pentru a insera variabile în titlu."
+
+#: languages/aioseo-lite.php:5247
+msgid "Pinterest account"
+msgstr "Cont Pinterest"
+
+#: languages/aioseo-lite.php:1258
+msgid "Bing Verification Code"
+msgstr "Cod de confirmare pentru Bing"
+
+#: languages/aioseo-lite.php:8426
+msgid "Yandex Verification Code"
+msgstr "Cod de confirmare pentru Yandex"
+
+#: languages/aioseo-lite.php:1204
+msgid "Baidu Verification Code"
+msgstr "Cod de confirmare pentru Baidu"
+
+#. Translators: 1 - "Baidu Webmaster Tools".
+#: languages/aioseo-lite.php:3085
+msgid "Get your Baidu verification code in %1$s."
+msgstr "Ia-ți codul de confirmare pentru Baidu din %1$s."
+
+#. Translators: 1 - "Yandex Webmaster Tools".
+#: languages/aioseo-lite.php:3105
+msgid "Get your Yandex verification code in %1$s."
+msgstr "Ia-ți codul de confirmare pentru Yandex din %1$s."
+
+#. Translators: 1 - "Bing Webmaster Tools".
+#: languages/aioseo-lite.php:3089
+msgid "Get your Bing verification code in %1$s."
+msgstr "Ia-ți codul de confirmare pentru Bing din %1$s."
+
+#. Translators: 1 - "Google Search Console".
+#: languages/aioseo-lite.php:3097
+msgid "Get your Google verification code in %1$s."
+msgstr "Ia-ți codul de confirmare pentru Google din %1$s."
+
+#. Translators: 1 - "Pinterest account".
+#: languages/aioseo-lite.php:3101
+msgid "Get your Pinterest verification code in your %1$s."
+msgstr "Ia-ți codul de confirmare pentru Pinterest din %1$s."
+
+#: languages/aioseo-lite.php:6578
+msgid "Success!"
+msgstr "Succes!"
+
+#: languages/aioseo-lite.php:4418
+msgid "Miscellaneous Verification"
+msgstr "Diverse verificări"
+
+#: languages/aioseo-lite.php:6544
+msgid "Subcategory"
+msgstr "Subcategorie"
+
+#: languages/aioseo-lite.php:1907
+msgid "Current Item"
+msgstr "Element curent"
+
+#: app/Common/Breadcrumbs/Tags.php:180 languages/aioseo-lite.php:368
+msgid "404 Error Format"
+msgstr "Format eroare 404"
+
+#: languages/aioseo-lite.php:952
+msgid "Archive Format"
+msgstr "Format arhivă"
+
+#: languages/aioseo-lite.php:5237
+msgid "PHP Code"
+msgstr "Cod PHP"
+
+#: languages/aioseo-lite.php:3294
+msgid "Gutenberg Block"
+msgstr "Bloc Gutenberg"
+
+#: languages/aioseo-lite.php:8197
+msgid "Webmaster Tools Verification"
+msgstr "Verificare cu instrumente pentru webmasteri"
+
+#: languages/aioseo-lite.php:1345
+msgid "Breadcrumb Templates"
+msgstr "Șabloane firimituri"
+
+#: languages/aioseo-lite.php:1469
+msgid "Category Name"
+msgstr "Nume categorie"
+
+#: languages/aioseo-lite.php:1043
+msgid "Article Title"
+msgstr "Titlu articol"
+
+#: languages/aioseo-lite.php:1338
+msgid "Breadcrumb Prefix"
+msgstr "Prefix firimituri"
+
+#: languages/aioseo-lite.php:3433
+msgid "Homepage Link"
+msgstr "Legătură la prima pagină"
+
+#: languages/aioseo-lite.php:1341
+msgid "Breadcrumb Settings"
+msgstr "Setări firimituri"
+
+#: languages/aioseo-lite.php:3247
+msgid "Google Verification Code"
+msgstr "Cod de confirmare pentru Google"
+
+#: languages/aioseo-lite.php:2481
+msgid "Enable Breadcrumbs"
+msgstr "Activează firimituri"
+
+#: languages/aioseo-lite.php:545
+msgid "Add content before each post in your site feed."
+msgstr "Adaugă conținut înainte de fiecare articol în fluxul site-ului."
+
+#: languages/aioseo-lite.php:542
+msgid "Add content after each post in your site feed."
+msgstr "Adaugă conținut după fiecare articol în fluxul site-ului."
+
+#: languages/aioseo-lite.php:6287
+msgid "Show Breadcrumbs on Your Website"
+msgstr "Arată firimituri pe site-ul tău web"
+
+#: languages/aioseo-lite.php:5779
+msgid "RSS After Content"
+msgstr "RSS după conținut"
+
+#: languages/aioseo-lite.php:5782
+msgid "RSS Before Content"
+msgstr "RSS înainte de conținut"
+
+#: languages/aioseo-lite.php:6267
+msgid "Shortcode"
+msgstr "Scurt-cod"
+
+#: languages/aioseo-lite.php:4971
+msgid "Open Your RDF Feed"
+msgstr "Deschide fluxul RDF"
+
+#: languages/aioseo-lite.php:4081
+msgid "Learn more"
+msgstr "Învață mai multe"
+
+#. Translators: This refers to a discount (e.g. "As a valued user you receive
+#. 50%, automatically applied at checkout!").
+#: languages/aioseo-lite.php:4873
+msgid "off"
+msgstr "oprit"
+
+#: languages/aioseo-lite.php:727
+msgid "All (recommended)"
+msgstr "Toate (recomandat)"
+
+#: languages/aioseo-lite.php:1149
+msgid "Automatic Updates"
+msgstr "Actualizări automate"
+
+#: languages/aioseo-lite.php:916
+msgid "Announcements"
+msgstr "Anunțuri"
+
+#: languages/aioseo-lite.php:4123
+msgid "License"
+msgstr "Licență"
+
+#: languages/aioseo-lite.php:2937
+msgid "Free"
+msgstr "Gratuit"
+
+#. Translators: 1 - Plugin Short Name ("AIOSEO").
+#: languages/aioseo-lite.php:7644
+msgid "Uninstall %1$s"
+msgstr "Dezinstalează %1$s"
+
+#: languages/aioseo-lite.php:8606
+msgid "You will need to manually update everything."
+msgstr "Va trebui să actualizezi totul manual."
+
+#: languages/aioseo-lite.php:645
+msgid "Admin Bar Menu"
+msgstr "Meniu bară de administrare"
+
+#: languages/aioseo-lite.php:7845
+msgid "Usage Tracking"
+msgstr "Urmărire utilizare"
+
+#: languages/aioseo-lite.php:6258
+msgid "Setup Wizard"
+msgstr "Asistent de inițializare"
+
+#. Translators: 1 - "Pro".
+#: languages/aioseo-lite.php:7827
+msgid "upgrading to %1$s"
+msgstr "actualizând la %1$s"
+
+#: languages/aioseo-lite.php:4950
+msgid "Open Robots.txt"
+msgstr "Deschide Robots.txt"
+
+#: languages/aioseo-lite.php:2141
+msgid "Delete Rule"
+msgstr "Șterge regula"
+
+#: languages/aioseo-lite.php:2484
+msgid "Enable Custom Robots.txt"
+msgstr "Activează Robots.txt personalizat"
+
+#: languages/aioseo-lite.php:7571
+msgid "TruSEO Score & Content"
+msgstr "Punctaj și conținut TruSEO"
+
+#. Translators: 1 - Plugin Short Name ("AIOSEO").
+#: languages/aioseo-lite.php:7207
+msgid "This adds %1$s to the admin toolbar for easy access to your SEO settings."
+msgstr "Asta adaugă %1$s în bara de unelte din administrare pentru a accesa mai ușor setările SEO."
+
+#: languages/aioseo-lite.php:4411
+msgid "Minor Only"
+msgstr "Numai minore"
+
+#: languages/aioseo-lite.php:1984
+msgid "Dashboard Widgets"
+msgstr "Piese în Panou control"
+
+#. Translators: 1 - Date, 2 - Timestamp.
+#: languages/aioseo-lite.php:67
+msgid "%1$s at %2$s"
+msgstr "%1$s la %2$s"
+
+#: languages/aioseo-lite.php:7561
+msgid "Travel Agency"
+msgstr "Agenție de turism"
+
+#: languages/aioseo-lite.php:7535
+msgid "Tourist Information Center"
+msgstr "Centru de informare turistică"
+
+#: languages/aioseo-lite.php:6495
+msgid "Sports Activity Location"
+msgstr "Locație activități sportive"
+
+#: languages/aioseo-lite.php:6264
+msgid "Shopping Center"
+msgstr "Centru comercial"
+
+#: languages/aioseo-lite.php:6091
+msgid "Self Storage"
+msgstr "Depozit"
+
+#: languages/aioseo-lite.php:5620
+msgid "Recycling Center"
+msgstr "Centru de reciclare"
+
+#: languages/aioseo-lite.php:5596
+msgid "Real Estate Agent"
+msgstr "Agent imobiliar"
+
+#: languages/aioseo-lite.php:4361
+msgid "Medical Business"
+msgstr "Centru medical"
+
+#: languages/aioseo-lite.php:4241
+msgid "Lodging Business"
+msgstr "Cazare"
+
+#: languages/aioseo-lite.php:4120
+msgid "Library"
+msgstr "Bibliotecă"
+
+#: languages/aioseo-lite.php:4107
+msgid "Legal Service"
+msgstr "Servicii juridice"
+
+#: languages/aioseo-lite.php:3408
+msgid "Home & Construction Business"
+msgstr "Afaceri case și construcții"
+
+#: languages/aioseo-lite.php:3351
+msgid "Health & Beauty Business"
+msgstr "Centre de sănătate și frumusețe"
+
+#: languages/aioseo-lite.php:3259
+msgid "Government Office"
+msgstr "Birou guvernamental"
+
+#: languages/aioseo-lite.php:2884
+msgid "Food Establishment"
+msgstr "Unitate alimentară"
+
+#: languages/aioseo-lite.php:2794
+msgid "Financial Service"
+msgstr "Servicii financiare"
+
+#: languages/aioseo-lite.php:2617
+msgid "Entertainment Business"
+msgstr "Afaceri de divertisment "
+
+#: languages/aioseo-lite.php:2472
+msgid "Employment Agency"
+msgstr "Agenție pentru ocuparea forței de muncă"
+
+#: languages/aioseo-lite.php:2458
+msgid "Emergency Service"
+msgstr "Serviciul de urgență"
+
+#: languages/aioseo-lite.php:2341
+msgid "Dry Cleaning/Laundry"
+msgstr "Curățătorie chimică/spălătorie"
+
+#: languages/aioseo-lite.php:2150
+msgid "Dentist"
+msgstr "Dentist"
+
+#: languages/aioseo-lite.php:1499
+msgid "Childcare"
+msgstr "Îngrijirea copiilor"
+
+#: languages/aioseo-lite.php:1162
+msgid "Automotive Business"
+msgstr "Afaceri auto"
+
+#: languages/aioseo-lite.php:955
+msgid "Archive Organization"
+msgstr "Arhivă"
+
+#: languages/aioseo-lite.php:913
+msgid "Animal Shelter"
+msgstr "Adăpost pentru animale"
+
+#: languages/aioseo-lite.php:4514
+msgid "name"
+msgstr "nume"
+
+#: languages/aioseo-lite.php:1644
+msgid "Closed"
+msgstr "Închis"
+
+#: languages/aioseo-lite.php:4921
+msgid "Open 24h"
+msgstr "Deschis 24 de ore"
+
+#: languages/aioseo-lite.php:6606
+msgid "Sunday"
+msgstr "Duminică"
+
+#: languages/aioseo-lite.php:5816
+msgid "Saturday"
+msgstr "Sâmbătă"
+
+#: languages/aioseo-lite.php:2952
+msgid "Friday"
+msgstr "Vineri"
+
+#: languages/aioseo-lite.php:7343
+msgid "Thursday"
+msgstr "Joi"
+
+#: languages/aioseo-lite.php:8217
+msgid "Wednesday"
+msgstr "Miercuri"
+
+#: languages/aioseo-lite.php:7589
+msgid "Tuesday"
+msgstr "Marți"
+
+#: languages/aioseo-lite.php:4441
+msgid "Monday"
+msgstr "Luni"
+
+#: languages/aioseo-lite.php:4021
+msgid "Labels"
+msgstr "Etichete"
+
+#: languages/aioseo-lite.php:1764
+msgid "Contact Page URL:"
+msgstr "URL pagină Contact:"
+
+#: languages/aioseo-lite.php:450
+msgid "About Page URL:"
+msgstr "URL pagină Despre:"
+
+#: languages/aioseo-lite.php:8727
+msgid "Your name or company name."
+msgstr "Numele tău sau numele companiei."
+
+#: languages/aioseo-lite.php:6088
+msgid "Select your timezone:"
+msgstr "Selectează fusul orar:"
+
+#: languages/aioseo-lite.php:7849
+msgid "Use 24h format"
+msgstr "Folosește formatul 24 de ore"
+
+#: languages/aioseo-lite.php:4916
+msgid "Open 24/7"
+msgstr "Deschis non-stop (24/7)"
+
+#: languages/aioseo-lite.php:2266
+msgid "Display Opening Hours"
+msgstr "Afișează programul de funcționare"
+
+#: languages/aioseo-lite.php:6672
+msgid "Television Station"
+msgstr "Post de televiziune"
+
+#: languages/aioseo-lite.php:1028
+msgid "Area Served"
+msgstr "Zonă deservită"
+
+#: languages/aioseo-lite.php:1390
+msgid "Business Info"
+msgstr "Informații despre afacere"
+
+#: languages/aioseo-lite.php:4487
+msgid "Multiple Locations"
+msgstr "Mai multe locații"
+
+#: languages/aioseo-lite.php:5750
+msgid "Restore"
+msgstr "Restaurează"
+
+#: languages/aioseo-lite.php:1883
+msgid "Create Backup"
+msgstr "Creează o copie de siguranță"
+
+#: languages/aioseo-lite.php:8583
+msgid "You have no saved backups."
+msgstr "Nu ai nicio copie de siguranță salvată."
+
+#: languages/aioseo-lite.php:1186
+msgid "Backup Settings"
+msgstr "Setări copii de siguranță"
+
+#: languages/aioseo-lite.php:6584
+msgid "Success! The backup was restored."
+msgstr "Succes! Copia de siguranță a fost restaurată."
+
+#: languages/aioseo-lite.php:6581
+msgid "Success! The backup was deleted."
+msgstr "Succes! Copia de siguranță a fost ștearsă."
+
+#: languages/aioseo-lite.php:4998
+msgid "Opening Hours Settings"
+msgstr "Setări program de funcționare"
+
+#: languages/aioseo-lite.php:5558
+msgid "Radio Station"
+msgstr "Post de radio"
+
+#: languages/aioseo-lite.php:8209
+msgid "Website URL:"
+msgstr "URL site web:"
+
+#: languages/aioseo-lite.php:5887
+msgid "Score"
+msgstr "Punctaj"
+
+#: languages/aioseo-lite.php:8361
+msgid "WordPress"
+msgstr "WordPress"
+
+#: languages/aioseo-lite.php:6628
+msgid "System Status Info"
+msgstr "Informații despre starea sistemului"
+
+#: languages/aioseo-lite.php:1819
+msgid "Copied!"
+msgstr "Copiat!"
+
+#: languages/aioseo-lite.php:5173
+msgid "Payment Info"
+msgstr "Informații despre plată"
+
+#: languages/aioseo-lite.php:6085
+msgid "Select your timezone"
+msgstr "Selectează fusul orar:"
+
+#: languages/aioseo-lite.php:6331
+msgid "Show Opening Hours"
+msgstr "Afișează programul de funcționare"
+
+#: languages/aioseo-lite.php:2672
+msgid "Export All Post Types"
+msgstr "Exportă toate tipurile de articol"
+
+#: languages/aioseo-lite.php:2675
+msgid "Export All Settings"
+msgstr "Exportă toate setările"
+
+#: languages/aioseo-lite.php:1506
+msgid "Choose a File"
+msgstr "Alege un fișier"
+
+#: languages/aioseo-lite.php:539
+msgid "Add Additional Keyphrases"
+msgstr "Adaugă fraze cheie suplimentare"
+
+#: languages/aioseo-lite.php:4858
+msgid "Number of Posts"
+msgstr "Număr de articole"
+
+#: languages/aioseo-lite.php:1822
+msgid "Copy to Clipboard"
+msgstr "Copiază în clipboard"
+
+#: languages/aioseo-lite.php:2326
+msgid "Download System Info File"
+msgstr "Descarcă fișierul cu informații despre sistem"
+
+#: languages/aioseo-lite.php:3467
+msgid "HTML Sitemap"
+msgstr "Hartă site HTML"
+
+#. Translators: 1 - The name of the plugin being imported (e.g "Yoast SEO").
+#: languages/aioseo-lite.php:289
+msgid "%1$s was successfully imported!"
+msgstr "%1$s a fost importat cu succes!"
+
+#: languages/aioseo-lite.php:775
+msgid "All Settings"
+msgstr "Toate setările"
+
+#: languages/aioseo-lite.php:3565
+msgid "Image Source"
+msgstr "Sursă imagine"
+
+#: languages/aioseo-lite.php:2724
+msgid "Facebook Description"
+msgstr "Descriere Facebook"
+
+#: languages/aioseo-lite.php:2733
+msgid "Facebook Title"
+msgstr "Titlu Facebook"
+
+#: languages/aioseo-lite.php:2727
+msgid "Facebook Image"
+msgstr "Imagine Facebook"
+
+#: languages/aioseo-lite.php:2730
+msgid "Facebook Preview"
+msgstr "Previzualizare Facebook"
+
+#: languages/aioseo-lite.php:3144
+msgid "Go back to the Dashboard"
+msgstr "Du-te înapoi la Panou control"
+
+#: languages/aioseo-lite.php:4114
+msgid "Let's Get Started"
+msgstr "Hai să începem"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: languages/aioseo-lite.php:8243
+msgid "Welcome to the %1$s Setup Wizard!"
+msgstr "Bine ai venit la asistentul de inițializare %1$s!"
+
+#: languages/aioseo-lite.php:1747
+msgid "Connecting..."
+msgstr "Conectez..."
+
+#: languages/aioseo-lite.php:3625
+msgid "Import Settings From Other Plugins"
+msgstr "Importă setările din alte module"
+
+#. Translators: 1 - The name of the plugin being imported (e.g "Yoast SEO").
+#: languages/aioseo-lite.php:855
+msgid "An error occurred while importing %1$s. Please try again."
+msgstr "A apărut o eroare în timpul importului %1$s. Te rog încearcă din nou."
+
+#: languages/aioseo-lite.php:6688
+msgid "Term Meta"
+msgstr "Metadate termen"
+
+#: languages/aioseo-lite.php:5360
+msgid "Post Meta"
+msgstr "Metadate articol"
+
+#: languages/aioseo-lite.php:4825
+msgid "not installed"
+msgstr "neinstalat"
+
+#: languages/aioseo-lite.php:6022
+msgid "Select a plugin..."
+msgstr "Selectează un modul..."
+
+#: languages/aioseo-lite.php:554
+msgid "Add Focus Keyphrase"
+msgstr "Adaugă o frază cheie"
+
+#: languages/aioseo-lite.php:4065
+msgid "Launch Setup Wizard"
+msgstr "Lansează asistentul de inițializare"
+
+#: languages/aioseo-lite.php:4074
+msgid "Learn how to get your Pinterest Verification Code"
+msgstr "Află cum să obții codul de confirmare pentru Pinterest"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: languages/aioseo-lite.php:1518
+msgid "Choose a plugin to import SEO data directly into %1$s."
+msgstr "Alege un modul pentru a importa datele SEO direct în %1$s."
+
+#: languages/aioseo-lite.php:5257
+msgid "Pinterest Verification Code"
+msgstr "Cod de confirmare pentru Pinterest"
+
+#: languages/aioseo-lite.php:7871
+msgid "Use Data from Facebook Tab"
+msgstr "Folosește datele din fila Facebook"
+
+#: languages/aioseo-lite.php:2064
+msgid "Default Object Type (Set in Social Networks)"
+msgstr "Tip implicit de obiect (setat în rețelele de socializare)"
+
+#: languages/aioseo-lite.php:8033
+msgid "Video URL"
+msgstr "URL video"
+
+#: languages/aioseo-lite.php:1918
+msgid "Custom Field Name"
+msgstr "Nume câmp personalizat"
+
+#: languages/aioseo-lite.php:2052
+msgid "Default (Set under Social Networks)"
+msgstr "Implicit (setat în rețelele de socializare)"
+
+#: languages/aioseo-lite.php:5453
+msgid "Preview & Edit"
+msgstr "Previzualizează și editează"
+
+#: languages/aioseo-lite.php:3505
+msgid "If you have already confirmed your website with Pinterest, you can skip the step below."
+msgstr "Dacă ți-ai confirmat deja site-ul cu Pinterest, poți să sari peste pasul de mai jos."
+
+#: languages/aioseo-lite.php:465
+msgid "Access Control Settings"
+msgstr "Setări control acces"
+
+#: languages/aioseo-lite.php:7637
+msgid "Under Construction"
+msgstr "În construcție"
+
+#: languages/aioseo-lite.php:876
+msgid "An upgrade is required to unlock the following features."
+msgstr "Este necesară o actualizare pentru a debloca următoarele funcționalități."
+
+#: languages/aioseo-lite.php:8447
+msgid "Yes, count me in"
+msgstr "Da, contează pe mine"
+
+#: languages/aioseo-lite.php:6127
+msgid "SEO Editor"
+msgstr "Editor SEO"
+
+#: languages/aioseo-lite.php:6140
+msgid "SEO Manager"
+msgstr "Manager SEO"
+
+#: languages/aioseo-lite.php:2434
+msgid "Editor"
+msgstr "Editor"
+
+#: languages/aioseo-lite.php:652
+msgid "Administrator"
+msgstr "Administrator"
+
+#. Translators: 1 - Opening HTML link and bold tag, 2 - Closing HTML link and
+#. bold tag.
+#: languages/aioseo-lite.php:1680
+msgid "Complete documentation on usage tracking is available %1$shere%2$s."
+msgstr "Documentația completă privind urmărirea utilizării este disponibilă %1$saici%2$s."
+
+#: languages/aioseo-lite.php:3379
+msgid "Here's what to do next:"
+msgstr "Iată ce trebuie să faci în continuare:"
+
+#: languages/aioseo-lite.php:2800
+msgid "Finish Setup and Go to the Dashboard"
+msgstr "Finalizează inițializarea și mergi la Panou control"
+
+#. Translators: 1 - "Pro".
+#: languages/aioseo-lite.php:7804
+msgid "Upgrade to %1$s Today"
+msgstr "Actualizează la %1$s azi"
+
+#: languages/aioseo-lite.php:5978
+msgid "See Advanced Settings"
+msgstr "Vezi Setări avansate"
+
+#. Translators: 1 - Plugin short name ("AIOSEO").
+#: languages/aioseo-lite.php:8098
+msgid "Watch our Guided Tour of %1$s"
+msgstr "Urmează turul nostru ghidat pentru %1$s"
+
+#: languages/aioseo-lite.php:3938
+msgid "Join on Facebook"
+msgstr "Alătură-te pe Facebook"
+
+#: languages/aioseo-lite.php:2410
+msgid "Edit Title and Description"
+msgstr "Editează titlul și descrierea"
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag.
+#: languages/aioseo-lite.php:1419
+msgid "By default SEO Editors have access to %1$sSEO settings for individual pages and posts.%2$s"
+msgstr "În mod implicit, editorii SEO au acces la %1$ssetările SEO pentru pagini și articole individuale.%2$s"
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag.
+#: languages/aioseo-lite.php:1407
+msgid "By default Authors have access to %1$sSEO settings for individual pages and posts that they already have permission to edit.%2$s"
+msgstr "În mod implicit, autorii au acces la %1$ssetările SEO pentru pagini și articole individuale pe care au deja permisiunea de editare.%2$s"
+
+#: languages/aioseo-lite.php:8376
+msgid "Would you like to purchase and install the following features now?"
+msgstr "Vrei să cumperi și să instalezi acum funcționalitățile următoare?"
+
+#. Translators: 1 - Plugin short name ("AIOSEO").
+#: languages/aioseo-lite.php:3361
+msgid "Help make %1$s better for everyone"
+msgstr "Ajută la îmbunătățirea %1$s pentru toată lumea"
+
+#: languages/aioseo-lite.php:8648
+msgid "Your Email Address"
+msgstr "Adresa ta de email"
+
+#: languages/aioseo-lite.php:2289
+msgid "Do you have multiple authors?"
+msgstr "Ai mai mulți autori?"
+
+#: languages/aioseo-lite.php:5533
+msgid "Purchase and Install Now"
+msgstr "Cumpără și instalează acum"
+
+#: languages/aioseo-lite.php:3485
+msgid "I'll do it later"
+msgstr "Fac asta mai târziu"
+
+#: languages/aioseo-lite.php:8609
+msgid "You won't have access to this functionality until the extensions have been purchased and installed."
+msgstr "Nu vei avea acces la această funcționalitate până când extensiile nu vor fi cumpărate și instalate."
+
+#: languages/aioseo-lite.php:7812
+msgid "Upgrade to Pro to Unlock Powerful SEO Features"
+msgstr "Actualizează la Pro pentru a debloca funcționalități SEO puternice"
+
+#: languages/aioseo-lite.php:6255
+msgid "Setup Webmaster Tools"
+msgstr "Inițializează instrumentele pentru webmasteri"
+
+#: languages/aioseo-lite.php:5623
+msgid "Redirect attachment pages?"
+msgstr "Redirecționezi paginile atașament?"
+
+#: languages/aioseo-lite.php:1710
+msgid "Congratulations, your site is now SEO ready!"
+msgstr "Felicitări, site-ul tău este pregătit pentru SEO!"
+
+#: languages/aioseo-lite.php:3880
+msgid "Is the site under construction or live (ready to be indexed)?"
+msgstr "Site-ul este în construcție sau live (pregătit pentru a fi indexat)?"
+
+#: languages/aioseo-lite.php:4190
+msgid "Live Site"
+msgstr "Site live"
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag.
+#: languages/aioseo-lite.php:1403
+msgid "By default Admins have access to %1$sall SEO site settings%2$s"
+msgstr "În mod implicit, administratorii au acces la %1$stoate setările SEO ale site-ului%2$s"
+
+#: languages/aioseo-lite.php:1608
+msgid "Click on the tags below to insert variables into your meta description."
+msgstr "Dă clic pe tagurile de mai jos pentru a insera variabile în descrierea meta."
+
+#: languages/aioseo-lite.php:1616
+msgid "Click on the tags below to insert variables into your site title."
+msgstr "Dă clic pe tagurile de mai jos pentru a insera variabile în titlul site-ului tău."
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag.
+#: languages/aioseo-lite.php:1415
+msgid "By default Editors have access to %1$sSEO settings for General Settings, Search Appearance, Social Networks, and Redirects as well as all settings for individual pages and posts.%2$s"
+msgstr "În mod implicit, editorii au acces la %1$ssetările SEO pentru Setări generale, Aspect în căutare, Rețele de socializare și Redirecționări, precum și la toate setările pentru pagini și articole individuale.%2$s"
+
+#: languages/aioseo-lite.php:5593
+msgid "Readability"
+msgstr "Lizibilitate"
+
+#: languages/aioseo-lite.php:1226
+msgid "Basic SEO"
+msgstr "SEO de bază"
+
+#: languages/aioseo-lite.php:2061
+msgid "Default Image Source (Set in Social Networks)"
+msgstr "Sursă implicită pentru imagine (setată în rețelele de socializare)"
+
+#: languages/aioseo-lite.php:512
+msgid "Active Notifications"
+msgstr "Notificări active"
+
+#: languages/aioseo-lite.php:4577
+msgid "New Notifications"
+msgstr "Notificări noi"
+
+#: languages/aioseo-lite.php:8699
+msgid "Your license has expired."
+msgstr "Licența ta a expirat."
+
+#: languages/aioseo-lite.php:8702
+msgid "Your license key is invalid."
+msgstr "Cheia ta de licență nu este validă."
+
+#: languages/aioseo-lite.php:8696
+msgid "Your license has been disabled."
+msgstr "Licența ta a fost dezactivată."
+
+#. Translators: 1 - A number, 2 - A number.
+#: languages/aioseo-lite.php:239
+msgid "%1$s out of %2$s max recommended characters."
+msgstr "%1$s din %2$s caractere maxim recomandate."
+
+#: languages/aioseo-lite.php:603
+msgid "Additional Keyphrases"
+msgstr "Fraze cheie suplimentare"
+
+#: languages/aioseo-lite.php:2407
+msgid "Edit Snippet"
+msgstr "Editează fragmentul"
+
+#: app/Common/Standalone/HeadlineAnalyzer.php:209
+#: languages/aioseo-lite.php:2991
+msgid "General"
+msgstr "Generale"
+
+#: languages/aioseo-lite.php:5438
+msgid "Press enter to create a keyword"
+msgstr "Apasă Enter pentru a crea un cuvânt cheie"
+
+#: languages/aioseo-lite.php:2572
+msgid "Enter a URL to change the default Canonical URL"
+msgstr "Introdu un URL pentru a înlocui URL-ul canonic implicit"
+
+#: languages/aioseo-lite.php:6413
+msgid "Social"
+msgstr "Sociale"
+
+#: languages/aioseo-lite.php:1921
+msgid "Custom Field Support"
+msgstr "Suport pentru câmpuri personalizate"
+
+#: languages/aioseo-lite.php:2651
+msgid "Exclude Pages/Posts"
+msgstr "Exclude pagini/articole"
+
+#: languages/aioseo-lite.php:4940
+msgid "Open News Sitemap"
+msgstr "Deschide harta site Știri"
+
+#: languages/aioseo-lite.php:4962
+msgid "Open Video Sitemap"
+msgstr "Deschide harta site video"
+
+#: languages/aioseo-lite.php:4433
+msgid "Modal Content"
+msgstr "Conținut fereastră modală"
+
+#: languages/aioseo-lite.php:2825
+msgid "Focus Keyphrase"
+msgstr "Frază cheie"
+
+#: languages/aioseo-lite.php:6232
+msgid "Set Publication Name"
+msgstr "Setează numele publicației"
+
+#: languages/aioseo-lite.php:8592
+msgid "You have not yet added a valid license key."
+msgstr "Nu ai adăugat încă o cheie de licență validă."
+
+#: languages/aioseo-lite.php:1083
+msgid "Attached Image"
+msgstr "Imagine atașată"
+
+#: languages/aioseo-lite.php:5054
+msgid "Other:"
+msgstr "Altele:"
+
+#: languages/aioseo-lite.php:5317
+msgid "Portfolio"
+msgstr "Portofoliu"
+
+#: languages/aioseo-lite.php:1835
+msgid "Corporation"
+msgstr "Corporație"
+
+#: languages/aioseo-lite.php:4898
+msgid "Online Store"
+msgstr "Magazin online"
+
+#: languages/aioseo-lite.php:4598
+msgid "News Channel"
+msgstr "Canal de știri"
+
+#: languages/aioseo-lite.php:743
+msgid "All Good!"
+msgstr "Toate bune!"
+
+#: languages/aioseo-lite.php:421
+msgid "A valid license key is required"
+msgstr "Este necesară o cheie de licență validă"
+
+#: languages/aioseo-lite.php:2080
+msgid "Default settings that just work"
+msgstr "Setări implicite care funcționează"
+
+#: languages/aioseo-lite.php:6130
+msgid "SEO Editor Role"
+msgstr "Rol de editor SEO"
+
+#: languages/aioseo-lite.php:6143
+msgid "SEO Manager Role"
+msgstr "Rol de manager SEO"
+
+#: languages/aioseo-lite.php:8379
+msgid "WP Roles (Editor, Author)"
+msgstr "Roluri WP (editor, autor)"
+
+#: languages/aioseo-lite.php:2058
+msgid "Default Image (Set Below)"
+msgstr "Imagine implicită (setată mai jos)"
+
+#: languages/aioseo-lite.php:2641
+msgid "Excellent!"
+msgstr "Excelent!"
+
+#: languages/aioseo-lite.php:8010
+msgid "Very Good!"
+msgstr "Foarte bine!"
+
+#: languages/aioseo-lite.php:7438
+msgid "To unlock the selected features, please enter your license key below."
+msgstr "Pentru a debloca funcționalitățile selectate, te rog introdu cheia ta de licență mai jos."
+
+#. Translators: 1 - "Pro".
+#: languages/aioseo-lite.php:7786
+msgid "upgrade to %1$s"
+msgstr "actualizează la %1$s"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: languages/aioseo-lite.php:2602
+msgid "Enter your %1$s License Key"
+msgstr "Introdu cheia ta de licență pentru %1$s"
+
+#. Translators: 1 - "upgrade to Pro".
+#: languages/aioseo-lite.php:7435
+msgid "To unlock the selected features, please %1$s and enter your license key below."
+msgstr "Pentru a debloca funcționalitățile selectate, te rog %1$s și introdu cheia ta de licență mai jos."
+
+#: languages/aioseo-lite.php:3600
+msgid "Import Data and Continue"
+msgstr "Importă datele și continuă"
+
+#: languages/aioseo-lite.php:8303
+msgid "Which SEO features do you want to enable?"
+msgstr "Ce funcționalități SEO vrei să activezi?"
+
+#. Translators: 1 - Plugin short name ("AIOSEO"), 2 - A list of plugin names.
+#: languages/aioseo-lite.php:6824
+msgid "The following %1$s addons will be installed: %2$s"
+msgstr "Vor fi instalate următoarele suplimente %1$s: %2$s"
+
+#. Translators: 1 - Plugin short name ("AIOSEO"), 2 - A list of plugin names.
+#: languages/aioseo-lite.php:6833
+msgid "The following plugins and %1$s addons will be installed: %2$s"
+msgstr "Vor fi instalate următoarele module și suplimente %1$s: %2$s"
+
+#: languages/aioseo-lite.php:6398
+msgid "Small Offline Business"
+msgstr "Afaceri mici offline"
+
+#: languages/aioseo-lite.php:2605
+msgid "Enter your answer"
+msgstr "Introdu răspunsul tău"
+
+#: languages/aioseo-lite.php:5829
+msgid "Save and Continue"
+msgstr "Salvează și continuă"
+
+#: languages/aioseo-lite.php:3141
+msgid "Go Back"
+msgstr "Du-te înapoi"
+
+#. Translators: 1 - A list of plugin names.
+#: languages/aioseo-lite.php:6837
+msgid "The following plugins will be installed: %1$s"
+msgstr "Vor fi instalate următoarele module: %1$s"
+
+#: languages/aioseo-lite.php:8300
+msgid "Which category best describes your website?"
+msgstr "Care categorie descrie cel mai bine site-ul tău web?"
+
+#: languages/aioseo-lite.php:7426
+msgid "to see your Site Score."
+msgstr "pentru a vedea punctajul site-ului tău."
+
+#: languages/aioseo-lite.php:1687
+msgid "Complete Site Audit Checklist"
+msgstr "Finalizează lista de verificări pentru auditul site-ului"
+
+#: languages/aioseo-lite.php:7409
+msgid "to analyze a competitor site."
+msgstr "pentru a analiza un site concurent."
+
+#. Translators: 1 - HTML Line break tag.
+#: languages/aioseo-lite.php:4532
+msgid "Needs%1$sImprovement!"
+msgstr "Necesită%1$sîmbunătățiri!"
+
+#. Translators: 1 - HTML Line break tag.
+#: languages/aioseo-lite.php:8185
+msgid "We've got some%1$swork to do!"
+msgstr "Avem câteva%1$slucruri de făcut!"
+
+#: languages/aioseo-lite.php:1531
+msgid "Choose Image"
+msgstr "Alege o imagine"
+
+#: languages/aioseo-lite.php:6386
+msgid "Skip this Step"
+msgstr "Sari peste acest pas"
+
+#: languages/aioseo-lite.php:3287
+msgid "Grouped"
+msgstr "Grupat"
+
+#: languages/aioseo-lite.php:4258
+msgid "Logo"
+msgstr "Logo"
+
+#: languages/aioseo-lite.php:4520
+msgid "Name"
+msgstr "Nume"
+
+#: languages/aioseo-lite.php:4394
+msgid "Minimum size: 112px x 112px, The image must be in JPG, PNG, GIF, SVG, or WEBP format."
+msgstr "Dimensiune minimă: 112 px x 112 px. Imaginea trebuie să fie în formatul JPG, PNG, GIF, SVG sau WEBP."
+
+#: languages/aioseo-lite.php:1510
+msgid "Choose a Person"
+msgstr "Alege o persoană"
+
+#: languages/aioseo-lite.php:4327
+msgid "Manually Enter Person"
+msgstr "Introdu persoana manual"
+
+#: languages/aioseo-lite.php:8814
+msgid "Your Social Profiles"
+msgstr "Profilurile tale sociale"
+
+#: languages/aioseo-lite.php:2083
+msgid "Default Social Share Image"
+msgstr "Imagine implicită pentru partajare pe rețelele sociale"
+
+#: languages/aioseo-lite.php:3714
+msgid "Include All Taxonomies"
+msgstr "Include toate taxonomiile"
+
+#: languages/aioseo-lite.php:1159
+msgid "Automatically Ping Search Engines"
+msgstr "Trimite ping-uri automat la motoare de căutare"
+
+#: languages/aioseo-lite.php:2004
+msgid "Date Archive Sitemap"
+msgstr "Hartă site arhivă de date"
+
+#: languages/aioseo-lite.php:1133
+msgid "Author Sitemap"
+msgstr "Hartă site autori"
+
+#: languages/aioseo-lite.php:2513
+msgid "Enable Sitemap"
+msgstr "Activează hărțile site"
+
+#: languages/aioseo-lite.php:4959
+msgid "Open Sitemap"
+msgstr "Deschide harta site"
+
+#: languages/aioseo-lite.php:1290
+msgid "Blocked Bots Log"
+msgstr "Jurnal de boți blocați"
+
+#: languages/aioseo-lite.php:5552
+msgid "Quicklinks"
+msgstr "Legături rapide"
+
+#: languages/aioseo-lite.php:1086
+msgid "Attachment"
+msgstr "Atașament"
+
+#: languages/aioseo-lite.php:759
+msgid "All Items"
+msgstr "Toate elementele"
+
+#: languages/aioseo-lite.php:6407
+msgid "Smart Schema"
+msgstr "Schemă inteligentă"
+
+#: languages/aioseo-lite.php:6601
+msgid "Summary with Large Image"
+msgstr "Rezumat cu imagine mare"
+
+#: languages/aioseo-lite.php:3181
+msgid "Good Results"
+msgstr "Rezultate bune"
+
+#: languages/aioseo-lite.php:5611
+msgid "Recommended Improvements"
+msgstr "Îmbunătățiri recomandate"
+
+#: languages/aioseo-lite.php:7126
+msgid "There are no new notifications at this moment."
+msgstr "Nu există notificări noi în acest moment."
+
+#: languages/aioseo-lite.php:2585
+msgid "Enter Competitor URL"
+msgstr "Introdu URL-ul competitorului"
+
+#: languages/aioseo-lite.php:6296
+msgid "Show Facebook Author"
+msgstr "Arată autorul pe Facebook"
+
+#: languages/aioseo-lite.php:5673
+msgid "Refresh Results"
+msgstr "Reîmprospătează rezultatele"
+
+#: languages/aioseo-lite.php:1683
+msgid "Complete SEO Checklist"
+msgstr "Finalizează lista de verificări SEO"
+
+#: languages/aioseo-lite.php:7104
+msgid "The URL provided is invalid."
+msgstr "URL-ul furnizat este invalid."
+
+#: languages/aioseo-lite.php:3427
+msgid "Home Page Title"
+msgstr "Titlu pentru prima pagină"
+
+#: languages/aioseo-lite.php:599
+msgid "Additional Data"
+msgstr "Date suplimentare"
+
+#: languages/aioseo-lite.php:1456
+msgid "Card Type"
+msgstr "Tip de card"
+
+#: languages/aioseo-lite.php:3415
+msgid "Home Page Image"
+msgstr "Imagine pentru prima pagină"
+
+#: languages/aioseo-lite.php:2055
+msgid "Default Card Type"
+msgstr "Tip implicit de card"
+
+#: languages/aioseo-lite.php:1089
+msgid "Attachment Parent"
+msgstr "Părinte atașament"
+
+#: languages/aioseo-lite.php:5626
+msgid "Redirect Attachment URLs"
+msgstr "Redirecționează URL-urile atașamentelor"
+
+#. Translators: 1 - The amount of remaining notifications.
+#: languages/aioseo-lite.php:8564
+msgid "You have %1$s more notifications"
+msgstr "Ai încă %1$s notificări"
+
+#: languages/aioseo-lite.php:5690
+msgid "Relaunch Setup Wizard"
+msgstr "Lansează din nou asistentul de inițializare"
+
+#. Translators: 1 - "Pro", 2 - A discount percentage (e.g. "50%").
+#: languages/aioseo-lite.php:7798
+msgid "Upgrade to %1$s and Save %2$s"
+msgstr "Actualizează la %1$s și economisești %2$s"
+
+#. Translators: 1 - The plugin short name ("AIOSEO"), 2 - "Pro".
+#: languages/aioseo-lite.php:3052
+msgid "Get more features in %1$s %2$s:"
+msgstr "Ai mai multe funcționalități în %1$s %2$s:"
+
+#: languages/aioseo-lite.php:5989
+msgid "See all dismissed notifications."
+msgstr "Vezi toate notificările respinse."
+
+#: languages/aioseo-lite.php:3460
+msgid "How to get your Facebook App ID"
+msgstr "Cum să obții ID-ul aplicației Facebook"
+
+#: languages/aioseo-lite.php:3457
+msgid "How to get your Facebook Admin ID"
+msgstr "Cum să obții ID-ul de administrator Facebook"
+
+#: languages/aioseo-lite.php:6180
+msgid "SEO Site Score"
+msgstr "Punctaj SEO pentru site"
+
+#. Translators: 1 - The plugin short name ('AIOSEO').
+#: languages/aioseo-lite.php:8802
+msgid "Your site is not connected. Please connect to %1$s, then try again."
+msgstr "Site-ul tău nu este conectat. Te rog conectează-te la %1$s, apoi încearcă din nou."
+
+#: languages/aioseo-lite.php:2247
+msgid "Dismiss All"
+msgstr "Respinge tot"
+
+#: languages/aioseo-lite.php:5291
+msgid "Please enter a valid URL."
+msgstr "Te rog să introduci un URL valid."
+
+#: languages/aioseo-lite.php:5862
+msgid "Schema Markup"
+msgstr "Schemă markup"
+
+#: languages/aioseo-lite.php:8402
+msgid "X (Twitter) Card Settings"
+msgstr "Setări card X (Twitter)"
+
+#: languages/aioseo-lite.php:2994
+msgid "General Facebook Settings"
+msgstr "Setări generale Facebook"
+
+#: languages/aioseo-lite.php:5701
+msgid "Remove"
+msgstr "Înlătură"
+
+#: languages/aioseo-lite.php:5163
+msgid "Paste your image URL or select a new image"
+msgstr "Plasează URL-ul imaginii sau selectează o imagine nouă"
+
+#: languages/aioseo-lite.php:7831
+msgid "Upload or Select Image"
+msgstr "Încarcă sau selectează o imagine"
+
+#: languages/aioseo-lite.php:7945
+msgid "Use the home page description"
+msgstr "Folosește descrierea pentru prima pagină"
+
+#: languages/aioseo-lite.php:7949
+msgid "Use the home page title"
+msgstr "Folosește titlul primei pagini"
+
+#: languages/aioseo-lite.php:2067
+msgid "Default Post Facebook Image"
+msgstr "Imagine implicită pentru articole pe Facebook"
+
+#: languages/aioseo-lite.php:3357
+msgid "Height"
+msgstr "Înălțime"
+
+#: languages/aioseo-lite.php:8318
+msgid "Width"
+msgstr "Lățime"
+
+#: languages/aioseo-lite.php:7094
+msgid "The Title of the Page or Site you are Sharing"
+msgstr "Titlul paginii sau site-ului pe care îl partajezi"
+
+#: languages/aioseo-lite.php:1612
+msgid "Click on the tags below to insert variables into your site name."
+msgstr "Dă clic pe tagurile de mai jos pentru a insera variabile în numele site-ului."
+
+#: languages/aioseo-lite.php:1601
+msgid "Click on the tags below to insert variables into your home page title."
+msgstr "Dă clic pe tagurile de mai jos pentru a insera variabile în titlul primei pagini."
+
+#: languages/aioseo-lite.php:1597
+msgid "Click on the tags below to insert variables into your description."
+msgstr "Dă clic pe tagurile de mai jos pentru a insera variabile în descriere."
+
+#: languages/aioseo-lite.php:7415
+msgid "To let search engines know which profiles are associated with this user, enter them below:"
+msgstr "Pentru a arăta motoarelor de căutare care sunt profilurile asociate cu acest utilizator, introdu-le mai jos:"
+
+#: languages/aioseo-lite.php:909
+msgid "And many more..."
+msgstr "Și multe altele..."
+
+#: languages/aioseo-lite.php:686
+msgid "Advanced WooCommerce"
+msgstr "WooCommerce avansat"
+
+#: languages/aioseo-lite.php:5762
+msgid "Robots Meta Settings"
+msgstr "Setări Robots Meta"
+
+#: languages/aioseo-lite.php:5051
+msgid "Other Options"
+msgstr "Alte opțiuni"
+
+#: languages/aioseo-lite.php:3561
+msgid "Image SEO Optimization"
+msgstr "Optimizare SEO pentru imagini"
+
+#: languages/aioseo-lite.php:5536
+msgid "Purchase License"
+msgstr "Cumpără licența"
+
+#: languages/aioseo-lite.php:2588
+msgid "Enter License Key"
+msgstr "Introdu cheia de licență"
+
+#. Translators: 1 - The plugin name ("All in One SEO").
+#: languages/aioseo-lite.php:7782
+msgid "Upgrade %1$s to Pro and Unlock all Features!"
+msgstr "Actualizează %1$s la Pro și deblochezi toate funcționalitățile!"
+
+#: languages/aioseo-lite.php:5926
+msgid "Search for Features..."
+msgstr "Caută funcționalități..."
+
+#: languages/aioseo-lite.php:2020
+msgid "Deactivate All Features"
+msgstr "Dezactivează toate funcționalitățile"
+
+#: languages/aioseo-lite.php:491
+msgid "Activate All Features"
+msgstr "Activează toate funcționalitățile"
+
+#: languages/aioseo-lite.php:7225
+msgid "This feature requires one of the following plans:"
+msgstr "Această funcționalitate necesită unul din următoarele planuri:"
+
+#. Translators: 1 - The plugin name ("All in One SEO")
+#: languages/aioseo-lite.php:6277
+msgid "Show %1$s Meta Box"
+msgstr "Arată caseta meta %1$s"
+
+#. Translators: 1 - The type of page (Post, Page, Category, Tag, etc.).
+#: languages/aioseo-lite.php:6281
+msgid "Show %1$s Thumbnail in Google Custom Search"
+msgstr "Arată miniatura %1$s în căutarea personalizată Google"
+
+#: languages/aioseo-lite.php:1379
+msgid "Bulk Editing"
+msgstr "Editare în masă"
+
+#: languages/aioseo-lite.php:8111
+msgid "We couldn't connect to the site, please try again later."
+msgstr "Nu ne-am putut conecta la site, te rog reîncearcă mai târziu."
+
+#: languages/aioseo-lite.php:8016
+msgid "Video and News Sitemaps"
+msgstr "Hărți site video și știri"
+
+#. Translators: 1 - Company name ("Awesome Motive").
+#: languages/aioseo-lite.php:6711
+msgid "The %1$s Team"
+msgstr "Echipa %1$s"
+
+#: languages/aioseo-lite.php:6527
+msgid "Status:"
+msgstr "Stare:"
+
+#: languages/aioseo-lite.php:2028
+msgid "Deactivated"
+msgstr "Dezactivat"
+
+#: languages/aioseo-lite.php:4303
+msgid "Manage"
+msgstr "Administrează"
+
+#: languages/aioseo-lite.php:6575
+msgid "Success"
+msgstr "Succes"
+
+#: languages/aioseo-lite.php:6401
+msgid "Smart Recommendations"
+msgstr "Recomandări inteligente"
+
+#: app/Common/Breadcrumbs/Widget.php:124
+msgid "Title:"
+msgstr "Titlu:"
+
+#: languages/aioseo-lite.php:1527
+msgid "Choose Features"
+msgstr "Alege funcționalități"
+
+#: languages/aioseo-lite.php:625
+msgid "Additional Site Information"
+msgstr "Informații suplimentare despre site"
+
+#: languages/aioseo-lite.php:3568
+msgid "Image Title"
+msgstr "Titlu imagine"
+
+#: languages/aioseo-lite.php:8231
+msgid "Welcome"
+msgstr "Bine ai venit"
+
+#: languages/aioseo-lite.php:1994
+msgid "Database Tools"
+msgstr "Instrumente pentru baza de date"
+
+#: languages/aioseo-lite.php:4238
+msgid "Locations"
+msgstr "Locații"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: languages/aioseo-lite.php:1731
+msgid "Connect with %1$s"
+msgstr "Conectează-te cu %1$s"
+
+#: languages/aioseo-lite.php:4595
+msgid "News Article"
+msgstr "Articol de știri"
+
+#: languages/aioseo-lite.php:4787
+msgid "None"
+msgstr "Nimic"
+
+#: languages/aioseo-lite.php:1925
+msgid "Custom Fields"
+msgstr "Câmpuri personalizate"
+
+#: languages/aioseo-lite.php:7373
+msgid "Title & Description"
+msgstr "Titlu și descriere"
+
+#: languages/aioseo-lite.php:7376
+msgid "Title Attribute Format"
+msgstr "Format atribut titlu"
+
+#: languages/aioseo-lite.php:960
+msgid "Archives"
+msgstr "Arhive"
+
+#: languages/aioseo-lite.php:1791
+msgid "Content Types"
+msgstr "Tipuri de conținut"
+
+#: languages/aioseo-lite.php:3132
+msgid "Global Settings"
+msgstr "Setări globale"
+
+#: languages/aioseo-lite.php:664
+msgid "Advanced"
+msgstr "Avansat"
+
+#: languages/aioseo-lite.php:5786
+msgid "RSS Content"
+msgstr "Conținut RSS"
+
+#: languages/aioseo-lite.php:8194
+msgid "Webmaster Tools"
+msgstr "Instrumente pentru webmasteri"
+
+#: languages/aioseo-lite.php:5244
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#: languages/aioseo-lite.php:6438
+msgid "Social Profiles"
+msgstr "Profiluri sociale"
+
+#: languages/aioseo-lite.php:4991
+msgid "Opening Hours"
+msgstr "Program de funcționare"
+
+#: languages/aioseo-lite.php:1714
+msgid "Connect"
+msgstr "Conectează"
+
+#: languages/aioseo-lite.php:5167
+msgid "Paste your license key here"
+msgstr "Plasează cheia de licență aici"
+
+#: languages/aioseo-lite.php:5117
+msgid "Page Analysis"
+msgstr "Analiză pagină"
+
+#: app/Common/Admin/Admin.php:220 languages/aioseo-lite.php:5653
+msgid "Redirects"
+msgstr "Redirecționări"
+
+#: languages/aioseo-lite.php:3856
+msgid "Internal Links"
+msgstr "Legături interne"
+
+#: languages/aioseo-lite.php:7878
+msgid "Use Default Settings"
+msgstr "Folosește setările implicite"
+
+#: app/Common/Main/Updates.php:1349 languages/aioseo-lite.php:8190
+msgid "Web Page"
+msgstr "Pagină web"
+
+#: languages/aioseo-lite.php:1046
+msgid "Article Type"
+msgstr "Tip de articol"
+
+#: app/Common/Main/Updates.php:1321
+msgid "FAQ Page"
+msgstr "Pagină Întrebări frecvente"
+
+#: languages/aioseo-lite.php:1758
+msgid "Contact Page"
+msgstr "Pagină Contact"
+
+#: languages/aioseo-lite.php:6121
+msgid "SEO Audit Checklist"
+msgstr "Listă de verificări pentru audit SEO"
+
+#: languages/aioseo-lite.php:4184
+msgid "Lite vs. Pro"
+msgstr "Lite versus Pro"
+
+#: languages/aioseo-lite.php:3108
+msgid "Getting Started"
+msgstr "Începe"
+
+#: languages/aioseo-lite.php:3632
+msgid "Import/Export"
+msgstr "Import/export"
+
+#: languages/aioseo-lite.php:8705
+msgid "Your license key provides access to updates and addons."
+msgstr "Cheia ta de licență oferă acces la actualizări și suplimente."
+
+#: languages/aioseo-lite.php:1652
+msgid "Collection Page"
+msgstr "Pagină Colecție"
+
+#: languages/aioseo-lite.php:5508
+msgid "Profile Page"
+msgstr "Pagină Profil"
+
+#: languages/aioseo-lite.php:893
+msgid "Analyze Competitor Site"
+msgstr "Analizează site-ul concurent"
+
+#: languages/aioseo-lite.php:3002
+msgid "General Sitemap"
+msgstr "Hartă site generală"
+
+#: languages/aioseo-lite.php:6374
+msgid "Sitemap Settings"
+msgstr "Setări hărți site"
+
+#: languages/aioseo-lite.php:1319
+msgid "Blog Post"
+msgstr "Articol de blog"
+
+#: languages/aioseo-lite.php:3241
+msgid "Google Tag Manager account"
+msgstr "Cont Google Tag Manager"
+
+#: languages/aioseo-lite.php:869
+msgid "An unknown error occurred, please try again later."
+msgstr "A apărut o eroare necunoscută. Te rog încearcă din nou mai târziu."
+
+#: languages/aioseo-lite.php:2350
+msgid "Dynamically Generate"
+msgstr "Generează dinamic"
+
+#: app/Common/Sitemap/Output.php:32
+msgid "statically"
+msgstr "static"
+
+#: languages/aioseo-lite.php:1567
+msgid "Clear"
+msgstr "Șterge"
+
+#: languages/aioseo-lite.php:7608
+msgid "Type to search..."
+msgstr "Tastează pentru a căuta..."
+
+#: app/Common/Views/sitemap/html/widget-options.php:149
+#: languages/aioseo-lite.php:2657
+msgid "Exclude Posts / Pages"
+msgstr "Exclude articole/pagini"
+
+#: languages/aioseo-lite.php:3705
+msgid "Include All Post Types"
+msgstr "Include toate tipurile de articol"
+
+#: app/Common/Sitemap/Sitemap.php:253
+msgid "Delete Static Files"
+msgstr "Șterge fișierele statice"
+
+#. Translators: 1 - The plugin name ("All in One SEO").
+#: app/Common/Admin/Notices/Migration.php:44
+msgid "%1$s is currently upgrading your database and migrating your SEO data in the background."
+msgstr "%1$s actualizează acum baza de date și migrează datele SEO în fundal."
+
+#. Translators: 1 - The plugin name ("All in One SEO").
+#: app/Common/Admin/Notices/Import.php:41
+msgid "This notice will automatically disappear as soon as the import has completed. Meanwhile, everything should continue to work as expected."
+msgstr "Această notificare va dispărea automat de îndată ce importul s-a finalizat. Între timp, totul ar trebui să continue să funcționeze conform așteptărilor."
+
+#. Translators: 1 - A data (e.g. September 2, 2022).
+#: app/Common/Schema/Graphs/Article/NewsArticle.php:34
+#: app/Common/Schema/Graphs/Article/NewsArticle.php:36
+msgid "Published on %1$s."
+msgstr "Publicat pe %1$s."
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: app/Common/Admin/PostSettings.php:158
+#: app/Common/Standalone/PageBuilders/ThriveArchitect.php:99
+#: app/Common/Standalone/PageBuilders/ThriveArchitect.php:138
+#: languages/aioseo-lite.php:270
+msgid "%1$s Settings"
+msgstr "Setări %1$s"
+
+#. Translators: 1 - The short plugin name ("AIOSEO").
+#: app/Common/Standalone/DetailsColumn.php:148
+msgid "%1$s Details"
+msgstr "Detalii %1$s"
+
+#: app/Common/Options/Options.php:572
+msgid "Archives for"
+msgstr "Arhive pentru"
+
+#: app/Common/Admin/Admin.php:224 languages/aioseo-lite.php:4225
+msgid "Local SEO"
+msgstr "Local SEO"
+
+#: app/Common/Options/Options.php:563 languages/aioseo-lite.php:2046
+msgid "default"
+msgstr "implicit"
+
+#: app/Common/Admin/Admin.php:239 languages/aioseo-lite.php:7476
+msgid "Tools"
+msgstr "Unelte"
+
+#: app/Common/Admin/Admin.php:228 languages/aioseo-lite.php:6118
+msgid "SEO Analysis"
+msgstr "Analiză SEO"
+
+#: app/Common/Admin/Admin.php:203 languages/aioseo-lite.php:5901
+msgid "Search Appearance"
+msgstr "Aspect în căutare"
+
+#: app/Common/Admin/Admin.php:247 languages/aioseo-lite.php:885
+msgid "Analytics"
+msgstr "Analitice"
+
+#: app/Common/Admin/Admin.php:193 languages/aioseo-lite.php:1981
+msgid "Dashboard"
+msgstr "Panou control"
+
+#: app/Common/Admin/Admin.php:207 languages/aioseo-lite.php:6433
+msgid "Social Networks"
+msgstr "Rețele sociale"
+
+#: app/Common/Admin/Notices/Notices.php:467
+msgid "Search Engines Blocked"
+msgstr "Motoarele de căutare sunt blocate"
+
+#. Translators: 1 - The plugin name ("All in One SEO").
+#: app/Common/Admin/Notices/Import.php:40
+msgid "%1$s is importing your existing SEO data in the background."
+msgstr "%1$s importă acum datele SEO existente în fundal."
+
+#. Translators: 1 - The short plugin name ("AIOSEO").
+#: app/Common/Admin/Admin.php:1005
+msgid "%1$s Score"
+msgstr "Punctaj %1$s"
+
+#. Translators: 1 - The plugin name ("All in One SEO").
+#: app/Common/Standalone/SetupWizard.php:175
+msgid "%1$s &rsaquo; Onboarding Wizard"
+msgstr "%1$s &rsaquo; Asistent de îmbarcare"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: app/Common/Admin/SiteHealth.php:330
+msgid "%1$s is updated to the latest version"
+msgstr "%1$s este actualizat la ultima versiune"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: app/Common/Admin/SiteHealth.php:313
+msgid "%1$s needs to be updated"
+msgstr "%1$s trebuie să fie actualizat"
+
+#. Translators: This refers to the homepage of the site.
+#: app/Common/Breadcrumbs/Breadcrumbs.php:518
+#: app/Common/Options/Options.php:571 app/Common/Schema/Breadcrumb.php:315
+#: app/Common/Views/sitemap/xsl/partials/breadcrumb.php:24
+#: languages/aioseo-lite.php:3405
+msgid "Home"
+msgstr "Prima pagină"
+
+#: app/Common/Utils/Tags.php:1000
+msgid "Example search string"
+msgstr "Exemplu pentru șir de căutare"
+
+#: app/Common/Utils/Tags.php:875
+msgid "Sample Archive Title"
+msgstr "Exemplu pentru titlu arhivă"
+
+#: app/Common/Utils/Tags.php:1026
+msgid "Sample Taxonomy Title"
+msgstr "Exemplu pentru titlu taxonomie"
+
+#: app/Common/Utils/Tags.php:980
+msgid "An example of content from your page/post."
+msgstr "Un exemplu de conținut din pagina ta/articolul tău."
+
+#: app/Common/Admin/Admin.php:211 languages/aioseo-lite.php:6380
+msgid "Sitemaps"
+msgstr "Hărți site"
+
+#: app/Common/Admin/Notices/Notices.php:596
+msgid "Conflicting Plugins Detected"
+msgstr "Am detectat module care sunt în conflict"
+
+#: app/Common/Admin/Notices/Notices.php:516
+msgid "Invalid Description Format"
+msgstr "Format invalid pentru descriere"
+
+#: app/Common/Utils/Tags.php:334
+msgid "The date of the current archive, localized."
+msgstr "Data arhivei curente, localizată."
+
+#: app/Common/Utils/Tags.php:431
+msgid "The current year, localized."
+msgstr "Anul curent, localizat."
+
+#: app/Common/Utils/Tags.php:426
+msgid "The current month, localized."
+msgstr "Luna curentă, localizată."
+
+#: app/Common/Utils/Tags.php:421
+msgid "The current day of the month, localized."
+msgstr "Ziua curentă a lunii, localizată."
+
+#: app/Common/Utils/Tags.php:416
+msgid "The current date, localized."
+msgstr "Data curentă, localizată."
+
+#: app/Common/Utils/Tags.php:391
+msgid "Current or first category title."
+msgstr "Titlul actual sau al primei categorii."
+
+#: app/Common/Utils/Tags.php:373
+msgid "Archive Title"
+msgstr "Titlu arhivă"
+
+#: app/Common/Utils/Tags.php:349
+msgid "The biography of the author."
+msgstr "Biografia autorului."
+
+#: app/Common/Traits/Helpers/Wp.php:221
+msgid "Attachments"
+msgstr "Atașamente"
+
+#: app/Common/Utils/Tags.php:529
+msgid "The term the user is searching for."
+msgstr "Termenul pe care îl caută utilizatorul."
+
+#: app/Common/Utils/Tags.php:528
+msgid "Search Term"
+msgstr "Termen de căutare"
+
+#. Translators: 1 - The singular name of the post type.
+#: app/Common/Utils/Tags.php:473
+msgid "%1$s Date"
+msgstr "Dată %1$s "
+
+#. Translators: 1 - The singular name of the post type.
+#: app/Common/Utils/Tags.php:467
+msgid "%1$s Content"
+msgstr "Conținut %1$s"
+
+#: app/Common/Utils/Tags.php:420
+msgid "Current Day"
+msgstr "Ziua curentă"
+
+#: app/Common/Utils/Tags.php:415
+msgid "Current Date"
+msgstr "Data curentă"
+
+#. Translators: 1 - The singular name of the current taxonomy.
+#: app/Common/Utils/Tags.php:579
+msgid "%1$s Description"
+msgstr "Descriere %1$s"
+
+#. Translators: 1 - The type of page (Post, Page, Category, Tag, etc.).
+#: app/Common/Breadcrumbs/Tags.php:139 app/Common/Utils/Tags.php:524
+msgid "The original title of the current post."
+msgstr "Titlul original al articolului curent. "
+
+#: app/Common/Utils/Tags.php:374
+msgid "The title of the current archive."
+msgstr "Titlul categoriei curente."
+
+#: app/Common/Breadcrumbs/Tags.php:150 app/Common/Utils/Tags.php:533
+#: languages/aioseo-lite.php:6203
+msgid "Separator"
+msgstr "Separator"
+
+#. Translators: 1 - The type of page (Post, Page, Category, Tag, etc.).
+#: app/Common/Breadcrumbs/Tags.php:138 app/Common/Breadcrumbs/Tags.php:144
+#: app/Common/Utils/Tags.php:523 app/Common/Utils/Tags.php:585
+#: languages/aioseo-lite.php:285
+msgid "%1$s Title"
+msgstr "Titlu %1$s"
+
+#: app/Common/Utils/Tags.php:435
+msgid "Custom Field"
+msgstr "Câmp personalizat"
+
+#: app/Common/Utils/Tags.php:348
+msgid "Author Biography"
+msgstr "Biografie autor"
+
+#: app/Common/Utils/Tags.php:534
+msgid "The separator defined in the search appearance settings."
+msgstr "Separatorul definit în setările Aspect în căutare. "
+
+#: app/Common/Utils/Tags.php:968 app/Common/Utils/Tags.php:971
+msgid "Sample excerpt from a page/post."
+msgstr "Exemplu de rezumat dintr-o pagină/dintr-un articol."
+
+#: app/Common/Utils/Tags.php:952
+msgid "Sample Parent"
+msgstr "Părinte exemplu"
+
+#: app/Common/Utils/Tags.php:992
+msgid "Sample Post"
+msgstr "Exemplu de articol"
+
+#: app/Common/Utils/Tags.php:442
+msgid "The meta description for the current page/post."
+msgstr "Descrierea meta pentru pagina curentă/articolul curent."
+
+#: app/Common/Utils/Tags.php:567
+msgid "Taxonomy Name"
+msgstr "Nume taxonomie"
+
+#: app/Common/Utils/Tags.php:436
+msgid "A custom field from the current page/post."
+msgstr "Un câmp personalizat din pagina curentă/articolul curent."
+
+#: app/Common/Utils/Tags.php:562
+msgid "Tagline"
+msgstr "Slogan"
+
+#. Translators: 1 - The singular name of the post type.
+#: app/Common/Utils/Tags.php:468
+msgid "The content of your page/post."
+msgstr "Conținutul paginii/articolului."
+
+#: app/Common/Utils/Tags.php:333
+msgid "Archive Date"
+msgstr "Dată arhivă"
+
+#. Translators: 1 - The singular name of the post type.
+#: app/Common/Utils/Tags.php:486
+msgid "The excerpt defined on your page/post."
+msgstr "Rezumatul definit în pagină/articol."
+
+#. Translators: 1 - The singular name of the post type.
+#: app/Common/Utils/Tags.php:485
+msgid "%1$s Excerpt"
+msgstr "Rezumat %1$s"
+
+#: app/Common/Breadcrumbs/Tags.php:205 app/Common/Utils/Tags.php:451
+msgid "Page Number"
+msgstr "Număr pagină"
+
+#: app/Common/Utils/Tags.php:462
+msgid "The permalink for the current page/post."
+msgstr "Legătura permanentă pentru pagina curentă/articolul curent."
+
+#: app/Common/Breadcrumbs/Tags.php:127 app/Common/Utils/Tags.php:461
+msgid "Permalink"
+msgstr "Legătură permanentă"
+
+#: app/Common/Breadcrumbs/Tags.php:170 app/Common/Utils/Tags.php:363
+msgid "Author Last Name"
+msgstr "Nume autor"
+
+#: app/Common/Breadcrumbs/Tags.php:165 app/Common/Utils/Tags.php:358
+msgid "Author First Name"
+msgstr "Prenume autor"
+
+#: app/Common/Utils/Tags.php:353
+msgid "Author Name"
+msgstr "Nume autor"
+
+#: app/Common/Utils/Tags.php:338
+msgid "Author Link"
+msgstr "Legătură la autor"
+
+#. Translators: 1 - The singular name of the post type.
+#: app/Common/Utils/Tags.php:491
+msgid "%1$s Excerpt Only"
+msgstr "Numai rezumatul %1$s"
+
+#: app/Common/Utils/Tags.php:378 app/Common/Utils/Tags.php:544
+msgid "Site Link"
+msgstr "Legătură la site"
+
+#: app/Common/Utils/Tags.php:539
+msgid "The description for your site."
+msgstr "Descrierea site-ului tău."
+
+#: app/Common/Utils/Tags.php:563
+msgid "The tagline for your site, set in the general settings."
+msgstr "Sloganul site-ului tău, stabilit în setările generale."
+
+#: app/Common/Utils/Tags.php:903
+msgid "Sample caption for media."
+msgstr "Exemplu de text asociat pentru media."
+
+#: app/Common/Utils/Tags.php:324
+msgid "Caption for the current media file."
+msgstr "Text asociat pentru fișierul media curent."
+
+#: app/Common/Utils/Tags.php:323
+msgid "Media Caption"
+msgstr "Text asociat pentru elementul media."
+
+#: app/Common/Utils/Tags.php:318 languages/aioseo-lite.php:3542
+msgid "Image Alt Tag"
+msgstr "Tag alt pentru imagine"
+
+#: app/Common/Utils/Tags.php:851
+msgid "A sample alt tag for your image"
+msgstr "Un exemplu de tag alt pentru imaginea ta"
+
+#: app/Common/Utils/Tags.php:430
+msgid "Current Year"
+msgstr "Anul curent"
+
+#: app/Common/Utils/Tags.php:425
+msgid "Current Month"
+msgstr "Luna aceasta"
+
+#: app/Common/Admin/Notices/Notices.php:475
+#: app/Common/Admin/Notices/Notices.php:524
+#: app/Common/Admin/Notices/Notices.php:600
+#: app/Common/ImportExport/RankMath/TitleMeta.php:434
+#: app/Common/Main/Updates.php:1557
+#: app/Common/Migration/GeneralSettings.php:730
+msgid "Fix Now"
+msgstr "Corectează acum"
+
+#: app/Common/ImportExport/RankMath/TitleMeta.php:425
+#: app/Common/Migration/GeneralSettings.php:722
+msgid "Invalid Phone Number for Knowledge Graph"
+msgstr "Număr de telefon nevalid pentru Knowledge Graph"
+
+#: languages/aioseo-lite.php:5153
+msgid "Passive voice"
+msgstr "Diateză pasivă"
+
+#: languages/aioseo-lite.php:3575
+msgid "Images/videos in content"
+msgstr "Imagini/videouri în conținut"
+
+#: languages/aioseo-lite.php:6194
+msgid "SEO Title length"
+msgstr "Lungime titlu SEO"
+
+#: languages/aioseo-lite.php:2701
+msgid "External links"
+msgstr "Legături externe"
+
+#: languages/aioseo-lite.php:3852
+msgid "Internal links"
+msgstr "Legături interne"
+
+#: languages/aioseo-lite.php:6918
+msgid "The meta description is too short."
+msgstr "Descrierea meta este prea scurtă."
+
+#: languages/aioseo-lite.php:4377
+msgid "Meta description length"
+msgstr "Lungime descriere meta"
+
+#: app/Common/Api/Wizard.php:58 languages/aioseo-lite.php:7577
+msgid "Try Again"
+msgstr "Încearcă din nou"
+
+#: languages/aioseo-lite.php:6551
+msgid "Subheading distribution"
+msgstr "Distribuție subtitluri"
+
+#: app/Common/Tools/BadBotBlocker.php:223
+msgid "(Invalid IP)"
+msgstr "(IP invalid)"
+
+#: app/Common/Tools/RobotsTxt.php:389 languages/aioseo-lite.php:2122
+msgid "Delete"
+msgstr "Șterge"
+
+#: app/Common/Api/Wizard.php:54
+msgid "SEO Plugin Import Failed"
+msgstr "Importul modulului SEO a eșuat"
+
+#: app/Common/Tools/RobotsTxt.php:509
+msgid "There was an error deleting the physical robots.txt file."
+msgstr "A fost o eroare la ștergerea fizică a fișierului robots.txt."
+
+#: app/Common/Api/Plugins.php:130 app/Common/Api/Sitemaps.php:83
+msgid "Deactivation failed. Please check permissions and try again."
+msgstr "Dezactivarea a eșuat. Te rog verifică permisiunile și încearcă din nou."
+
+#: app/Common/Api/Plugins.php:24
+msgid "Installation failed. Please check permissions and try again."
+msgstr "Instalarea a eșuat. Te rog verifică permisiunile și încearcă din nou."
+
+#. Translators: 1 - The estimated reading time.
+#: app/Common/Social/Twitter.php:264
+msgid "%1$s minute"
+msgid_plural "%1$s minutes"
+msgstr[0] "%1$s minut"
+msgstr[1] "%1$s minute"
+msgstr[2] "%1$s de minute"
+
+#: app/Common/Social/Twitter.php:262
+msgid "Est. reading time"
+msgstr "Timp estimat pentru citire"
+
+#: app/Common/Social/Twitter.php:253
+msgid "Written by"
+msgstr "Scris de"
+
+#: app/Common/Tools/RobotsTxt.php:387 languages/aioseo-lite.php:3597
+msgid "Import and Delete"
+msgstr "Importă și șterge"
+
+#: app/Common/Tools/RobotsTxt.php:417
+msgid "There was an error importing the static robots.txt file."
+msgstr "A fost o eroare la importul fișierului static robots.txt."
+
+#: app/Common/Tools/SystemStatus.php:360 app/Common/Tools/SystemStatus.php:392
+msgid "needs update"
+msgstr "necesită actualizare"
+
+#: app/Common/Tools/SystemStatus.php:258
+msgid "Not Set"
+msgstr "Nu este setat"
+
+#: app/Common/Tools/SystemStatus.php:242
+msgid "unknown"
+msgstr "necunoscut"
+
+#: app/Common/Tools/SystemStatus.php:166
+msgid "Constants"
+msgstr "Constante"
+
+#: app/Common/Tools/SystemStatus.php:106
+msgid "Base Directory:"
+msgstr "Director de bază:"
+
+#: app/Common/Tools/SystemStatus.php:104
+msgid "Path:"
+msgstr "Cale:"
+
+#: app/Common/Tools/SystemStatus.php:99
+msgid "Hidden"
+msgstr "Ascuns"
+
+#: app/Common/Tools/SystemStatus.php:99
+msgid "Visible"
+msgstr "Vizibil"
+
+#: app/Common/Tools/SystemStatus.php:90
+msgid "User Count"
+msgstr "Număr de utilizatori"
+
+#: app/Common/Tools/SystemStatus.php:234 languages/aioseo-lite.php:6223
+msgid "Server Info"
+msgstr "Informații despre server"
+
+#: app/Common/Tools/SystemStatus.php:241
+msgid "Web Server"
+msgstr "Server web"
+
+#: app/Common/Tools/SystemStatus.php:107
+msgid "Base URL:"
+msgstr "URL de bază:"
+
+#: app/Common/Tools/SystemStatus.php:105
+msgid "Url:"
+msgstr "URL:"
+
+#: app/Common/Tools/SystemStatus.php:102
+msgid "Upload Directory Info"
+msgstr "Încarcă informații despre director"
+
+#: app/Common/Tools/SystemStatus.php:94
+msgid "Front Page Info"
+msgstr "Informații despre pagina din față"
+
+#: app/Common/Tools/SystemStatus.php:66 languages/aioseo-lite.php:7347
+msgid "Timezone"
+msgstr "Fus orar"
+
+#: app/init/notices.php:224
+msgid "Heads up!"
+msgstr "Atenție!"
+
+#: app/Common/Tools/SystemStatus.php:62
+msgid "User Language"
+msgstr "Limbă utilizator"
+
+#: app/Common/Tools/SystemStatus.php:43
+msgid "Latest version:"
+msgstr "Ultima versiune:"
+
+#: app/Common/Tools/SystemStatus.php:78
+msgid "Permalink Structure"
+msgstr "Structură legături permanente"
+
+#. Translators: 1 - "WooCommerce".
+#: app/Lite/Admin/Notices/Notices.php:78
+msgid "Advanced %1$s Support"
+msgstr "Suport avansat pentru %1$s"
+
+#: app/Lite/Admin/Connect.php:231
+msgid "Pro version is already installed."
+msgstr "Versiunea Pro este deja instalată."
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: all_in_one_seo_pack.php
+msgid "https://aioseo.com/"
+msgstr "https://aioseo.com/"
+
+#: app/Lite/Admin/Connect.php:390
+msgid "The Pro version installed correctly, but it needs to be activated from the Plugins page inside your WordPress admin."
+msgstr "Versiunea Pro a fost instalată corect, dar trebuie activată din pagina Module din administrarea WordPress."
+
+#: app/Lite/Admin/Connect.php:318
+msgid "You are not licensed."
+msgstr "Nu ai licență."
+
+#. Translators: 1 - The marketing site domain ("aioseo.com").
+#: app/Lite/Admin/Connect.php:286
+msgid "Could not install upgrade. Please download from %1$s and install manually."
+msgstr "Nu am putut instala actualizarea. Te rog să o descarci din %1$s și s-o instalezi manual."
+
+#: app/Lite/Admin/Connect.php:222
+msgid "Please enter your license key to connect."
+msgstr "Te rog introdu cheia de licență pentru a te conecta."
+
+#: app/Lite/Admin/Connect.php:216
+msgid "You are not allowed to install plugins."
+msgstr "Nu ai voie să instalezi module."
+
+#. Translators: 1 - The plugin name ("All in One SEO").
+#: app/Lite/Admin/Connect.php:165
+msgid "%1$s &rsaquo; Connect"
+msgstr "%1$s &rsaquo; Conectare"
+
+#: app/Common/Admin/SiteHealth.php:321
+msgid "Go to Plugins"
+msgstr "Mergi la Module"
+
+#: app/Common/Admin/SiteHealth.php:367 app/Common/Admin/SiteHealth.php:433
+msgid "Search Page"
+msgstr "Pagină de căutare"
+
+#: app/Common/Admin/SiteHealth.php:361 app/Common/Admin/SiteHealth.php:427
+msgid "Paginated Content"
+msgstr "Conținut paginat"
+
+#: app/Common/Utils/Tags.php:396
+msgid "Categories"
+msgstr "Categorii"
+
+#: app/Common/Admin/SiteHealth.php:81
+msgid "Nofollowed content"
+msgstr "Conținut fără urmărire"
+
+#: app/Common/Admin/SiteHealth.php:73
+msgid "Noindexed content"
+msgstr "Conținut fără indexare"
+
+#: app/Common/Admin/SiteHealth.php:121
+msgid "Go to Settings > Reading"
+msgstr "Mergi la Setări > Afișare"
+
+#: app/Common/Admin/SiteHealth.php:270
+msgid "Your Person Name and Image are set"
+msgstr "Numele tău și imaginea ta sunt setate, ca persoană"
+
+#: app/Common/Admin/SiteHealth.php:235
+msgid "Your Organization Name and Logo are set"
+msgstr "Numele și logoul organizației tale sunt setate"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: app/Common/Admin/SiteHealth.php:318
+msgid "An update is available for %1$s. Upgrade to the latest version to receive all the latest features, bug fixes and security improvements."
+msgstr "Este disponibilă o actualizare pentru %1$s. Actualizează la ultima versiune pentru a primi toate funcționalitățile recente, corecțiile de erori și îmbunătățirile de securitate."
+
+#: app/Common/Admin/SiteHealth.php:222
+msgid "Your Organization Name and/or Logo are blank"
+msgstr "Numele și/sau logoul organizației tale sunt goale"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: app/Common/Admin/SiteHealth.php:151
+msgid "Your Site Title and/or Tagline are blank. We recommend setting both of these values as %1$s requires these for various features, including our schema markup"
+msgstr "Titlul site-ului și/sau sloganul sunt goale. Îți recomandăm să setezi ambele valori deoarece %1$s are nevoie de ele pentru diverse funcționalități, inclusiv pentru marcajul schemei noastre"
+
+#: app/Common/Admin/SiteHealth.php:148
+msgid "Your Site Title and/or Tagline are blank"
+msgstr "Titlul și sloganul site-ului sunt goale"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: app/Common/Admin/SiteHealth.php:94
+msgid "The fields below contain important SEO information from %1$s that may effect your site."
+msgstr "Câmpurile de mai jos conțin informații SEO importante de la %1$s care îți pot afecta site-ul."
+
+#: app/Common/Admin/SiteHealth.php:164
+msgid "Your Site Title and Tagline are set"
+msgstr "Titlul și sloganul site-ului sunt setate"
+
+#: app/Common/Admin/SiteHealth.php:128
+msgid "Your site appears in search results"
+msgstr "Site-ul tău apare în rezultatele de căutare"
+
+#: app/Common/Admin/SiteHealth.php:119
+msgid "Your site does not appear in search results"
+msgstr "Site-ul tău nu apare în rezultatele de căutare"
+
+#: app/Common/Admin/SiteHealth.php:365 app/Common/Admin/SiteHealth.php:431
+msgid "Author Archives"
+msgstr "Arhive autori"
+
+#: app/Common/Admin/SiteHealth.php:366 app/Common/Admin/SiteHealth.php:432
+msgid "Date Archives"
+msgstr "Arhive date"
+
+#: languages/aioseo-lite.php:5789
+msgid "RSS Content Settings"
+msgstr "Setări conținut RSS"
+
+#: languages/aioseo-lite.php:1586
+msgid "Click here"
+msgstr "Dă clic aici"
+
+#: app/Common/Utils/Tags.php:364
+msgid "The last name of the post author."
+msgstr "Numele autorului articolului."
+
+#: app/Common/Main/Updates.php:1651
+#: app/Common/Migration/GeneralSettings.php:459
+#: app/Common/Migration/SocialMeta.php:110 languages/aioseo-lite.php:4089
+msgid "Learn More"
+msgstr "Învață mai multe"
+
+#: app/Common/Admin/SiteHealth.php:157
+msgid "Go to Settings > General"
+msgstr "Mergi la Setări > Generale"
+
+#: app/Common/Admin/Admin.php:446 app/Common/Admin/Admin.php:708
+#: languages/aioseo-lite.php:4852
+msgid "Notifications"
+msgstr "Notificări"
+
+#: languages/aioseo-lite.php:4218
+msgid "Local Business SEO"
+msgstr "SEO pentru afaceri locale"
+
+#: languages/aioseo-lite.php:6518
+msgid "State"
+msgstr "Județ (provincie, stat)"
+
+#: app/Common/Views/sitemap/html/widget-options.php:124
+#: languages/aioseo-lite.php:5527
+msgid "Publish Date"
+msgstr "Data publicării"
+
+#: app/Common/Views/sitemap/xsl/default.php:101
+#: app/Common/Views/sitemap/xsl/default.php:191
+#: app/Common/Views/sitemap/xsl/default.php:271
+#: app/Common/Views/sitemap/xsl/templates/header.php:50
+#: languages/aioseo-lite.php:7835
+msgid "URL"
+msgstr "URL"
+
+#: languages/aioseo-lite.php:468
+msgid "Access our Premium Support"
+msgstr "Accesează suportul nostru premium"
+
+#: languages/aioseo-lite.php:4605
+msgid "News Sitemap"
+msgstr "Hartă site Știri"
+
+#: languages/aioseo-lite.php:5793
+msgid "RSS Sitemap"
+msgstr "Hartă site RSS"
+
+#: app/Common/Admin/Notices/Review.php:95
+msgid "Yes I love it"
+msgstr "Da, îmi place"
+
+#: app/Common/Admin/Notices/Review.php:96 languages/aioseo-lite.php:4841
+msgid "Not Really..."
+msgstr "Nu prea..."
+
+#: languages/aioseo-lite.php:4829
+msgid "Not Installed"
+msgstr "Neinstalat"
+
+#: languages/aioseo-lite.php:3997
+msgid "Keywords"
+msgstr "Cuvinte cheie"
+
+#: languages/aioseo-lite.php:7388
+msgid "titles"
+msgstr "titluri"
+
+#: languages/aioseo-lite.php:5482
+msgid "Priority Support"
+msgstr "Suport prioritar"
+
+#: languages/aioseo-lite.php:1695
+msgid "Complete Support"
+msgstr "Suport complet"
+
+#: languages/aioseo-lite.php:5414
+msgid "Posts, Pages and custom Post Types only"
+msgstr "Numai articole, pagini și tipuri de articol personalizat"
+
+#: languages/aioseo-lite.php:4136
+msgid "Limited Support"
+msgstr "Suport limitat"
+
+#: languages/aioseo-lite.php:8342
+msgid "WooCommerce Integration"
+msgstr "Integrare WooCommerce"
+
+#: languages/aioseo-lite.php:5914
+msgid "Search Engine Optimization (SEO)"
+msgstr "Optimizare pentru motoarele de căutare (SEO)"
+
+#: languages/aioseo-lite.php:5417
+msgid "Posts, Pages, Categories and Tags only"
+msgstr "Numai articole, pagini, categorii și etichete"
+
+#: languages/aioseo-lite.php:8345
+msgid "WooCommerce Products only"
+msgstr "Numai produse WooCommerce"
+
+#: languages/aioseo-lite.php:8886
+msgid "Yup, we know a thing or two about building awesome products that customers love."
+msgstr "Da, știm câte ceva despre crearea de produse minunate pe care clienții le adoră."
+
+#. Translators: 1 - The plugin short name ("AIOSEO"), 2 - "Pro" string.
+#: languages/aioseo-lite.php:3026
+msgid "Get %1$s %2$s and Unlock all the Powerful Features."
+msgstr "Ia %1$s %2$s și deblochezi toate funcționalitățile puternice."
+
+#: languages/aioseo-lite.php:4806
+msgid "Not Available"
+msgstr "Indisponibil"
+
+#: languages/aioseo-lite.php:5424
+msgid "Posts, Pages, custom Post Types + Categories, Tags and custom Taxonomies"
+msgstr "Articole, pagini, tipuri de articol personalizat + categorii, etichete și taxonomii personalizate"
+
+#: languages/aioseo-lite.php:481
+msgid "Activate"
+msgstr "Activează"
+
+#: languages/aioseo-lite.php:509
+msgid "Activated"
+msgstr "Activat"
+
+#: languages/aioseo-lite.php:6622
+msgid "Support & Docs"
+msgstr "Suport și documentație"
+
+#: app/Common/Admin/Admin.php:353
+msgid "Link has been inserted."
+msgstr "Legătura a fost inserată."
+
+#: app/Common/Admin/Admin.php:349 app/Common/Traits/Helpers/Wp.php:756
+#: app/Common/Traits/Helpers/Wp.php:762
+msgid "(no title)"
+msgstr "(fără titlu)"
+
+#: app/Common/Admin/Admin.php:348
+msgid "Add Link"
+msgstr "Adaugă o legătură"
+
+#: app/Common/Admin/Admin.php:347
+msgid "Update"
+msgstr "Actualizează"
+
+#: app/Common/Admin/Admin.php:541
+msgid "CSS Validator"
+msgstr "Validator CSS"
+
+#: app/Common/Admin/Admin.php:536
+msgid "HTML Validator"
+msgstr "Validator HTML"
+
+#: app/Common/Admin/Admin.php:503
+msgid "Analyze this page"
+msgstr "Analizează această pagină"
+
+#. Translators: This is an action link users can click to open a feature
+#. request.
+#: app/Lite/Main/Filters.php:32 languages/aioseo-lite.php:6593
+msgid "Suggest a Feature"
+msgstr "Sugerează o funcționalitate"
+
+#: app/Common/Admin/Admin.php:526
+msgid "Facebook Debugger"
+msgstr "Depanator Facebook"
+
+#: app/Common/Admin/Admin.php:516
+msgid "Check Google Cache"
+msgstr "Verifică cache-ul Google"
+
+#: app/Common/Admin/Admin.php:511
+msgid "Check links to this URL"
+msgstr "Verifică legăturile la acest URL"
+
+#: languages/aioseo-lite.php:6428
+msgid "Social meta for Categories, Tags and Custom Taxonomies"
+msgstr "Metadate sociale pentru categorii, etichete și taxonomii personalizate"
+
+#: app/Common/Admin/Admin.php:551
+msgid "Mobile-Friendly Test"
+msgstr "Test pentru dispozitive mobile"
+
+#: app/Common/Admin/Admin.php:546
+msgid "Google Page Speed Test"
+msgstr "Test de viteză a paginii Google"
+
+#: app/Common/Admin/Admin.php:531
+msgid "Pinterest Rich Pins Validator"
+msgstr "Validator pinuri detaliate pentru Pinterest"
+
+#: languages/aioseo-lite.php:4568
+msgid "never"
+msgstr "niciodată"
+
+#: languages/aioseo-lite.php:8433
+msgid "yearly"
+msgstr "anual"
+
+#: languages/aioseo-lite.php:824
+msgid "always"
+msgstr "întotdeauna"
+
+#. Translators: 1 - The plugin short name ("AIOSEO"), 2 - "Pro" string.
+#: languages/aioseo-lite.php:3022
+msgid "Get %1$s %2$s and Unlock all the Powerful Features"
+msgstr "Ia %1$s %2$s și deblochezi toate funcționalitățile puternice"
+
+#. Translators: 1 - The plugin name ("All in One SEO").
+#: languages/aioseo-lite.php:8620
+msgid "You're using %1$s - no license needed. Enjoy!"
+msgstr "Folosești %1$s - nu ai nevoie de o licență. Bucură-te!"
+
+#: languages/aioseo-lite.php:3941
+msgid "Join our Community"
+msgstr "Alătură-te comunității noastre"
+
+#. Translators: 1 - The plugin name ("All in One SEO"), 2 - "upgrading to Pro".
+#: languages/aioseo-lite.php:8624
+msgid "You're using %1$s. To unlock more features, consider %2$s"
+msgstr "Folosești %1$s. Pentru a debloca mai multe funcționalități, ia în considerare %2$s"
+
+#: app/Common/Admin/Admin.php:351
+msgid "No results found."
+msgstr "Nu am găsit niciun rezultat."
+
+#: app/Common/Admin/Admin.php:939
+msgid "Give us a 5-star rating!"
+msgstr "Lasă-ne o evaluare de 5 stele!"
+
+#: app/Lite/Admin/Connect.php:290
+msgid "Plugin installed & activated."
+msgstr "Modulul este instalat și activat."
+
+#: app/Common/Admin/Admin.php:252 languages/aioseo-lite.php:454
+msgid "About Us"
+msgstr "Despre noi"
+
+#: app/Common/Admin/Notices/Review.php:108
+#: app/Common/Admin/Notices/Review.php:161
+msgid "I already did"
+msgstr "Deja am făcut asta"
+
+#. Translators: 1 - The plugin name ("All in One SEO").
+#: app/Common/Admin/Notices/Review.php:107
+#: app/Common/Admin/Notices/Review.php:160 languages/aioseo-lite.php:4794
+msgid "Nope, maybe later"
+msgstr "Nu, poate mai târziu"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: app/Common/Admin/Notices/Review.php:92 languages/aioseo-lite.php:965
+msgid "Are you enjoying %1$s?"
+msgstr "Îți place %1$s?"
+
+#. Translators: 1 - The plugin name ("All in One SEO").
+#: app/Common/Admin/Notices/Review.php:106
+#: app/Common/Admin/Notices/Review.php:159 languages/aioseo-lite.php:4880
+msgid "Ok, you deserve it"
+msgstr "OK, meriți asta"
+
+#. Translators: 1 - "Pro".
+#: app/Lite/Admin/Notices/Notices.php:84 languages/aioseo-lite.php:7790
+msgid "Upgrade to %1$s"
+msgstr "Actualizează la %1$s"
+
+#. Translators: 1 - "upgrading to Pro".
+#: languages/aioseo-lite.php:7431
+msgid "To unlock more features, consider %1$s."
+msgstr "Pentru a debloca mai multe funcționalități, ia în considerare %1$s."
+
+#: app/Common/Admin/Notices/Review.php:102 languages/aioseo-lite.php:3120
+msgid "Give feedback"
+msgstr "Spune-ne impresiile"
+
+#: app/Common/Utils/Tags.php:319
+msgid "Your image's alt tag attribute."
+msgstr "Atributul tag alt pentru imaginea ta."
+
+#: languages/aioseo-lite.php:5208
+msgid "Person Name"
+msgstr "Nume persoană"
+
+#: languages/aioseo-lite.php:530
+msgid "Ad free (no banner adverts)"
+msgstr "Fără reclame (niciun banner de publicitate)"
+
+#: languages/aioseo-lite.php:5036
+msgid "Organize sitemap entries into distinct files in your sitemap. We recommend you enable this setting if your sitemap contains more than 1,000 URLs."
+msgstr "Organizează intrările hărților site în fișiere distincte în hărțile tale site. Recomandăm să activezi această setare dacă harta ta site conține mai mult de 1.000 de URL-uri."
+
+#: languages/aioseo-lite.php:5729
+msgid "Reservations"
+msgstr "Rezervări"
+
+#: languages/aioseo-lite.php:5802
+msgid "Sales"
+msgstr "Vânzări"
+
+#: languages/aioseo-lite.php:6669
+msgid "Technical Support"
+msgstr "Suport tehnic"
+
+#: languages/aioseo-lite.php:1965
+msgid "Customer Support"
+msgstr "Suport pentru clienți"
+
+#: languages/aioseo-lite.php:1255
+msgid "Billing Support"
+msgstr "Suport pentru facturare"
+
+#: languages/aioseo-lite.php:5227
+msgid "Phone Number"
+msgstr "Număr de telefon"
+
+#: languages/aioseo-lite.php:5029
+msgid "Organization Name"
+msgstr "Nume organizație"
+
+#: languages/aioseo-lite.php:1112
+msgid "Author Pages"
+msgstr "Pagini autor"
+
+#. Translators: 1 - The plugin name ("All in One SEO").
+#: languages/aioseo-lite.php:8235
+msgid "Welcome to %1$s"
+msgstr "Bine ai venit la %1$s"
+
+#. Translators: 1 - The plugin name ("All in One SEO").
+#: languages/aioseo-lite.php:5581
+msgid "Read the %1$s user guide"
+msgstr "Citește ghidul utilizatorului pentru %1$s"
+
+#. Translators: 1 - The plugin name ("All in One SEO).
+#: app/Common/Api/Tools.php:138
+msgid "%1$s Debug Info"
+msgstr "Informații despre depanarea %1$s"
+
+#: app/Common/Breadcrumbs/Tags.php:206
+msgid "The page number."
+msgstr "Numărul paginii."
+
+#: app/Common/Breadcrumbs/Breadcrumbs.php:293
+msgid "Page"
+msgstr "Pagină"
+
+#: app/Common/Utils/Tags.php:390 languages/aioseo-lite.php:1463
+msgid "Category"
+msgstr "Categorie"
+
+#: languages/aioseo-lite.php:949
+msgid "Archive"
+msgstr "Arhivă"
+
+#: app/Common/Breadcrumbs/Tags.php:190 languages/aioseo-lite.php:4447
+msgid "Month"
+msgstr "Lună"
+
+#: app/Common/Utils/Tags.php:385 app/Common/Utils/Tags.php:557
+msgid "Your site title."
+msgstr "Titlul site-ului tău."
+
+#: languages/aioseo-lite.php:2243
+msgid "Dismiss"
+msgstr "Respinge"
+
+#: app/Common/Admin/Notices/Notices.php:477
+#: app/Common/Admin/Notices/Notices.php:526
+#: app/Common/Admin/Notices/Notices.php:602 app/Common/Api/Wizard.php:467
+#: app/Common/ImportExport/RankMath/TitleMeta.php:436
+#: app/Common/Migration/GeneralSettings.php:732
+#: app/Common/Migration/Helpers.php:169
+msgid "Remind Me Later"
+msgstr "Amintește-mi mai târziu"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: app/Common/Admin/Notices/Notices.php:470
+msgid "Warning: %1$s has detected that you are blocking access to search engines. You can change this in Settings > Reading if this was unintended."
+msgstr "Avertizare: %1$s a detectat că blochezi accesul la motoarele de căutare. Poți modifica asta în Setări > Afișare, dacă a fost ceva neintenționat."
+
+#: app/Common/Admin/Notices/Review.php:103 languages/aioseo-lite.php:4748
+msgid "No thanks"
+msgstr "Nu, mulțumesc"
+
+#. Translators: 1 - "WooCommerce", 2 - The plugin short name ("AIOSEO").
+#: app/Lite/Admin/Notices/Notices.php:80
+msgid "We have detected you are running %1$s. Upgrade to %2$s to unlock our advanced eCommerce SEO features, including SEO for Product Categories and more."
+msgstr "Am detectat că rulezi %1$s. Actualizează la %2$s pentru a debloca funcționalitățile noastre SEO avansate pentru comerțul electronic, inclusiv SEO pentru categorii de produse și altele."
+
+#. Author of the plugin
+#: all_in_one_seo_pack.php
+msgid "All in One SEO Team"
+msgstr "Echipa All in One SEO"
+
+#: app/Common/Views/sitemap/xsl/templates/header.php:53
+#: languages/aioseo-lite.php:7842
+msgid "URLs"
+msgstr "URL-uri"
+
+#: app/Common/Views/sitemap/xsl/templates/header.php:24
+#: app/Common/Views/sitemap/xsl/templates/header.php:33
+msgid "Generated by"
+msgstr "Generată de"
+
+#: app/Common/Tools/SystemStatus.php:401 languages/aioseo-lite.php:3677
+msgid "Inactive Plugins"
+msgstr "Module inactive"
+
+#: app/Common/Tools/SystemStatus.php:369 languages/aioseo-lite.php:515
+msgid "Active Plugins"
+msgstr "Module active"
+
+#: app/Common/Admin/Dashboard.php:178
+msgid "Temporarily unable to load feed."
+msgstr "Nu pot încărca temporar fluxul."
+
+#: languages/aioseo-lite.php:8430
+msgid "Yandex Webmaster Tools"
+msgstr "Instrumente pentru webmasteri Yandex"
+
+#: app/Common/Views/sitemap/xsl/templates/header.php:65
+msgid "sitemaps"
+msgstr "hărți site"
+
+#: app/Common/Views/sitemap/xsl/templates/header.php:33
+msgid "this is an XML Sitemap, meant to be consumed by search engines like Google or Bing."
+msgstr "aceasta este o hartă site XML, menită să fie consumată de motoarele de căutare, cum ar fi Google sau Bing."
+
+#: app/Common/Views/sitemap/xsl/templates/header.php:58
+msgid "This sitemap index contains"
+msgstr "Acest index de hărți site conține"
+
+#: app/Common/Views/sitemap/xsl/templates/header.php:46
+msgid "This sitemap contains"
+msgstr "Această hartă site conține"
+
+#: languages/aioseo-lite.php:1208
+msgid "Baidu Webmaster Tools"
+msgstr "Instrumente pentru webmasteri Baidu"
+
+#: app/Common/Views/sitemap/html/widget-options.php:163
+#: languages/aioseo-lite.php:2663
+msgid "Exclude Terms"
+msgstr "Exclude termeni"
+
+#: languages/aioseo-lite.php:3228
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: languages/aioseo-lite.php:1262
+msgid "Bing Webmaster Tools"
+msgstr "Instrumente pentru webmasteri Bing"
+
+#: languages/aioseo-lite.php:2231
+msgid "Disallow"
+msgstr "Refuză"
+
+#: languages/aioseo-lite.php:787
+msgid "Allow"
+msgstr "Permite"
+
+#: languages/aioseo-lite.php:2644
+msgid "Exclude Images"
+msgstr "Exclude imaginile"
+
+#: languages/aioseo-lite.php:2647
+msgid "Exclude Images from your sitemap."
+msgstr "Exclude imaginile din harta ta site."
+
+#: app/Common/Tools/SystemStatus.php:98
+msgid "Search Engine Visibility"
+msgstr "Vizibilitate pentru motoare de căutare"
+
+#: app/Common/Tools/SystemStatus.php:54 app/Common/Utils/Tags.php:384
+#: app/Common/Utils/Tags.php:556 languages/aioseo-lite.php:6364
+msgid "Site Title"
+msgstr "Titlu site"
+
+#: app/Common/Tools/SystemStatus.php:58
+msgid "Site Language"
+msgstr "Limbă site"
+
+#: languages/aioseo-lite.php:6134
+msgid "SEO for Categories, Tags and Custom Taxonomies"
+msgstr "SEO pentru categorii, etichete și taxonomii personalizate"
+
+#: languages/aioseo-lite.php:683
+msgid "Advanced support for e-commerce"
+msgstr "Suport avansat pentru comerțul electronic"
+
+#: app/Common/Migration/SocialMeta.php:75 languages/aioseo-lite.php:7864
+msgid "Use Content for Autogenerated Descriptions"
+msgstr "Folosește conținutul pentru descrieri generate automat"
+
+#: app/Common/Admin/Dashboard.php:80 languages/aioseo-lite.php:6146
+msgid "SEO News"
+msgstr "SEO News"
+
+#: languages/aioseo-lite.php:7778
+msgid "Upgrade"
+msgstr "Actualizează"
+
+#: languages/aioseo-lite.php:2347
+msgid "Dynamically creates the XML Sitemap instead of using a static file."
+msgstr "Creează dinamic harta site XML în loc să folosească un fișier static."
+
+#: languages/aioseo-lite.php:890
+msgid "Analyze"
+msgstr "Analizează"
+
+#: languages/aioseo-lite.php:7867
+msgid "Use Custom Blocklists"
+msgstr "Folosește liste de blocare personalizate"
+
+#: languages/aioseo-lite.php:1287
+msgid "Block Referral Spam using HTTP"
+msgstr "Blochează spamul redirecționat folosind HTTP"
+
+#: languages/aioseo-lite.php:1268
+msgid "Block Bad Bots using HTTP"
+msgstr "Blochează boții nedoriți folosind HTTP"
+
+#: languages/aioseo-lite.php:3554
+msgid "Image SEO"
+msgstr "SEO pentru imagini"
+
+#: languages/aioseo-lite.php:4127
+msgid "License Key"
+msgstr "Cheie de licență"
+
+#. Translators: This is an action link users can click to open our general
+#. documentation page.
+#: app/Lite/Main/Filters.php:71
+msgid "Documentation"
+msgstr "Documentație"
+
+#. Translators: This is an action link users can click to purchase a license
+#. for All in One SEO Pro.
+#: app/Lite/Admin/Admin.php:51 app/Lite/Admin/Admin.php:80
+#: app/Lite/Main/Filters.php:76 languages/aioseo-lite.php:7808
+msgid "Upgrade to Pro"
+msgstr "Actualizează la Pro"
+
+#. Description of the plugin
+#: all_in_one_seo_pack.php
+msgid "SEO for WordPress. Features like XML Sitemaps, SEO for custom post types, SEO for blogs, business sites, ecommerce sites, and much more. More than 100 million downloads since 2007."
+msgstr "SEO pentru WordPress. Are funcționalități, cum ar fi hărți site XML, SEO pentru tipuri de articol personalizate, SEO pentru bloguri, site-uri de afaceri sau site-uri ecommerce și multe altele. Mai mult de 100 de milioane de descărcări din anul 2007."
+
+#. Translators: This is an action link users can click to open the General
+#. Settings menu.
+#: app/Common/Admin/Admin.php:611 app/Lite/Main/Filters.php:61
+#: languages/aioseo-lite.php:6171
+msgid "SEO Settings"
+msgstr "Setări SEO"
+
+#: languages/aioseo-lite.php:2715
+msgid "Facebook Admin ID"
+msgstr "ID administrator Facebook"
+
+#: languages/aioseo-lite.php:2718
+msgid "Facebook App ID"
+msgstr "ID aplicație Facebook"
+
+#: languages/aioseo-lite.php:4053
+msgid "Last Modified"
+msgstr "Ultima modificare"
+
+#: app/Common/Sitemap/Output.php:32
+msgid "dynamically"
+msgstr "dinamic"
+
+#: app/Common/Tools/SystemStatus.php:70
+msgid "Home URL"
+msgstr "URL prima pagină"
+
+#: app/Common/Tools/SystemStatus.php:307 languages/aioseo-lite.php:518
+msgid "Active Theme"
+msgstr "Temă activă"
+
+#: languages/aioseo-lite.php:6554
+#: dist/Lite/assets/link-format/link-format-block.js:2
+msgid "Submit"
+msgstr "Trimite"
+
+#: languages/aioseo-lite.php:7968
+msgid "User Agent"
+msgstr "Agent utilizator"
+
+#: app/Common/Views/sitemap/html/widget-options.php:74
+#: languages/aioseo-lite.php:5394
+msgid "Post Types"
+msgstr "Tipuri de articol"
+
+#: languages/aioseo-lite.php:5124
+msgid "Page URL"
+msgstr "URL pagină"
+
+#: languages/aioseo-lite.php:596
+msgid "Add URL"
+msgstr "Adaugă URL"
+
+#: app/Common/Sitemap/Xsl.php:39 languages/aioseo-lite.php:614
+msgid "Additional Pages"
+msgstr "Pagini suplimentare"
+
+#: app/Common/Views/sitemap/html/widget-options.php:97
+#: languages/aioseo-lite.php:6653
+msgid "Taxonomies"
+msgstr "Taxonomii"
+
+#: languages/aioseo-lite.php:590
+msgid "Add Rule"
+msgstr "Adaugă regulă"
+
+#: app/Common/Tools/SystemStatus.php:289
+msgid "PHP XML Support"
+msgstr "Suport PHP XML"
+
+#: app/Common/Tools/SystemStatus.php:285
+msgid "PHP IPTC Support"
+msgstr "Suport PHP IPTC"
+
+#: languages/aioseo-lite.php:1968
+msgid "daily"
+msgstr "zilnic"
+
+#: languages/aioseo-lite.php:4450
+msgid "monthly"
+msgstr "lunar"
+
+#: languages/aioseo-lite.php:8224
+msgid "weekly"
+msgstr "săptămânal"
+
+#: languages/aioseo-lite.php:2947
+msgid "Frequency"
+msgstr "Frecvență"
+
+#: app/Common/Views/sitemap/xsl/default.php:309 languages/aioseo-lite.php:5471
+msgid "Priority"
+msgstr "Prioritate"
+
+#: languages/aioseo-lite.php:2449
+msgid "Email Debug Information"
+msgstr "Informații despre depanare emailuri"
+
+#: app/Common/Tools/SystemStatus.php:74
+msgid "Site URL"
+msgstr "URL site"
+
+#: languages/aioseo-lite.php:8423
+msgid "XML Sitemap"
+msgstr "Hartă site XML"
+
+#: app/Common/Tools/SystemStatus.php:82
+msgid "Multisite"
+msgstr "Multi-site"
+
+#: languages/aioseo-lite.php:794
+msgid "Allows you to specify the maximum number of posts in a sitemap (up to 50,000)."
+msgstr "Îți permite să specifici numărului maxim de articole într-o hartă site (până la 50.000)."
+
+#: languages/aioseo-lite.php:2518
+msgid "Enable Sitemap Indexes"
+msgstr "Activează indexările hărții site"
+
+#: app/Common/Views/sitemap/xsl/default.php:296
+msgid "Change Frequency"
+msgstr "Schimbă frecvența"
+
+#: languages/aioseo-lite.php:3718
+msgid "Include Author Archives in your sitemap."
+msgstr "Include arhivele autorilor în harta site."
+
+#: languages/aioseo-lite.php:3722
+msgid "Include Date Archives in your sitemap."
+msgstr "Include arhivele de date în harta site."
+
+#: languages/aioseo-lite.php:6075
+msgid "Select which Taxonomies appear in your sitemap."
+msgstr "Selectează care taxonomii să apară în harta site."
+
+#: languages/aioseo-lite.php:6066
+msgid "Select which Post Types appear in your sitemap."
+msgstr "Selectează care tipuri de articol să apară în harta site."
+
+#: languages/aioseo-lite.php:2235
+msgid "Discard Changes"
+msgstr "Renunță la modificări"
+
+#: languages/aioseo-lite.php:524
+msgid "Activity"
+msgstr "Activitate"
+
+#: languages/aioseo-lite.php:527
+msgid "Actor"
+msgstr "Actor"
+
+#: languages/aioseo-lite.php:717
+msgid "Album"
+msgstr "Album"
+
+#: app/Common/Main/Updates.php:1114 languages/aioseo-lite.php:1034
+msgid "Article"
+msgstr "Articol"
+
+#: languages/aioseo-lite.php:1040
+msgid "Article Tags"
+msgstr "Etichete articol"
+
+#: languages/aioseo-lite.php:1077
+msgid "Athlete"
+msgstr "Atlet"
+
+#: languages/aioseo-lite.php:1096
+msgid "Author"
+msgstr "Autor"
+
+#: languages/aioseo-lite.php:1312
+msgid "Blog"
+msgstr "Blog"
+
+#: languages/aioseo-lite.php:1323
+msgid "Book"
+msgstr "Carte"
+
+#: languages/aioseo-lite.php:1434
+msgid "Cafe"
+msgstr "Cafenea"
+
+#: languages/aioseo-lite.php:1666
+msgid "Company"
+msgstr "Companie"
+
+#: languages/aioseo-lite.php:2620
+msgid "Episode"
+msgstr "Episod"
+
+#: languages/aioseo-lite.php:2712
+msgid "Facebook"
+msgstr "Facebook"
+
+#: languages/aioseo-lite.php:2982
+msgid "Game"
+msgstr "Joc"
+
+#: languages/aioseo-lite.php:3189
+msgid "Google Analytics"
+msgstr "Google Analytics"
+
+#: languages/aioseo-lite.php:3436
+msgid "Hotel"
+msgstr "Hotel"
+
+#: languages/aioseo-lite.php:3539
+msgid "Image"
+msgstr "Imagine"
+
+#: languages/aioseo-lite.php:4482
+msgid "Movie"
+msgstr "Film"
+
+#: languages/aioseo-lite.php:4502
+msgid "Musician"
+msgstr "Muzician"
+
+#: app/Common/Tools/SystemStatus.php:83 app/Common/Tools/SystemStatus.php:87
+#: app/Common/Tools/SystemStatus.php:282 app/Common/Tools/SystemStatus.php:286
+#: app/Common/Tools/SystemStatus.php:290 languages/aioseo-lite.php:4616
+msgid "No"
+msgstr "Nu"
+
+#: app/Common/Tools/SystemStatus.php:174 app/Common/Tools/SystemStatus.php:178
+#: app/Common/Tools/SystemStatus.php:182 app/Common/Tools/SystemStatus.php:186
+#: app/Common/Tools/SystemStatus.php:190 app/Common/Tools/SystemStatus.php:194
+#: app/Common/Tools/SystemStatus.php:198 app/Common/Tools/SystemStatus.php:202
+#: app/Common/Tools/SystemStatus.php:206
+msgid "Not set"
+msgstr "Nesetat"
+
+#: app/Common/Tools/SystemStatus.php:261
+msgid "PHP Version"
+msgstr "Versiune PHP"
+
+#: languages/aioseo-lite.php:5314
+msgid "Politician"
+msgstr "Politician"
+
+#: app/Common/Main/Updates.php:1156 languages/aioseo-lite.php:5486
+msgid "Product"
+msgstr "Produs"
+
+#: languages/aioseo-lite.php:5504
+msgid "Profile"
+msgstr "Profil"
+
+#: languages/aioseo-lite.php:5747
+msgid "Restaurant"
+msgstr "Restaurant"
+
+#: app/Common/Admin/Admin.php:438 app/Common/Admin/SiteHealth.php:91
+msgid "SEO"
+msgstr "SEO"
+
+#: app/Common/Tools/SystemStatus.php:257
+msgid "SQL Mode"
+msgstr "Mod SQL"
+
+#: languages/aioseo-lite.php:6217
+msgid "Server"
+msgstr "Server"
+
+#: languages/aioseo-lite.php:6468
+msgid "Song"
+msgstr "Melodie"
+
+#: languages/aioseo-lite.php:6492
+msgid "Sport"
+msgstr "Sport"
+
+#. Translators: This is an action link users can click to open our premium
+#. support.
+#: app/Lite/Main/Filters.php:66 languages/aioseo-lite.php:6619
+msgid "Support"
+msgstr "Suport"
+
+#: languages/aioseo-lite.php:6625
+msgid "System Status"
+msgstr "Stare sistem"
+
+#: languages/aioseo-lite.php:7653
+msgid "University"
+msgstr "Universitate"
+
+#: app/Common/Tools/SystemStatus.php:50 languages/aioseo-lite.php:8002
+msgid "Version"
+msgstr "Versiune"
+
+#: app/Common/Tools/SystemStatus.php:83 app/Common/Tools/SystemStatus.php:87
+#: app/Common/Tools/SystemStatus.php:282 app/Common/Tools/SystemStatus.php:286
+#: app/Common/Tools/SystemStatus.php:290 languages/aioseo-lite.php:8444
+msgid "Yes"
+msgstr "Da"
+
+#: languages/aioseo-lite.php:5021
+msgid "Organization"
+msgstr "Organizație"
+
+#: languages/aioseo-lite.php:5205
+msgid "Person"
+msgstr "Persoană"
+
+#: app/Common/Utils/Tags.php:446 languages/aioseo-lite.php:2769
+msgid "Featured Image"
+msgstr "Imagine reprezentativă"
+
+#: languages/aioseo-lite.php:680
+msgid "Advanced Settings"
+msgstr "Setări avansate"
+
+#: languages/aioseo-lite.php:2961
+msgid "Front Page"
+msgstr "Pagina din față"
+
+#: app/Common/Views/report/summary.php:146
+#: app/Common/Views/report/summary.php:243
+#: app/Common/Views/report/summary.php:613
+#: app/Common/Views/report/summary.php:754 languages/aioseo-lite.php:5344
+msgid "Post"
+msgstr "Articol"
+
+#: app/Common/EmailReports/Summary/Content.php:525
+#: app/Common/EmailReports/Summary/Content.php:551
+#: app/Common/Tools/SystemStatus.php:246 languages/aioseo-lite.php:4510
+msgid "N/A"
+msgstr "Nu se aplică"
+
+#: languages/aioseo-lite.php:1853
+msgid "Country"
+msgstr "Țară"
+
+#: app/Common/Tools/SystemStatus.php:265
+msgid "PHP Memory Limit"
+msgstr "Limită de memorie PHP"
+
+#: app/Common/Tools/SystemStatus.php:269
+msgid "PHP Max Upload Size"
+msgstr "Dimensiune maximă de încărcare PHP"
+
+#: languages/aioseo-lite.php:3584
+msgid "Import"
+msgstr "Import"
+
+#: languages/aioseo-lite.php:1935
+msgid "Custom Image"
+msgstr "Imagine personalizată"
+
+#: languages/aioseo-lite.php:5819
+msgid "Save"
+msgstr "Salvează"
+
+#: app/Common/Tools/SystemStatus.php:273
+msgid "PHP Max Post Size"
+msgstr "Dimensiune maximă articol PHP"
+
+#: app/Common/Tools/SystemStatus.php:237
+msgid "Operating System"
+msgstr "Sistem de operare"
+
+#: languages/aioseo-lite.php:2690
+msgid "Export Settings"
+msgstr "Exportă setările"
+
+#: languages/aioseo-lite.php:5881
+msgid "School"
+msgstr "Școală"
+
+#: languages/aioseo-lite.php:5191
+msgid "Performance"
+msgstr "Performanță"
+
+#: languages/aioseo-lite.php:1439
+msgid "Cancel"
+msgstr "Anulează"
+
+#. Plugin Name of the plugin
+#: all_in_one_seo_pack.php
+msgid "All in One SEO"
+msgstr "All in One SEO"
+
+#: languages/aioseo-lite.php:3111
+msgid "Getting started? Read the Beginners Guide"
+msgstr "Începi? Citește ghidul pentru începători"
+
+#: languages/aioseo-lite.php:4865
+msgid "Object Type"
+msgstr "Tip de obiect"
+
+#: languages/aioseo-lite.php:1037
+msgid "Article Section"
+msgstr "Secțiune articol"
+
+#: languages/aioseo-lite.php:1155
+msgid "Automatically Generate Article Tags"
+msgstr "Generează automat etichete articol"
+
+#: languages/aioseo-lite.php:6597
+msgid "Summary"
+msgstr "Rezumat"
+
+#: languages/aioseo-lite.php:2803
+msgid "First Available Image"
+msgstr "Prima imagine disponibilă"
+
+#: languages/aioseo-lite.php:5347
+msgid "Post Author Image"
+msgstr "Imagine autor articol"
+
+#: languages/aioseo-lite.php:7595
+msgid "TV Show"
+msgstr "Emisiune TV"
+
+#: languages/aioseo-lite.php:2881
+msgid "Food"
+msgstr "Mâncare"
+
+#: languages/aioseo-lite.php:2332
+msgid "Drink"
+msgstr "Băuturi"
+
+#: languages/aioseo-lite.php:4024
+msgid "Landmark"
+msgstr "Reper"
+
+#: languages/aioseo-lite.php:5514
+msgid "Public Figure"
+msgstr "Persoană publică"
+
+#: languages/aioseo-lite.php:2207
+msgid "Director"
+msgstr "Director"
+
+#: languages/aioseo-lite.php:1211
+msgid "Band"
+msgstr "Formație"
+
+#: languages/aioseo-lite.php:6504
+msgid "Sports Team"
+msgstr "Echipă sportivă"
+
+#: languages/aioseo-lite.php:6501
+msgid "Sports League"
+msgstr "Ligă sportivă"
+
+#: languages/aioseo-lite.php:1472
+msgid "Cause"
+msgstr "Cauză"
+
+#: languages/aioseo-lite.php:7766
+msgid "Update Options"
+msgstr "Actualizează opțiunile"
+
+#: languages/aioseo-lite.php:2386
+#: dist/Lite/assets/link-format/link-format-block.js:2
+msgid "Edit"
+msgstr "Editează"
+
+#: languages/aioseo-lite.php:2389
+msgid "Edit .htaccess"
+msgstr "Editează .htaccess"
+
+#: app/Common/Admin/Admin.php:243 languages/aioseo-lite.php:2766
+msgid "Feature Manager"
+msgstr "Manager funcționalități"
+
+#: app/Common/Admin/Admin.php:593
+msgid "Edit SEO"
+msgstr "Editează SEO"
+
+#: languages/aioseo-lite.php:4876
+msgid "Off"
+msgstr "Oprit"
+
+#: languages/aioseo-lite.php:4886
+msgid "On"
+msgstr "Pornit"
+
+#: languages/aioseo-lite.php:5212
+msgid "Person or Organization"
+msgstr "Persoană sau organizație"
+
+#: languages/aioseo-lite.php:1214
+msgid "Bar"
+msgstr "Bară"
+
+#: app/Common/Tools/SystemStatus.php:281
+msgid "PHP Exif Support"
+msgstr "Suport PHP Exif"
+
+#: languages/aioseo-lite.php:11
+msgid ".htaccess Editor"
+msgstr "Editor .htaccess"
+
+#: languages/aioseo-lite.php:5776
+msgid "Robots.txt Editor"
+msgstr "Editor Robots.txt"
+
+#: languages/aioseo-lite.php:3545
+msgid "Image from Custom Field"
+msgstr "Imagine din câmp personalizat"
+
+#: languages/aioseo-lite.php:2806
+msgid "First Image in Content"
+msgstr "Prima imagine din conținut"
+
+#: languages/aioseo-lite.php:8061
+msgid "View the Changelog"
+msgstr "Vezi istoricul modificărilor"
+
+#: languages/aioseo-lite.php:5736
+msgid "Reset Selected Settings to Default"
+msgstr "Resetează setările selectate la valorile implicite"
+
+#: languages/aioseo-lite.php:5772
+msgid "Robots.txt"
+msgstr "Robots.txt"
+
+#: languages/aioseo-lite.php:8101
+msgid "Watch video tutorials"
+msgstr "Vizionează tutorialele video"
+
+#: app/Common/Tools/SystemStatus.php:79 languages/aioseo-lite.php:2049
+msgid "Default"
+msgstr "Implicit"
+
+#: app/Common/Tools/SystemStatus.php:277
+msgid "PHP Max Script Execution Time"
+msgstr "Timp maxim de execuție pentru scriptul PHP"
+
+#: app/Common/Tools/SystemStatus.php:245
+msgid "Memory Usage"
+msgstr "Folosirea memoriei"
+
+#: languages/aioseo-lite.php:7861
+msgid "Use Categories in Article Tags"
+msgstr "Folosește categorii în etichete pentru articole"
+
+#: languages/aioseo-lite.php:7884
+msgid "Use Keywords in Article Tags"
+msgstr "Folosește cuvinte cheie în etichete pentru articole"
+
+#: languages/aioseo-lite.php:6521
+msgid "State/Province"
+msgstr "Județ/provincie"
+
+#: languages/aioseo-lite.php:8200
+msgid "Website"
+msgstr "Site web"
+
+#: app/Common/Utils/Tags.php:538
+msgid "Site Description"
+msgstr "Descriere site"
+
+#: languages/aioseo-lite.php:6361
+msgid "Site Name"
+msgstr "Nume site"
+
+#: languages/aioseo-lite.php:8023
+msgid "Video Sitemap"
+msgstr "Hartă site video"
+
+#: app/Common/Migration/SocialMeta.php:79
+msgid "Run Shortcodes in Description"
+msgstr "Rulează scurt-codurile în descriere"
+
+#: app/Common/Migration/SocialMeta.php:83
+msgid "Run Shortcodes in Title"
+msgstr "Rulează scurt-codurile în titlu"
+
+#: languages/aioseo-lite.php:6419
+msgid "Social Media"
+msgstr "Media socială"
+
+#: languages/aioseo-lite.php:4779
+msgid "Non-Profit"
+msgstr "Nonprofit"
+
+#: languages/aioseo-lite.php:1557
+msgid "City"
+msgstr "Localitate"
+
+#: app/Common/Utils/Tags.php:441 languages/aioseo-lite.php:2172
+msgid "Description"
+msgstr "Descriere"
+
+#: languages/aioseo-lite.php:2175
+msgid "Description Format"
+msgstr "Format descriere"
+
+#: app/Common/Tools/SystemStatus.php:174 app/Common/Tools/SystemStatus.php:178
+#: app/Common/Tools/SystemStatus.php:182 app/Common/Tools/SystemStatus.php:186
+#: app/Common/Tools/SystemStatus.php:190 app/Common/Tools/SystemStatus.php:194
+#: app/Common/Tools/SystemStatus.php:198 app/Common/Tools/SystemStatus.php:202
+#: app/Common/Tools/SystemStatus.php:206 languages/aioseo-lite.php:2222
+msgid "Disabled"
+msgstr "Dezactivat"
+
+#: languages/aioseo-lite.php:2533
+msgid "Enabled"
+msgstr "Activat"
+
+#: languages/aioseo-lite.php:1191
+msgid "Bad Bot Blocker"
+msgstr "Blocare bot rău"
+
+#: app/Common/Admin/Admin.php:199 languages/aioseo-lite.php:2998
+msgid "General Settings"
+msgstr "Setări generale"
+
+#: app/Common/Admin/Admin.php:350
+#: app/Common/Views/sitemap/html/widget-options.php:13
+#: languages/aioseo-lite.php:7367
+msgid "Title"
+msgstr "Titlu"
+
+#: languages/aioseo-lite.php:2271
+msgid "Display Settings"
+msgstr "Setări afișare"
+
+#: languages/aioseo-lite.php:3422
+msgid "Home Page Settings"
+msgstr "Setări prima pagină"
+
+#: languages/aioseo-lite.php:1140
+msgid "Autogenerate Descriptions"
+msgstr "Generează automat descrieri"
+
+#: languages/aioseo-lite.php:5127
+msgid "Paged Format"
+msgstr "Format paginat"
+
+#: languages/aioseo-lite.php:4720
+msgid "No Pagination for Canonical URLs"
+msgstr "Fără paginație pentru URL-uri canonice"
+
+#: languages/aioseo-lite.php:7971
+msgid "User Agent Blocklist"
+msgstr "Listă de blocare agenți utilizatori"
+
+#: languages/aioseo-lite.php:7538
+msgid "Track Blocked Bots"
+msgstr "Urmărește boții blocați"
+
+#: languages/aioseo-lite.php:1447
+msgid "Canonical URL"
+msgstr "URL canonic"
+
+#: languages/aioseo-lite.php:4313
+msgid "Manage Google Analytics"
+msgstr "Administrează Google Analytics"
+
+#: languages/aioseo-lite.php:5250
+msgid "Pinterest Site Verification"
+msgstr "Confirmare site cu Pinterest"
+
+#: languages/aioseo-lite.php:7284
+msgid "This option allows you to toggle the use of Meta Keywords throughout the whole of the site."
+msgstr "Această opțiune îți permite să comuți folosirea cuvintelor cheie meta pe întregul site."
+
+#: app/Common/Admin/Admin.php:198 languages/aioseo-lite.php:4550
+msgid "Network Settings"
+msgstr "Setări rețea"
